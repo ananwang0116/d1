@@ -1,0 +1,30 @@
+[0.015s] Invoking command in '/home/an/go2_v5/build/go2_nav': AMENT_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v5/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/an/go2_v5/build/go2_nav -- -j16 -l16
+[0.051s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[0.051s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[0.051s] [35m[1mConsolidate compiler generated dependencies of target mot_nav[0m
+[0.063s] [ 50%] Built target gtest_main
+[0.063s] [ 50%] Built target gtest
+[0.067s] [ 62%] [32mBuilding CXX object CMakeFiles/mot_nav.dir/src/mot_nav.cpp.o[0m
+[0.072s] [35m[1mConsolidate compiler generated dependencies of target test_nav_logic[0m
+[0.085s] [ 87%] Built target test_nav_logic
+[22.797s] [100%] [32m[1mLinking CXX executable mot_nav[0m
+[23.004s] [100%] Built target mot_nav
+[23.060s] Invoked command in '/home/an/go2_v5/build/go2_nav' returned '0': AMENT_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v5/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/an/go2_v5/build/go2_nav -- -j16 -l16
+[23.072s] Invoking command in '/home/an/go2_v5/build/go2_nav': AMENT_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v5/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/an/go2_v5/build/go2_nav
+[23.078s] -- Install configuration: "Release"
+[23.078s] -- Installing: /home/an/go2_v5/install/go2_nav/lib/go2_nav/mot_nav
+[23.080s] -- Set runtime path of "/home/an/go2_v5/install/go2_nav/lib/go2_nav/mot_nav" to ""
+[23.080s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/ament_index/resource_index/package_run_dependencies/go2_nav
+[23.080s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/ament_index/resource_index/parent_prefix_path/go2_nav
+[23.080s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/environment/ament_prefix_path.dsv
+[23.080s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/environment/path.dsv
+[23.080s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/local_setup.bash
+[23.081s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/local_setup.sh
+[23.081s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/local_setup.zsh
+[23.081s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/local_setup.dsv
+[23.081s] -- Installing: /home/an/go2_v5/install/go2_nav/share/go2_nav/package.dsv
+[23.081s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/ament_index/resource_index/packages/go2_nav
+[23.081s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/cmake/go2_navConfig.cmake
+[23.081s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/cmake/go2_navConfig-version.cmake
+[23.081s] -- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/package.xml
+[23.083s] Invoked command in '/home/an/go2_v5/build/go2_nav' returned '0': AMENT_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v5/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/an/go2_v5/build/go2_nav

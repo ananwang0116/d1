@@ -1,0 +1,6 @@
+[console_scripts]
+task_cli = go2_task.task_cli:main
+task_executor = go2_task.task_executor:main
+task_preflight = go2_task.task_preflight:main
+task_realtime = go2_task.realtime:main
+

@@ -1,0 +1,29 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from go2_msgs/msg/Event.msg
+// generated code does not contain a copyright notice
+
+#include "diagnostic_msgs/msg/KeyValue.idl"
+#include "std_msgs/msg/Header.idl"
+
+module go2_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "One decision or state change (spec P7 / section 8). Published on /<layer>_event and appended to <run>/events.log." "\n"
+      "Text form: \" <name> key=value key=value\"")
+    struct Event {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "dev | loc | per | mot | safe | task | run")
+      string layer;
+
+      @verbatim (language="comment", text=
+        "upper-case event name, e.g. LIMIT, SKIP, START")
+      string name;
+
+      @verbatim (language="comment", text=
+        "key = value pairs, keys carry units (gap_m, used_s)")
+      sequence<diagnostic_msgs::msg::KeyValue> fields;
+    };
+  };
+};

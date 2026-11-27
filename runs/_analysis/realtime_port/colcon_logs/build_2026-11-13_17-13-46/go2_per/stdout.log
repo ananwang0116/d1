@@ -1,0 +1,28 @@
+running develop
+running egg_info
+creating go2_per.egg-info
+writing go2_per.egg-info/PKG-INFO
+writing dependency_links to go2_per.egg-info/dependency_links.txt
+writing entry points to go2_per.egg-info/entry_points.txt
+writing requirements to go2_per.egg-info/requires.txt
+writing top-level names to go2_per.egg-info/top_level.txt
+writing manifest file 'go2_per.egg-info/SOURCES.txt'
+reading manifest file 'go2_per.egg-info/SOURCES.txt'
+writing manifest file 'go2_per.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/lib/python3.10/site-packages/go2-per.egg-link (link to .)
+Installing per_evidence script to /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/lib/go2_per
+Installing per_map script to /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/lib/go2_per
+Installing per_online_map script to /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/lib/go2_per
+Installing per_realtime_evidence script to /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/lib/go2_per
+Installing per_scan script to /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/lib/go2_per
+
+Installed /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_per
+running symlink_data
+creating /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/share/ament_index
+creating /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/share/ament_index/resource_index
+creating /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/share/ament_index/resource_index/packages
+symbolically linking /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_per/resource/go2_per -> /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/share/ament_index/resource_index/packages
+symbolically linking /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_per/package.xml -> /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/share/go2_per
+creating /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/share/go2_per/config
+symbolically linking /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_per/config/README.md -> /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/share/go2_per/config

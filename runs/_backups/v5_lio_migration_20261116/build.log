@@ -1,0 +1,315 @@
+Starting >>> legkilo
+-- The C compiler identification is GNU 12.3.0
+-- The CXX compiler identification is GNU 12.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- CMake build type: Release
+-- LegKilo ROS version: 2
+-- Checking for module 'eigen3'
+--   Found eigen3, version 3.4.0
+-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+-- Checking for module 'libusb-1.0'
+--   Found libusb-1.0, version 1.0.25
+-- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+-- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+-- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+** WARNING ** io features related to pcap will be disabled
+** WARNING ** io features related to png will be disabled
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  
+-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+-- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") 
+-- Found MPI: TRUE (found version "3.1") found components: C 
+-- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+-- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") 
+-- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+-- Found X11: /usr/include   
+-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+-- Looking for gethostbyname
+-- Looking for gethostbyname - found
+-- Looking for connect
+-- Looking for connect - found
+-- Looking for remove
+-- Looking for remove - found
+-- Looking for shmat
+-- Looking for shmat - found
+-- Looking for IceConnectionNumber in ICE
+-- Looking for IceConnectionNumber in ICE - found
+-- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") 
+-- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  
+-- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") 
+-- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") 
+-- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+-- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  
+-- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") 
+-- Found utf8cpp: /usr/include/utf8cpp  
+-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+-- Checking for module 'flann'
+--   Found flann, version 1.9.1
+-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+-- looking for PCL_COMMON
+-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+-- looking for PCL_OCTREE
+-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+-- looking for PCL_IO
+-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+-- looking for PCL_KDTREE
+-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+-- looking for PCL_SEARCH
+-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+-- looking for PCL_SAMPLE_CONSENSUS
+-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+-- looking for PCL_FILTERS
+-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+-- Found PCL: pcl_common;pcl_octree;pcl_io;pcl_kdtree;pcl_search;pcl_sample_consensus;pcl_filters;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN  
+-- Found Glog: /usr/include  
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem system 
+-- Found required Ceres dependency: Eigen version 3.4.0 in /usr/include/eigen3
+-- Found required Ceres dependency: glog
+-- Found required Ceres dependency: gflags
+-- Found Ceres version: 2.0.0 installed in: /usr with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, CXSparse, SchurSpecializations, Multithreading]
+-- Found OpenMP_C: -fopenmp (found version "4.5") 
+-- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+-- Found OpenMP: TRUE (found version "4.5")  
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)
+-- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)
+-- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /tmp/wganavi_lio_build/legkilo
+[  2%] Building CXX object CMakeFiles/pmc.dir/thirdparty/pmc/pmc_heu.cpp.o
+[  4%] Building CXX object CMakeFiles/pmc.dir/thirdparty/pmc/pmc_maxclique.cpp.o
+[  7%] Building CXX object CMakeFiles/pmc.dir/thirdparty/pmc/pmcx_maxclique.cpp.o
+[  9%] Building CXX object CMakeFiles/pmc.dir/thirdparty/pmc/pmcx_maxclique_basic.cpp.o
+[ 12%] Building CXX object CMakeFiles/pmc.dir/thirdparty/pmc/pmc_cores.cpp.o
+[ 14%] Building CXX object CMakeFiles/pmc.dir/thirdparty/pmc/pmc_utils.cpp.o
+[ 17%] Building CXX object CMakeFiles/pmc.dir/thirdparty/pmc/pmc_graph.cpp.o
+[ 19%] Building CXX object CMakeFiles/pmc.dir/thirdparty/pmc/pmc_clique_utils.cpp.o
+[ 21%] Linking CXX static library libpmc.a
+[ 21%] Built target pmc
+[ 24%] Building CXX object CMakeFiles/robin.dir/thirdparty/robin/src/core.cpp.o
+[ 26%] Building CXX object CMakeFiles/robin.dir/thirdparty/robin/src/graph_core.cpp.o
+[ 29%] Building CXX object CMakeFiles/robin.dir/thirdparty/robin/src/graph_solvers.cpp.o
+[ 31%] Building CXX object CMakeFiles/robin.dir/thirdparty/robin/src/pkc.cpp.o
+[ 34%] Building CXX object CMakeFiles/robin.dir/thirdparty/robin/src/problems.cpp.o
+[ 36%] Building CXX object CMakeFiles/robin.dir/thirdparty/robin/src/robin.cpp.o
+[ 39%] Building CXX object CMakeFiles/robin.dir/thirdparty/robin/src/utils.cpp.o
+[ 41%] Linking CXX static library librobin.a
+[ 41%] Built target robin
+[ 43%] Building CXX object CMakeFiles/kiss_matcher.dir/thirdparty/kiss_matcher/core/kiss_matcher/ROBINMatching.cpp.o
+In file included from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/kdtree_index.h:46,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/all_indices.h:36,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/flann.hpp:45,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/ROBINMatching.hpp:20,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/ROBINMatching.cpp:9:
+/home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/util/heap.h:108:35: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+  108 |     struct CompareT : public std::binary_function<T,T,bool>
+      |                                   ^~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/string:48,
+                 from /usr/include/c++/12/bits/locale_classes.h:40,
+                 from /usr/include/c++/12/bits/ios_base.h:41,
+                 from /usr/include/c++/12/ios:42,
+                 from /usr/include/c++/12/istream:38,
+                 from /usr/include/c++/12/fstream:38,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/ROBINMatching.hpp:12:
+/usr/include/c++/12/bits/stl_function.h:131:12: note: declared here
+  131 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+[ 46%] Building CXX object CMakeFiles/kiss_matcher.dir/thirdparty/kiss_matcher/core/kiss_matcher/FasterPFH.cpp.o
+[Processing: legkilo]
+[ 48%] Building CXX object CMakeFiles/kiss_matcher.dir/thirdparty/kiss_matcher/core/kiss_matcher/KISSMatcher.cpp.o
+In file included from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/kdtree_index.h:46,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/all_indices.h:36,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/flann.hpp:45,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/ROBINMatching.hpp:20,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/KISSMatcher.hpp:25,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/KISSMatcher.cpp:9:
+/home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/util/heap.h:108:35: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+  108 |     struct CompareT : public std::binary_function<T,T,bool>
+      |                                   ^~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/string:48,
+                 from /usr/include/c++/12/bits/locale_classes.h:40,
+                 from /usr/include/c++/12/bits/ios_base.h:41,
+                 from /usr/include/c++/12/ios:42,
+                 from /usr/include/c++/12/ostream:38,
+                 from /usr/include/c++/12/iostream:39,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/KISSMatcher.hpp:11:
+/usr/include/c++/12/bits/stl_function.h:131:12: note: declared here
+  131 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+[ 51%] Building CXX object CMakeFiles/kiss_matcher.dir/thirdparty/kiss_matcher/core/kiss_matcher/GncSolver.cpp.o
+[ 53%] Linking CXX static library libkiss_matcher.a
+[ 53%] Built target kiss_matcher
+[ 56%] Building CXX object CMakeFiles/legkilo.lib.dir/src/preprocess/lidar_processing.cc.o
+[ 58%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/frontend/State.cc.o
+[ 60%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/frontend/KILO.cc.o
+[Processing: legkilo]
+[ 63%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/frontend/eskf.cc.o
+[ 65%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/frontend/gaussian_voxel_map.cc.o
+[Processing: legkilo]
+[ 68%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/backend/backend.cc.o
+[ 70%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/backend/submap.cc.o
+[Processing: legkilo]
+[ 73%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/backend/factor_graph/factor_graph.cc.o
+[ 75%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/backend/loop_closure/loop_detector/euclidean_method.cc.o
+[ 78%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/backend/loop_closure/loop_closure.cc.o
+In file included from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/kdtree_index.h:46,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/all_indices.h:36,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/flann.hpp:45,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/ROBINMatching.hpp:20,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/KISSMatcher.hpp:25,
+                 from /home/an/go2_v5/src/legkilo/src/core/slam/backend/loop_closure/loop_closure.cc:11:
+/home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/util/heap.h:108:35: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+  108 |     struct CompareT : public std::binary_function<T,T,bool>
+      |                                   ^~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/string:48,
+                 from /usr/include/c++/12/stdexcept:39,
+                 from /usr/include/c++/12/system_error:41,
+                 from /usr/include/c++/12/bits/std_mutex.h:39,
+                 from /usr/include/c++/12/condition_variable:39,
+                 from /home/an/go2_v5/src/legkilo/src/core/slam/backend/loop_closure/loop_closure.h:5,
+                 from /home/an/go2_v5/src/legkilo/src/core/slam/backend/loop_closure/loop_closure.cc:1:
+/usr/include/c++/12/bits/stl_function.h:131:12: note: declared here
+  131 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+[ 80%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/tool/slam_result_saver.cc.o
+[Processing: legkilo]
+[ 82%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/tool/tiled_map.cc.o
+[ 85%] Building CXX object CMakeFiles/legkilo.lib.dir/src/interface/common/options.cc.o
+[ 87%] Building CXX object CMakeFiles/legkilo.lib.dir/src/interface/ros2/ros_interface.cc.o
+[ 90%] Linking CXX static library liblegkilo.lib.a
+[Processing: legkilo]
+[ 90%] Built target legkilo.lib
+[ 92%] Building CXX object CMakeFiles/legkilo_node.dir/src/apps/leg_kilo_node_ros2.cc.o
+[ 95%] Linking CXX executable legkilo_node
+[ 95%] Built target legkilo_node
+[ 97%] Building CXX object CMakeFiles/legkilo_save_map.dir/src/apps/save_map_cli.cc.o
+[100%] Linking CXX executable legkilo_save_map
+[100%] Built target legkilo_save_map
+-- Install configuration: "Release"
+-- Installing: /tmp/wganavi_lio_install/legkilo/lib/legkilo/legkilo_node
+-- Set runtime path of "/tmp/wganavi_lio_install/legkilo/lib/legkilo/legkilo_node" to ""
+-- Installing: /tmp/wganavi_lio_install/legkilo/lib/legkilo/legkilo_save_map
+-- Set runtime path of "/tmp/wganavi_lio_install/legkilo/lib/legkilo/legkilo_save_map" to ""
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/config
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/config/viewer_background.png
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/config/go2_mid360.yaml
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/config/reference_legkilo_go1_velodyne.yaml
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/rviz
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/rviz/legkilo_robot.rviz
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/rviz/legkilo.rviz
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/launch
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/launch/kilo_go2.launch.py
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/ament_index/resource_index/package_run_dependencies/legkilo
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/ament_index/resource_index/parent_prefix_path/legkilo
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/environment/ament_prefix_path.sh
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/environment/ament_prefix_path.dsv
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/environment/path.sh
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/environment/path.dsv
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/local_setup.bash
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/local_setup.sh
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/local_setup.zsh
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/local_setup.dsv
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/package.dsv
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/ament_index/resource_index/packages/legkilo
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/cmake/legkiloConfig.cmake
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/cmake/legkiloConfig-version.cmake
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/package.xml
+--- stderr: legkilo
+** WARNING ** io features related to pcap will be disabled
+** WARNING ** io features related to png will be disabled
+In file included from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/kdtree_index.h:46,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/all_indices.h:36,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/flann.hpp:45,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/ROBINMatching.hpp:20,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/ROBINMatching.cpp:9:
+/home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/util/heap.h:108:35: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+  108 |     struct CompareT : public std::binary_function<T,T,bool>
+      |                                   ^~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/string:48,
+                 from /usr/include/c++/12/bits/locale_classes.h:40,
+                 from /usr/include/c++/12/bits/ios_base.h:41,
+                 from /usr/include/c++/12/ios:42,
+                 from /usr/include/c++/12/istream:38,
+                 from /usr/include/c++/12/fstream:38,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/ROBINMatching.hpp:12:
+/usr/include/c++/12/bits/stl_function.h:131:12: note: declared here
+  131 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+In file included from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/kdtree_index.h:46,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/all_indices.h:36,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/flann.hpp:45,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/ROBINMatching.hpp:20,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/KISSMatcher.hpp:25,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/KISSMatcher.cpp:9:
+/home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/util/heap.h:108:35: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+  108 |     struct CompareT : public std::binary_function<T,T,bool>
+      |                                   ^~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/string:48,
+                 from /usr/include/c++/12/bits/locale_classes.h:40,
+                 from /usr/include/c++/12/bits/ios_base.h:41,
+                 from /usr/include/c++/12/ios:42,
+                 from /usr/include/c++/12/ostream:38,
+                 from /usr/include/c++/12/iostream:39,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/KISSMatcher.hpp:11:
+/usr/include/c++/12/bits/stl_function.h:131:12: note: declared here
+  131 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+In file included from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/kdtree_index.h:46,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/algorithms/all_indices.h:36,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/flann.hpp:45,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/ROBINMatching.hpp:20,
+                 from /home/an/go2_v5/src/legkilo/thirdparty/kiss_matcher/core/kiss_matcher/KISSMatcher.hpp:25,
+                 from /home/an/go2_v5/src/legkilo/src/core/slam/backend/loop_closure/loop_closure.cc:11:
+/home/an/go2_v5/src/legkilo/thirdparty/flann/include/flann/util/heap.h:108:35: warning: ‘template<class _Arg1, class _Arg2, class _Result> struct std::binary_function’ is deprecated [-Wdeprecated-declarations]
+  108 |     struct CompareT : public std::binary_function<T,T,bool>
+      |                                   ^~~~~~~~~~~~~~~
+In file included from /usr/include/c++/12/string:48,
+                 from /usr/include/c++/12/stdexcept:39,
+                 from /usr/include/c++/12/system_error:41,
+                 from /usr/include/c++/12/bits/std_mutex.h:39,
+                 from /usr/include/c++/12/condition_variable:39,
+                 from /home/an/go2_v5/src/legkilo/src/core/slam/backend/loop_closure/loop_closure.h:5,
+                 from /home/an/go2_v5/src/legkilo/src/core/slam/backend/loop_closure/loop_closure.cc:1:
+/usr/include/c++/12/bits/stl_function.h:131:12: note: declared here
+  131 |     struct binary_function
+      |            ^~~~~~~~~~~~~~~
+---
+Finished <<< legkilo [3min 21s]
+
+Summary: 1 package finished [3min 22s]
+  1 package had stderr output: legkilo

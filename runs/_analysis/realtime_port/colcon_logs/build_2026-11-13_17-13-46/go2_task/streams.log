@@ -1,0 +1,29 @@
+[0.749s] Invoking command in '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_task': AMENT_PREFIX_PATH=/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs:/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_per:/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_task/build --no-deps symlink_data
+[0.965s] running develop
+[1.097s] running egg_info
+[1.097s] creating go2_task.egg-info
+[1.097s] writing go2_task.egg-info/PKG-INFO
+[1.097s] writing dependency_links to go2_task.egg-info/dependency_links.txt
+[1.097s] writing entry points to go2_task.egg-info/entry_points.txt
+[1.097s] writing requirements to go2_task.egg-info/requires.txt
+[1.098s] writing top-level names to go2_task.egg-info/top_level.txt
+[1.098s] writing manifest file 'go2_task.egg-info/SOURCES.txt'
+[1.099s] reading manifest file 'go2_task.egg-info/SOURCES.txt'
+[1.099s] writing manifest file 'go2_task.egg-info/SOURCES.txt'
+[1.101s] running build_ext
+[1.101s] Creating /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/lib/python3.10/site-packages/go2-task.egg-link (link to .)
+[1.101s] Installing task_cli script to /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/lib/go2_task
+[1.101s] Installing task_executor script to /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/lib/go2_task
+[1.102s] Installing task_preflight script to /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/lib/go2_task
+[1.102s] Installing task_realtime script to /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/lib/go2_task
+[1.102s] 
+[1.102s] Installed /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_task
+[1.102s] running symlink_data
+[1.102s] creating /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/share/ament_index
+[1.102s] creating /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/share/ament_index/resource_index
+[1.102s] creating /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/share/ament_index/resource_index/packages
+[1.102s] symbolically linking /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_task/resource/go2_task -> /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/share/ament_index/resource_index/packages
+[1.102s] symbolically linking /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_task/package.xml -> /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/share/go2_task
+[1.102s] creating /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/share/go2_task/config
+[1.102s] symbolically linking /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_task/config/README.md -> /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/share/go2_task/config
+[1.123s] Invoked command in '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_task' returned '0': AMENT_PREFIX_PATH=/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs:/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_per:/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_per/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_task/build --no-deps symlink_data

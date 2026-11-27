@@ -1,0 +1,15 @@
+# Experimental geometry. No independent optical-centre/body-IMU calibration exists.
+# front_cloud.py already maps raw points with x=z, y=y, z=-x+0.5.
+# Do not add height a second time and never feed that cloud into Leg-KILO.
+raw_cloud: /front_lidar
+perception_cloud: /dev_lidar_cloud
+perception_frame: v5_front_ground
+assumed_lidar_height_m: 0.5
+# Only horizontal candidate offset is applied to the already ground-height cloud.
+# Source: dual-IMU lever-arm estimate; lidar optical origin may differ from lidar IMU.
+front_ground_x_m: 0.348
+front_ground_y_m: 0.003
+front_ground_z_m: 0.0
+# base is defined as body-IMU planar ground projection in this test; not measured body height.
+base_convention: body_imu_planar_ground_projection
+calibration_status: experimental_candidate

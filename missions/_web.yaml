@@ -1,0 +1,16 @@
+waypoints:
+- name: 点1
+  x: 8.913
+  y: -0.503
+  radius_m: 0.4
+  yaw: 0.147
+- name: 点2
+  x: 11.776
+  y: -0.717
+  radius_m: 0.4
+  yaw: 0.093
+- name: 点3
+  x: 15.808
+  y: -0.795
+  radius_m: 0.4
+  yaw: 0.133

@@ -1,0 +1,115 @@
+FFF.....                                                                 [100%]
+=================================== FAILURES ===================================
+_ test_optional_heading_is_preserved_when_dispatching_to_original_executor[None] _
+
+yaw = None
+
+    @pytest.mark.parametrize('yaw', [None, 0., 1.2])
+    def test_optional_heading_is_preserved_when_dispatching_to_original_executor(yaw):
+        node=SimpleNamespace(pending={'x':1.,'y':2.,'yaw':yaw},
+                             get_clock=lambda:SimpleNamespace(now=lambda:Time(seconds=1)),
+                             goal_pub=Mock(),event=Mock())
+>       Realtime.dispatch(node)
+
+src/go2_task/test/test_realtime_dispatch.py:16: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = namespace(pending=None, get_clock=<function test_optional_heading_is_preserved_when_dispatching_to_original_executor.<... dispatch_stamp=1000000000, accepted_task=False, goal_at=8821.676022083, phase='navigating', reason='planner_approved')
+
+    def dispatch(self):
+        m=PoseStamped();m.header.frame_id='map';m.header.stamp=self.get_clock().now().to_msg()
+        m.pose.position.x=self.pending['x'];m.pose.position.y=self.pending['y']
+        yaw=self.pending.get('yaw')
+        if yaw is not None:
+            m.pose.orientation.z=math.sin(yaw/2)
+            m.pose.orientation.w=math.cos(yaw/2)
+        else:
+            # Quaternion's ROS default may be identity (w=1), which requests yaw=0.
+            # Explicit zeros preserve task_executor's no-final-heading convention.
+            m.pose.orientation.x=m.pose.orientation.y=m.pose.orientation.z=m.pose.orientation.w=0.
+        self.goal=dict(self.pending);self.pending=None
+        self.dispatch_stamp=self.get_clock().now().nanoseconds
+        self.goal_pub.publish(m)
+        self.accepted_task=False;self.goal_at=time.monotonic()
+        self.phase,self.reason='navigating','planner_approved'
+>       self.event('REALTIME_GOAL', mode=self.mode,x=self.goal['x'],y=self.goal['y'])
+E       AttributeError: 'types.SimpleNamespace' object has no attribute 'mode'
+
+src/go2_task/go2_task/realtime.py:287: AttributeError
+_ test_optional_heading_is_preserved_when_dispatching_to_original_executor[0.0] _
+
+yaw = 0.0
+
+    @pytest.mark.parametrize('yaw', [None, 0., 1.2])
+    def test_optional_heading_is_preserved_when_dispatching_to_original_executor(yaw):
+        node=SimpleNamespace(pending={'x':1.,'y':2.,'yaw':yaw},
+                             get_clock=lambda:SimpleNamespace(now=lambda:Time(seconds=1)),
+                             goal_pub=Mock(),event=Mock())
+>       Realtime.dispatch(node)
+
+src/go2_task/test/test_realtime_dispatch.py:16: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = namespace(pending=None, get_clock=<function test_optional_heading_is_preserved_when_dispatching_to_original_executor.<... dispatch_stamp=1000000000, accepted_task=False, goal_at=8821.717125957, phase='navigating', reason='planner_approved')
+
+    def dispatch(self):
+        m=PoseStamped();m.header.frame_id='map';m.header.stamp=self.get_clock().now().to_msg()
+        m.pose.position.x=self.pending['x'];m.pose.position.y=self.pending['y']
+        yaw=self.pending.get('yaw')
+        if yaw is not None:
+            m.pose.orientation.z=math.sin(yaw/2)
+            m.pose.orientation.w=math.cos(yaw/2)
+        else:
+            # Quaternion's ROS default may be identity (w=1), which requests yaw=0.
+            # Explicit zeros preserve task_executor's no-final-heading convention.
+            m.pose.orientation.x=m.pose.orientation.y=m.pose.orientation.z=m.pose.orientation.w=0.
+        self.goal=dict(self.pending);self.pending=None
+        self.dispatch_stamp=self.get_clock().now().nanoseconds
+        self.goal_pub.publish(m)
+        self.accepted_task=False;self.goal_at=time.monotonic()
+        self.phase,self.reason='navigating','planner_approved'
+>       self.event('REALTIME_GOAL', mode=self.mode,x=self.goal['x'],y=self.goal['y'])
+E       AttributeError: 'types.SimpleNamespace' object has no attribute 'mode'
+
+src/go2_task/go2_task/realtime.py:287: AttributeError
+_ test_optional_heading_is_preserved_when_dispatching_to_original_executor[1.2] _
+
+yaw = 1.2
+
+    @pytest.mark.parametrize('yaw', [None, 0., 1.2])
+    def test_optional_heading_is_preserved_when_dispatching_to_original_executor(yaw):
+        node=SimpleNamespace(pending={'x':1.,'y':2.,'yaw':yaw},
+                             get_clock=lambda:SimpleNamespace(now=lambda:Time(seconds=1)),
+                             goal_pub=Mock(),event=Mock())
+>       Realtime.dispatch(node)
+
+src/go2_task/test/test_realtime_dispatch.py:16: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = namespace(pending=None, get_clock=<function test_optional_heading_is_preserved_when_dispatching_to_original_executor.<... dispatch_stamp=1000000000, accepted_task=False, goal_at=8821.725025794, phase='navigating', reason='planner_approved')
+
+    def dispatch(self):
+        m=PoseStamped();m.header.frame_id='map';m.header.stamp=self.get_clock().now().to_msg()
+        m.pose.position.x=self.pending['x'];m.pose.position.y=self.pending['y']
+        yaw=self.pending.get('yaw')
+        if yaw is not None:
+            m.pose.orientation.z=math.sin(yaw/2)
+            m.pose.orientation.w=math.cos(yaw/2)
+        else:
+            # Quaternion's ROS default may be identity (w=1), which requests yaw=0.
+            # Explicit zeros preserve task_executor's no-final-heading convention.
+            m.pose.orientation.x=m.pose.orientation.y=m.pose.orientation.z=m.pose.orientation.w=0.
+        self.goal=dict(self.pending);self.pending=None
+        self.dispatch_stamp=self.get_clock().now().nanoseconds
+        self.goal_pub.publish(m)
+        self.accepted_task=False;self.goal_at=time.monotonic()
+        self.phase,self.reason='navigating','planner_approved'
+>       self.event('REALTIME_GOAL', mode=self.mode,x=self.goal['x'],y=self.goal['y'])
+E       AttributeError: 'types.SimpleNamespace' object has no attribute 'mode'
+
+src/go2_task/go2_task/realtime.py:287: AttributeError
+=========================== short test summary info ============================
+FAILED src/go2_task/test/test_realtime_dispatch.py::test_optional_heading_is_preserved_when_dispatching_to_original_executor[None]
+FAILED src/go2_task/test/test_realtime_dispatch.py::test_optional_heading_is_preserved_when_dispatching_to_original_executor[0.0]
+FAILED src/go2_task/test/test_realtime_dispatch.py::test_optional_heading_is_preserved_when_dispatching_to_original_executor[1.2]
+3 failed, 5 passed in 0.48s

@@ -1,0 +1,20 @@
+/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp: In member function ‘void MotNav::on_check(std::shared_ptr<go2_msgs::srv::NavCheck_Request_<std::allocator<void> > >, std::shared_ptr<go2_msgs::srv::NavCheck_Response_<std::allocator<void> > >)’:
+/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:814:10: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_off’
+  814 |     res->leg_path_off.push_back(0);
+      |          ^~~~~~~~~~~~
+/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:820:14: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_x’
+  820 |         res->leg_path_x.push_back(q.x);
+      |              ^~~~~~~~~~
+/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:821:14: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_y’
+  821 |         res->leg_path_y.push_back(q.y);
+      |              ^~~~~~~~~~
+/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:823:12: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_off’
+  823 |       res->leg_path_off.push_back(static_cast<uint32_t>(res->leg_path_x.size()));
+      |            ^~~~~~~~~~~~
+/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:823:62: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_x’
+  823 |      res->leg_path_off.push_back(static_cast<uint32_t>(res->leg_path_x.size()));
+      |                                                             ^~~~~~~~~~
+
+gmake[2]: *** [CMakeFiles/mot_nav.dir/build.make:76: CMakeFiles/mot_nav.dir/src/mot_nav.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:157: CMakeFiles/mot_nav.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

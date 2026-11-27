@@ -1,0 +1,12 @@
+{
+  "source": "/home/cat/ros2_ws/projects/go2_navigation/third_party/localization/LIO-SAM",
+  "destination": "/home/an/Desktop/LIO-SAM",
+  "files": 28,
+  "bytes": 236971,
+  "hashes_match": true,
+  "extras": [
+    "board_config",
+    "board_patches"
+  ],
+  "runtime_data_copied": false
+}

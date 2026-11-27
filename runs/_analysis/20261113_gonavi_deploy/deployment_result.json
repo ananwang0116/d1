@@ -1,0 +1,26 @@
+{
+  "target": "/home/cat/ros2_ws/gonavi",
+  "dog_pc_ip": "192.168.12.1",
+  "dog_internal_ip": "192.168.123.161",
+  "board_ip": "192.168.123.18",
+  "board_hardware_serial": "c44b83a8ca3c5f4a",
+  "source_manifest_fingerprint": "069fad6147d29650",
+  "build_packages": 14,
+  "colcon_tests": {
+    "tests": 135,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "verify_pytests": {
+    "passed": 103,
+    "skipped": 1
+  },
+  "map_preflight": "PASS",
+  "navigation_map": "not uploaded; strict board_verify reports missing map",
+  "dds_probe": "8 seconds; matched publisher=1; samples=7; depth1 probe does not measure rate",
+  "old_remote_directory_deleted": "/home/cat/ros2_ws/go2_v3",
+  "remaining_disk_gib": 16.4,
+  "no_robot_stack_started": true,
+  "old_directory_origin": "unconfirmed; user confirms two separate boards and separate dog Ethernet cables"
+}

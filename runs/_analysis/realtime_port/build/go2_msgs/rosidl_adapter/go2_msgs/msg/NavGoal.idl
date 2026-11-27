@@ -1,0 +1,56 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from go2_msgs/msg/NavGoal.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module go2_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "/mot_nav_goal from task_executor to mot_nav (replaces the Nav2 ComputePathToPose / FollowPath actions)." "\n"
+      "One goal at a time. Re-send it about once a second as a keep-alive: mot_nav treats a goal that was not refreshed for" "\n"
+      "goal_timeout_s as cancelled (the executor died -> the dog stops). A new `id` forces a fresh plan; active=false cancels." "\n"
+      "" "\n"
+      "Two kinds of goal:" "\n"
+      "  point goal  (follow_path=false): plan with A* from the dog to (x, y)." "\n"
+      "  path goal   (follow_path=true):  follow the taught polyline path_x/path_y (map frame) as it is: no A* on it. A far-off dog" "\n"
+      "              first joins it (A* to the nearest path point); a blocked stretch is detoured (A* to a later path point)." "\n"
+      "              (x, y) is the path's last point." "\n"
+      "After arriving (body centre within radius_m), use_yaw=true makes mot_nav turn on the spot to `yaw` and only then report ARRIVED.")
+    struct NavGoal {
+      std_msgs::msg::Header header;
+
+      string id;
+
+      boolean active;
+
+      @verbatim (language="comment", text=
+        "frame map")
+      @unit (value="m")
+      double x;
+
+      double y;
+
+      @verbatim (language="comment", text=
+        "arrived = body centre within this radius")
+      double radius_m;
+
+      @verbatim (language="comment", text=
+        "100 = speeds.yaml limits; the executor lowers it while localisation is DEGRADED")
+      double speed_pct;
+
+      boolean use_yaw;
+
+      @verbatim (language="comment", text=
+        "frame map, only when use_yaw")
+      @unit (value="rad")
+      double yaw;
+
+      boolean follow_path;
+
+      sequence<double> path_x;
+
+      sequence<double> path_y;
+    };
+  };
+};

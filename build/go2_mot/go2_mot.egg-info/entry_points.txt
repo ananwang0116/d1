@@ -1,0 +1,4 @@
+[console_scripts]
+mot_cmd_mux = go2_mot.mot_cmd_mux:main
+mot_recover = go2_mot.mot_recover:main
+

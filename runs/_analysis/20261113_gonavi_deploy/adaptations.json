@@ -1,0 +1,18 @@
+{
+  "target": "/home/cat/ros2_ws/gonavi",
+  "adapted_files": [
+    "tools/board_lio_start.sh",
+    "tools/board_lio_stop.sh",
+    "tools/board_prepare.sh",
+    "tools/board_up.sh",
+    "tools/board_verify.sh",
+    "tools/push_dog_dds.sh",
+    "go2_env_board.sh"
+  ],
+  "replacements": [
+    "workspace go2_v3 -> gonavi",
+    "dog 192.168.13.1 -> 192.168.12.1",
+    "verify no longer requires unrelated legacy directories to be absent",
+    "board-local DDS fetch uses root@192.168.123.161; PC uses root@192.168.12.1"
+  ]
+}

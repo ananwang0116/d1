@@ -1,0 +1,20 @@
+# Current robot planar body footprint, length/width supplied by user.
+# Tuned braking parameters for low-speed obstacle avoidance (0.5 m/s -> 0.50 m braking + 0.10 m stop gap = 0.60 m).
+# Reaction 0.5s, decel 0.5m/s^2; requires real stop-distance verification on site.
+# mid360_* are UNUSED legacy loader schema slots, all zero; they are NOT this robot mount.
+body_half_length_m: 0.55
+body_half_width_m: 0.2
+loc_sigma_m: 0.1
+brake_decel_mps2: 0.5
+brake_reaction_s: 0.5
+safe_stop_gap_m: 0.1
+avoid_gap_m: 0.2
+waypoint_margin_m: 0.1
+waypoint_clearance_m: 0.3
+arrive_radius_m: 0.4
+mid360_x_m: 0.0
+mid360_y_m: 0.0
+mid360_z_m: 0.0
+mid360_roll_deg: 0.0
+mid360_pitch_deg: 0.0
+mid360_yaw_deg: 0.0

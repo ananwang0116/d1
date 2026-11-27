@@ -1,0 +1,455 @@
+Log file created at: 2026/10/26 17:32:01
+Running on machine: u
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1026 17:32:01.842535 48993 glog_utils.hpp:129] Pruned 1 old log files (keep per level = 20) — oldest deleted about 1 days old.
+I1026 17:32:01.842662 48993 ros_interface.cc:41] Ros2 Interface is being Constructed
+I1026 17:32:01.845981 48993 yaml_helper.hpp:64] YAML Key:  lidar_topic = /dev_lidar_cloud
+I1026 17:32:01.846006 48993 yaml_helper.hpp:64] YAML Key:  sensor_type = LIO
+I1026 17:32:01.846019 48993 yaml_helper.hpp:80] YAML Key: redundancy = true
+I1026 17:32:01.846045 48993 yaml_helper.hpp:80] YAML Key: lidar_time_offset = -0.065
+I1026 17:32:01.846076 48993 yaml_helper.hpp:64] YAML Key:  imu_topic = /dev_imu
+I1026 17:32:01.846899 48993 yaml_helper.hpp:64] YAML Key:  sensor_type = LIO
+I1026 17:32:01.846909 48993 KILO.cc:60] SensorType = LIO
+I1026 17:32:01.846930 48993 yaml_helper.hpp:80] YAML Key: vel_process_cov = 20
+I1026 17:32:01.846946 48993 yaml_helper.hpp:80] YAML Key: imu_acc_process_cov = 500
+I1026 17:32:01.846958 48993 yaml_helper.hpp:80] YAML Key: imu_gyr_process_cov = 1000
+I1026 17:32:01.846971 48993 yaml_helper.hpp:80] YAML Key: acc_bias_process_cov = 0.001
+I1026 17:32:01.846984 48993 yaml_helper.hpp:80] YAML Key: gyr_bias_process_cov = 0.001
+I1026 17:32:01.846997 48993 yaml_helper.hpp:64] YAML Key:  imu_acc_meas_noise = 0.1
+I1026 17:32:01.847008 48993 yaml_helper.hpp:64] YAML Key:  imu_gyr_meas_noise = 0.01
+I1026 17:32:01.847018 48993 yaml_helper.hpp:80] YAML Key: p2plane_kernel_threshold = 5
+I1026 17:32:01.847029 48993 yaml_helper.hpp:80] YAML Key: ndt_kernel_threshold = 5
+I1026 17:32:01.847043 48993 yaml_helper.hpp:80] YAML Key: two_step_lidar_eskf = true
+I1026 17:32:01.847048 48993 yaml_helper.hpp:80] YAML Key: p2plane_enable = true
+I1026 17:32:01.847055 48993 yaml_helper.hpp:80] YAML Key: ndt_enable = true
+I1026 17:32:01.847066 48993 yaml_helper.hpp:80] YAML Key: use_state_covariance_for_lidar_points = true
+I1026 17:32:01.847076 48993 yaml_helper.hpp:80] YAML Key: ieskf_max_iterations = 3
+I1026 17:32:01.847106 48993 yaml_helper.hpp:80] YAML Key: gravity = 9.81
+I1026 17:32:01.847114 48993 yaml_helper.hpp:80] YAML Key: init_type = 2
+I1026 17:32:01.847128 48993 yaml_helper.hpp:64] YAML Key:  dept_err = 0.04
+I1026 17:32:01.847137 48993 yaml_helper.hpp:64] YAML Key:  beam_err = 0.2
+I1026 17:32:01.847146 48993 yaml_helper.hpp:64] YAML Key:  voxel_size = 0.5
+I1026 17:32:01.847159 48993 yaml_helper.hpp:80] YAML Key: capacity = 300000
+I1026 17:32:01.847167 48993 yaml_helper.hpp:80] YAML Key: nearby_type = 0
+I1026 17:32:01.847175 48993 yaml_helper.hpp:80] YAML Key: voxel_max_num = 50
+I1026 17:32:01.847183 48993 yaml_helper.hpp:80] YAML Key: planar_ratio = 0.1
+I1026 17:32:01.847193 48993 yaml_helper.hpp:80] YAML Key: planar_thickness = 0.1
+I1026 17:32:01.847201 48993 yaml_helper.hpp:80] YAML Key: ndt_min_points = 5
+I1026 17:32:01.847215 48993 yaml_helper.hpp:80] YAML Key: ndt_jitter = 1e-06
+I1026 17:32:01.847227 48993 yaml_helper.hpp:80] YAML Key: ndt_eigenvalue_regularization = true
+I1026 17:32:01.847239 48993 yaml_helper.hpp:80] YAML Key: ndt_min_eigenvalue = 1e-06
+I1026 17:32:01.847252 48993 yaml_helper.hpp:80] YAML Key: ndt_max_condition = 1000
+I1026 17:32:01.847275 48993 yaml_helper.hpp:64] YAML Key:  extrinsic_T = [0, 0, 0]
+I1026 17:32:01.847289 48993 yaml_helper.hpp:64] YAML Key:  extrinsic_R = [1, 0, 0, 0, 1, 0, 0, 0, 1]
+I1026 17:32:01.847316 48993 yaml_helper.hpp:64] YAML Key:  voxel_grid_resolution = 0.3
+I1026 17:32:01.847325 48993 yaml_helper.hpp:80] YAML Key: voxel_grid_mode = 1
+I1026 17:32:01.847332 48993 yaml_helper.hpp:80] YAML Key: voxel_grid_target_num = 3000
+I1026 17:32:01.847340 48993 yaml_helper.hpp:80] YAML Key: voxel_grid_overshoot = 1.5
+I1026 17:32:01.848110 48993 yaml_helper.hpp:80] YAML Key: kf_trans_threshold = 0.3
+I1026 17:32:01.848129 48993 yaml_helper.hpp:80] YAML Key: kf_degree_threshold = 10
+I1026 17:32:01.848140 48993 yaml_helper.hpp:80] YAML Key: kf_max_num_submap = 20
+I1026 17:32:01.848147 48993 yaml_helper.hpp:80] YAML Key: kf_max_dist_submap = 5
+I1026 17:32:01.848162 48993 yaml_helper.hpp:80] YAML Key: submap_idle_finish_timeout = 1
+I1026 17:32:01.848173 48993 yaml_helper.hpp:80] YAML Key: temp_result_save_folder = go2_run
+I1026 17:32:01.899500 48993 yaml_helper.hpp:80] YAML Key: factor_graph_max_iterations = 100
+I1026 17:32:01.899573 48993 yaml_helper.hpp:80] YAML Key: odom_near_trans_sigma = 0.1
+I1026 17:32:01.899598 48993 yaml_helper.hpp:80] YAML Key: odom_near_rot_sigma_deg = 5
+I1026 17:32:01.899614 48993 yaml_helper.hpp:80] YAML Key: odom_next_trans_sigma_multiplier = 2
+I1026 17:32:01.899628 48993 yaml_helper.hpp:80] YAML Key: odom_next_rot_sigma_multiplier = 2
+I1026 17:32:01.899643 48993 yaml_helper.hpp:80] YAML Key: loopclosure_trans_sigma_multiplier = 10
+I1026 17:32:01.899659 48993 yaml_helper.hpp:80] YAML Key: loopclosure_rot_sigma_multiplier = 4
+I1026 17:32:01.899673 48993 yaml_helper.hpp:80] YAML Key: loopclosure_loss_scale = 3
+I1026 17:32:01.899679 48993 factor_graph.cc:38] FactorGraph is constructed
+I1026 17:32:01.899734 48993 yaml_helper.hpp:80] YAML Key: loop_closure_enable = true
+I1026 17:32:01.900442 48993 yaml_helper.hpp:80] YAML Key: loop_search_radius = 10
+I1026 17:32:01.900457 48993 yaml_helper.hpp:80] YAML Key: loop_min_id_separation = 2
+I1026 17:32:01.900465 48993 yaml_helper.hpp:80] YAML Key: loop_icp_max_corr_dist = 2
+I1026 17:32:01.900475 48993 yaml_helper.hpp:80] YAML Key: loop_icp_inlier_dist_threshold = 0.5
+I1026 17:32:01.900483 48993 yaml_helper.hpp:80] YAML Key: loop_icp_max_iterations = 20
+I1026 17:32:01.900489 48993 yaml_helper.hpp:80] YAML Key: loop_icp_fitness_threshold = 0.7
+I1026 17:32:01.900499 48993 yaml_helper.hpp:80] YAML Key: loop_icp_num_threads = 2
+I1026 17:32:01.900506 48993 yaml_helper.hpp:80] YAML Key: loop_verify_max_attempts = 1
+I1026 17:32:01.900513 48993 yaml_helper.hpp:80] YAML Key: loop_kiss_matcher_enabled = false
+I1026 17:32:01.900520 48993 yaml_helper.hpp:80] YAML Key: loop_kiss_inliers_threshold = 40
+I1026 17:32:01.900527 48993 yaml_helper.hpp:80] YAML Key: loop_kiss_refine_min_id_gap = 100
+I1026 17:32:01.900534 48993 yaml_helper.hpp:80] YAML Key: loop_kiss_use_quatro = true
+I1026 17:32:01.900542 48993 yaml_helper.hpp:80] YAML Key: temp_result_save_folder = go2_run
+I1026 17:32:01.900760 48993 yaml_helper.hpp:80] YAML Key: min_range = 0.5
+I1026 17:32:01.900769 48993 yaml_helper.hpp:80] YAML Key: max_range = 20
+I1026 17:32:01.900775 48993 yaml_helper.hpp:80] YAML Key: filter_num = 1
+I1026 17:32:01.900781 48993 yaml_helper.hpp:64] YAML Key:  time_scale = 1
+I1026 17:32:01.900787 48993 yaml_helper.hpp:64] YAML Key:  lidar_type = 1
+I1026 17:32:01.900792 48993 lidar_processing.cc:5] Lidar Processing is Constructed
+I1026 17:32:01.906737 49027 ros_interface.cc:151] Lidar Loop Begin
+I1026 17:32:02.010608 49029 ros_interface.cc:156] IMU Loop Begin
+I1026 17:32:02.110664 48993 leg_kilo_node_ros2.cc:64] Leg KILO Node Starts
+I1026 17:32:03.086402 48993 KILO.cc:556] Gravity is initialized to  0.000  0.000 -9.810
+I1026 17:32:03.086427 48993 KILO.cc:557] IMU bw is initialized to -0.00309434  0.00329725  0.00223198
+I1026 17:32:03.086436 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1367, down_pts_size: 1367, success_pts_size: 1367, p2p_count: 0, ndt_count: 0}
+I1026 17:32:04.388049 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1637, down_pts_size: 1637, success_pts_size: 1560, p2p_count: 1480, ndt_count: 80}
+I1026 17:32:05.689260 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1446, down_pts_size: 1446, success_pts_size: 1434, p2p_count: 1301, ndt_count: 133}
+I1026 17:32:06.985991 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1392, down_pts_size: 1392, success_pts_size: 1385, p2p_count: 1225, ndt_count: 160}
+I1026 17:32:08.289193 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1611, down_pts_size: 1611, success_pts_size: 1609, p2p_count: 1517, ndt_count: 92}
+I1026 17:32:09.586776 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1466, down_pts_size: 1466, success_pts_size: 1466, p2p_count: 1349, ndt_count: 117}
+I1026 17:32:10.885911 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1343, down_pts_size: 1343, success_pts_size: 1340, p2p_count: 1190, ndt_count: 150}
+I1026 17:32:12.186293 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1642, down_pts_size: 1642, success_pts_size: 1638, p2p_count: 1538, ndt_count: 100}
+I1026 17:32:13.485723 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1485, down_pts_size: 1485, success_pts_size: 1484, p2p_count: 1395, ndt_count: 89}
+I1026 17:32:14.788116 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1353, down_pts_size: 1353, success_pts_size: 1352, p2p_count: 1213, ndt_count: 139}
+I1026 17:32:16.832397 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 0, final cost: 0
+I1026 17:32:17.906433 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1506, down_pts_size: 1506, success_pts_size: 54, p2p_count: 43, ndt_count: 11}
+I1026 17:32:19.208436 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1649, down_pts_size: 1649, success_pts_size: 1439, p2p_count: 1333, ndt_count: 106}
+I1026 17:32:19.347856 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 1, final cost: 4.04207e-29
+I1026 17:32:20.505743 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1221, down_pts_size: 1221, success_pts_size: 1110, p2p_count: 742, ndt_count: 368}
+I1026 17:32:21.808801 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1441, down_pts_size: 1441, success_pts_size: 1391, p2p_count: 953, ndt_count: 438}
+I1026 17:32:23.111357 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1646, down_pts_size: 1646, success_pts_size: 1616, p2p_count: 1014, ndt_count: 602}
+I1026 17:32:24.408712 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1324, down_pts_size: 1324, success_pts_size: 1312, p2p_count: 873, ndt_count: 439}
+I1026 17:32:25.711943 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1333, down_pts_size: 1333, success_pts_size: 1326, p2p_count: 895, ndt_count: 431}
+I1026 17:32:27.012769 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1708, down_pts_size: 1708, success_pts_size: 1706, p2p_count: 1159, ndt_count: 547}
+I1026 17:32:28.310603 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1391, down_pts_size: 1391, success_pts_size: 1389, p2p_count: 900, ndt_count: 489}
+I1026 17:32:29.609596 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1281, down_pts_size: 1281, success_pts_size: 1279, p2p_count: 788, ndt_count: 491}
+I1026 17:32:30.911748 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1698, down_pts_size: 1698, success_pts_size: 1672, p2p_count: 1274, ndt_count: 398}
+I1026 17:32:32.210001 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1367, down_pts_size: 1367, success_pts_size: 1359, p2p_count: 910, ndt_count: 449}
+I1026 17:32:32.417834 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 1, final cost: 6.65258e-26
+I1026 17:32:33.513211 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1244, down_pts_size: 1244, success_pts_size: 1211, p2p_count: 561, ndt_count: 650}
+I1026 17:32:34.814847 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1472, down_pts_size: 1472, success_pts_size: 1456, p2p_count: 503, ndt_count: 953}
+I1026 17:32:36.112499 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1475, down_pts_size: 1475, success_pts_size: 1465, p2p_count: 541, ndt_count: 924}
+I1026 17:32:37.412781 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1267, down_pts_size: 1267, success_pts_size: 1267, p2p_count: 361, ndt_count: 906}
+I1026 17:32:38.714085 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1542, down_pts_size: 1542, success_pts_size: 1531, p2p_count: 916, ndt_count: 615}
+I1026 17:32:40.009169 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1446, down_pts_size: 1446, success_pts_size: 1437, p2p_count: 941, ndt_count: 496}
+I1026 17:32:41.307745 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1134, down_pts_size: 1134, success_pts_size: 1134, p2p_count: 776, ndt_count: 358}
+I1026 17:32:42.612777 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1479, down_pts_size: 1479, success_pts_size: 1476, p2p_count: 1142, ndt_count: 334}
+I1026 17:32:43.908413 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1386, down_pts_size: 1386, success_pts_size: 1379, p2p_count: 1182, ndt_count: 197}
+I1026 17:32:45.211867 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1221, down_pts_size: 1221, success_pts_size: 1213, p2p_count: 1048, ndt_count: 165}
+I1026 17:32:45.674079 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 1, final cost: 3.91494e-25
+I1026 17:32:45.674135 49025 loop_closure.cc:126] Verifying candidate number: 1
+I1026 17:32:45.688120 49025 loop_closure.cc:226] LoopClosure verify [1, 3] id_gap=2 result1_converged=0 result1_error=1039.56 result1_num_inliers=4594 result1_source_inlier_ratio=0.814579 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:32:46.512348 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1307, down_pts_size: 1307, success_pts_size: 1300, p2p_count: 1153, ndt_count: 147}
+I1026 17:32:47.808457 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1435, down_pts_size: 1435, success_pts_size: 1426, p2p_count: 1162, ndt_count: 264}
+I1026 17:32:49.107340 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1181, down_pts_size: 1181, success_pts_size: 1032, p2p_count: 877, ndt_count: 155}
+I1026 17:32:50.408123 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1396, down_pts_size: 1396, success_pts_size: 1357, p2p_count: 1222, ndt_count: 135}
+I1026 17:32:51.708257 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1399, down_pts_size: 1399, success_pts_size: 1394, p2p_count: 1100, ndt_count: 294}
+I1026 17:32:53.007328 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1196, down_pts_size: 1196, success_pts_size: 1159, p2p_count: 751, ndt_count: 408}
+I1026 17:32:54.309037 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1313, down_pts_size: 1313, success_pts_size: 1307, p2p_count: 898, ndt_count: 409}
+I1026 17:32:55.610041 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1390, down_pts_size: 1390, success_pts_size: 1384, p2p_count: 828, ndt_count: 556}
+I1026 17:32:56.908041 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1292, down_pts_size: 1292, success_pts_size: 1260, p2p_count: 766, ndt_count: 494}
+I1026 17:32:58.207973 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1305, down_pts_size: 1305, success_pts_size: 1275, p2p_count: 854, ndt_count: 421}
+I1026 17:32:59.513324 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1404, down_pts_size: 1404, success_pts_size: 1404, p2p_count: 851, ndt_count: 553}
+I1026 17:33:00.807888 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1240, down_pts_size: 1240, success_pts_size: 1239, p2p_count: 618, ndt_count: 621}
+I1026 17:33:02.113214 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1266, down_pts_size: 1266, success_pts_size: 1263, p2p_count: 767, ndt_count: 496}
+I1026 17:33:03.410758 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1437, down_pts_size: 1437, success_pts_size: 1437, p2p_count: 797, ndt_count: 640}
+I1026 17:33:04.710505 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1179, down_pts_size: 1179, success_pts_size: 1173, p2p_count: 519, ndt_count: 654}
+I1026 17:33:06.008879 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1271, down_pts_size: 1271, success_pts_size: 1266, p2p_count: 832, ndt_count: 434}
+I1026 17:33:07.310302 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1362, down_pts_size: 1362, success_pts_size: 1362, p2p_count: 764, ndt_count: 598}
+I1026 17:33:08.611896 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1364, down_pts_size: 1364, success_pts_size: 1333, p2p_count: 1131, ndt_count: 202}
+I1026 17:33:09.912348 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1133, down_pts_size: 1133, success_pts_size: 1133, p2p_count: 780, ndt_count: 353}
+I1026 17:33:11.212886 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1518, down_pts_size: 1518, success_pts_size: 1514, p2p_count: 1200, ndt_count: 314}
+I1026 17:33:11.729598 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 1, final cost: 1.64155e-24
+I1026 17:33:11.729683 49025 loop_closure.cc:126] Verifying candidate number: 3
+I1026 17:33:11.740574 49025 loop_closure.cc:226] LoopClosure verify [1, 4] id_gap=3 result1_converged=0 result1_error=627.357 result1_num_inliers=3892 result1_source_inlier_ratio=0.776426 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:11.742841 49025 loop_closure.cc:226] LoopClosure verify [0, 4] id_gap=4 result1_converged=1 result1_error=0 result1_num_inliers=0 result1_source_inlier_ratio=0 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:11.752929 49025 loop_closure.cc:226] LoopClosure verify [2, 4] id_gap=2 result1_converged=0 result1_error=627.433 result1_num_inliers=4011 result1_source_inlier_ratio=0.796707 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:12.508296 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1331, down_pts_size: 1331, success_pts_size: 1330, p2p_count: 1122, ndt_count: 208}
+I1026 17:33:13.807911 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1054, down_pts_size: 1054, success_pts_size: 1054, p2p_count: 794, ndt_count: 260}
+I1026 17:33:15.109337 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1477, down_pts_size: 1477, success_pts_size: 1468, p2p_count: 1159, ndt_count: 309}
+I1026 17:33:16.408093 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1269, down_pts_size: 1269, success_pts_size: 1266, p2p_count: 1035, ndt_count: 231}
+I1026 17:33:17.706694 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1019, down_pts_size: 1019, success_pts_size: 989, p2p_count: 657, ndt_count: 332}
+I1026 17:33:18.233752 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 1, final cost: 2.36973e-24
+I1026 17:33:18.233839 49025 loop_closure.cc:126] Verifying candidate number: 3
+I1026 17:33:18.243112 49025 loop_closure.cc:226] LoopClosure verify [1, 5] id_gap=4 result1_converged=0 result1_error=393.099 result1_num_inliers=3134 result1_source_inlier_ratio=0.866605 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:18.249787 49025 loop_closure.cc:226] LoopClosure verify [3, 5] id_gap=2 result1_converged=0 result1_error=292.589 result1_num_inliers=3247 result1_source_inlier_ratio=0.927323 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:18.259356 49025 loop_closure.cc:226] LoopClosure verify [2, 5] id_gap=3 result1_converged=0 result1_error=356.399 result1_num_inliers=3136 result1_source_inlier_ratio=0.839926 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:19.010265 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1467, down_pts_size: 1467, success_pts_size: 1324, p2p_count: 780, ndt_count: 544}
+I1026 17:33:20.169504 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.00035e-25
+I1026 17:33:20.169592 49025 loop_closure.cc:126] Verifying candidate number: 5
+I1026 17:33:20.175127 49025 loop_closure.cc:226] LoopClosure verify [0, 6] id_gap=6 result1_converged=0 result1_error=1673.04 result1_num_inliers=3119 result1_source_inlier_ratio=0.339159 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:20.181593 49025 loop_closure.cc:226] LoopClosure verify [3, 6] id_gap=3 result1_converged=1 result1_error=821.666 result1_num_inliers=3337 result1_source_inlier_ratio=0.592713 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:20.189121 49025 loop_closure.cc:226] LoopClosure verify [4, 6] id_gap=2 result1_converged=0 result1_error=504.401 result1_num_inliers=3173 result1_source_inlier_ratio=0.744668 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:20.201009 49025 loop_closure.cc:226] LoopClosure verify [2, 6] id_gap=4 result1_converged=0 result1_error=238.813 result1_num_inliers=3341 result1_source_inlier_ratio=0.970972 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:20.210464 49025 loop_closure.cc:226] LoopClosure verify [1, 6] id_gap=5 result1_converged=0 result1_error=182.46 result1_num_inliers=3340 result1_source_inlier_ratio=0.977784 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:20.312052 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1143, down_pts_size: 1143, success_pts_size: 1141, p2p_count: 971, ndt_count: 170}
+I1026 17:33:21.551011 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 1, final cost: 5.83794e-24
+I1026 17:33:21.551084 49025 loop_closure.cc:126] Verifying candidate number: 3
+I1026 17:33:21.556186 49025 loop_closure.cc:226] LoopClosure verify [0, 7] id_gap=7 result1_converged=0 result1_error=1400.13 result1_num_inliers=2655 result1_source_inlier_ratio=0.335041 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:21.559253 49025 loop_closure.cc:226] LoopClosure verify [4, 7] id_gap=3 result1_converged=1 result1_error=0 result1_num_inliers=0 result1_source_inlier_ratio=0 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:21.564268 49025 loop_closure.cc:226] LoopClosure verify [3, 7] id_gap=4 result1_converged=1 result1_error=2272.94 result1_num_inliers=2649 result1_source_inlier_ratio=0.213798 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1026 17:33:21.607146 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1165, down_pts_size: 1165, success_pts_size: 1009, p2p_count: 674, ndt_count: 335}
+I1026 17:33:22.449767 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.05636e-25
+I1026 17:33:22.909004 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1407, down_pts_size: 1407, success_pts_size: 1262, p2p_count: 1104, ndt_count: 158}
+I1026 17:33:23.169667 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.06156e-25
+I1026 17:33:23.829059 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.13574e-25
+I1026 17:33:24.207191 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1294, down_pts_size: 1294, success_pts_size: 1098, p2p_count: 1023, ndt_count: 75}
+I1026 17:33:24.410059 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.18128e-25
+I1026 17:33:24.928627 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.23229e-25
+I1026 17:33:25.387974 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.21766e-25
+I1026 17:33:25.506251 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1168, down_pts_size: 1168, success_pts_size: 706, p2p_count: 642, ndt_count: 64}
+I1026 17:33:25.828804 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.3188e-25
+I1026 17:33:26.228636 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.39482e-25
+I1026 17:33:26.608404 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.42288e-25
+I1026 17:33:26.807293 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1427, down_pts_size: 1427, success_pts_size: 627, p2p_count: 570, ndt_count: 57}
+I1026 17:33:27.007512 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.45855e-25
+I1026 17:33:27.326730 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.47901e-25
+I1026 17:33:27.649780 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.49141e-25
+I1026 17:33:27.970918 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.51689e-25
+I1026 17:33:28.110339 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1373, down_pts_size: 1373, success_pts_size: 683, p2p_count: 552, ndt_count: 131}
+I1026 17:33:28.308794 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.53182e-25
+I1026 17:33:28.571587 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.68323e-25
+I1026 17:33:28.828640 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.70627e-25
+I1026 17:33:29.086779 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.96104e-25
+I1026 17:33:29.348722 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.84862e-25
+I1026 17:33:29.406495 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1176, down_pts_size: 1176, success_pts_size: 193, p2p_count: 64, ndt_count: 129}
+I1026 17:33:29.608615 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.92863e-25
+I1026 17:33:29.866540 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.98521e-25
+I1026 17:33:30.127364 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.06389e-25
+I1026 17:33:30.390323 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.15174e-25
+I1026 17:33:30.567016 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.34901e-25
+I1026 17:33:30.706583 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1392, down_pts_size: 1392, success_pts_size: 70, p2p_count: 70, ndt_count: 0}
+I1026 17:33:30.767184 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.8594e-25
+I1026 17:33:30.972348 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.88141e-25
+I1026 17:33:31.167165 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.73653e-25
+I1026 17:33:31.347632 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.44246e-25
+I1026 17:33:31.548941 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.29069e-25
+I1026 17:33:31.750456 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.05392e-25
+I1026 17:33:31.946858 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.0921e-25
+I1026 17:33:32.007007 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1312, down_pts_size: 1312, success_pts_size: 201, p2p_count: 190, ndt_count: 11}
+I1026 17:33:32.128232 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.63812e-25
+I1026 17:33:32.329869 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.67391e-25
+I1026 17:33:32.470296 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.39145e-25
+I1026 17:33:32.648541 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.8919e-25
+I1026 17:33:32.852394 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.35486e-25
+I1026 17:33:32.987164 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.46732e-25
+I1026 17:33:33.168289 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.55035e-25
+I1026 17:33:33.305492 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1151, down_pts_size: 1151, success_pts_size: 81, p2p_count: 81, ndt_count: 0}
+I1026 17:33:33.371277 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.72518e-25
+I1026 17:33:33.508415 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.82202e-25
+I1026 17:33:33.689093 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.25727e-25
+I1026 17:33:33.832314 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.32605e-25
+I1026 17:33:33.949558 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.49524e-25
+I1026 17:33:34.089099 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.54964e-25
+I1026 17:33:34.207801 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.11327e-24
+I1026 17:33:34.348137 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.5185e-24
+I1026 17:33:34.467682 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.28656e-24
+I1026 17:33:34.606808 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1305, down_pts_size: 1305, success_pts_size: 50, p2p_count: 50, ndt_count: 0}
+I1026 17:33:34.608671 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.40694e-24
+I1026 17:33:34.728569 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.48644e-24
+I1026 17:33:34.870548 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.83654e-24
+I1026 17:33:34.988734 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.70185e-24
+I1026 17:33:35.129384 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.77136e-24
+I1026 17:33:35.247892 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.69234e-24
+I1026 17:33:35.393181 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.9735e-24
+I1026 17:33:35.508505 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.02328e-24
+I1026 17:33:35.650297 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.289e-24
+I1026 17:33:35.771494 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.02244e-24
+I1026 17:33:35.910336 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1505, down_pts_size: 1505, success_pts_size: 103, p2p_count: 103, ndt_count: 0}
+I1026 17:33:35.912758 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.20545e-24
+I1026 17:33:36.030227 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.66025e-24
+I1026 17:33:36.171041 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.52659e-24
+I1026 17:33:36.288666 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.48237e-24
+I1026 17:33:36.427949 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.97656e-24
+I1026 17:33:36.549510 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.48746e-24
+I1026 17:33:36.690485 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.45031e-24
+I1026 17:33:36.810344 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.68181e-24
+I1026 17:33:36.951792 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.01676e-24
+I1026 17:33:37.069996 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.59205e-24
+I1026 17:33:37.207867 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1224, down_pts_size: 1224, success_pts_size: 93, p2p_count: 93, ndt_count: 0}
+I1026 17:33:37.210430 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.80583e-24
+I1026 17:33:37.329416 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.803e-24
+I1026 17:33:37.469326 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.86323e-24
+I1026 17:33:37.593231 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.99915e-24
+I1026 17:33:37.731348 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.6893e-24
+I1026 17:33:37.851209 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.28919e-24
+I1026 17:33:37.990800 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.57086e-24
+I1026 17:33:38.113628 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.62733e-24
+I1026 17:33:38.249006 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 7.31742e-24
+I1026 17:33:38.371788 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.46259e-24
+I1026 17:33:38.509301 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1254, down_pts_size: 1254, success_pts_size: 39, p2p_count: 39, ndt_count: 0}
+I1026 17:33:38.512266 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.11175e-24
+I1026 17:33:38.684024 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 7.53582e-24
+I1026 17:33:38.771493 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.18973e-24
+I1026 17:33:38.890921 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 7.71258e-24
+I1026 17:33:39.031987 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.16783e-24
+I1026 17:33:39.152094 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 7.73375e-24
+I1026 17:33:39.291424 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.45988e-24
+I1026 17:33:39.408833 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.83573e-24
+I1026 17:33:39.551877 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.48859e-24
+I1026 17:33:39.671708 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.58763e-23
+I1026 17:33:39.807655 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1512, down_pts_size: 1512, success_pts_size: 84, p2p_count: 84, ndt_count: 0}
+I1026 17:33:39.810858 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.43423e-23
+I1026 17:33:39.932281 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.60787e-23
+I1026 17:33:40.071100 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.67784e-23
+I1026 17:33:40.189240 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.66093e-23
+I1026 17:33:40.334517 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.61556e-23
+I1026 17:33:40.453521 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.75792e-23
+I1026 17:33:40.591967 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.86423e-23
+I1026 17:33:40.715940 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.97454e-23
+I1026 17:33:40.851934 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.85961e-23
+I1026 17:33:40.974704 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.02457e-23
+I1026 17:33:41.106386 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1174, down_pts_size: 1174, success_pts_size: 71, p2p_count: 71, ndt_count: 0}
+I1026 17:33:41.110086 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.03469e-23
+I1026 17:33:41.229666 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.89395e-23
+I1026 17:33:41.372289 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.99544e-23
+I1026 17:33:41.490811 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.37058e-23
+I1026 17:33:41.633253 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.145e-23
+I1026 17:33:41.751689 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.23003e-23
+I1026 17:33:41.891867 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.11599e-23
+I1026 17:33:42.010784 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.45738e-23
+I1026 17:33:42.150071 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.50593e-23
+I1026 17:33:42.272639 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.58457e-23
+I1026 17:33:42.410984 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1222, down_pts_size: 1222, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:42.414660 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.50337e-23
+I1026 17:33:42.531930 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.56553e-23
+I1026 17:33:42.671011 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.08746e-23
+I1026 17:33:42.795744 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.82515e-23
+I1026 17:33:42.930408 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.05307e-23
+I1026 17:33:43.055562 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.50307e-23
+I1026 17:33:43.190336 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.33404e-23
+I1026 17:33:43.310194 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.45415e-23
+I1026 17:33:43.454800 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.77519e-23
+I1026 17:33:43.571013 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.79975e-23
+I1026 17:33:43.708343 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1528, down_pts_size: 1528, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:43.714402 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.00789e-23
+I1026 17:33:43.833130 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.46275e-23
+I1026 17:33:43.975543 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.39173e-23
+I1026 17:33:44.093114 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.43302e-23
+I1026 17:33:44.230329 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.09196e-23
+I1026 17:33:44.353981 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.21588e-23
+I1026 17:33:44.492707 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.11037e-23
+I1026 17:33:44.614411 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.40584e-23
+I1026 17:33:44.752596 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.29963e-23
+I1026 17:33:44.873343 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.85325e-23
+I1026 17:33:45.006600 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1253, down_pts_size: 1253, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:45.010957 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.55491e-23
+I1026 17:33:45.129973 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.43724e-23
+I1026 17:33:45.270069 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.23772e-23
+I1026 17:33:45.392910 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.4203e-23
+I1026 17:33:45.533198 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.38727e-23
+I1026 17:33:45.653573 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.39556e-23
+I1026 17:33:45.794092 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.01549e-23
+I1026 17:33:45.912612 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.53747e-23
+I1026 17:33:46.052937 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.99842e-23
+I1026 17:33:46.169869 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.53161e-23
+I1026 17:33:46.308606 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1198, down_pts_size: 1198, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:46.313149 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.10146e-22
+I1026 17:33:46.433967 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.21029e-22
+I1026 17:33:46.574355 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.1186e-22
+I1026 17:33:46.693966 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.16275e-22
+I1026 17:33:46.832085 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.21796e-22
+I1026 17:33:46.956151 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.31411e-22
+I1026 17:33:47.093267 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.32138e-22
+I1026 17:33:47.210897 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.39125e-22
+I1026 17:33:47.392692 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.24911e-22
+I1026 17:33:47.474507 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.25891e-22
+I1026 17:33:47.611763 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1492, down_pts_size: 1492, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:47.616485 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.40271e-22
+I1026 17:33:47.732635 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.32985e-22
+I1026 17:33:47.874078 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.28216e-22
+I1026 17:33:47.991046 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.55631e-22
+I1026 17:33:48.131806 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.52763e-22
+I1026 17:33:48.251628 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.42656e-22
+I1026 17:33:48.397063 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.77395e-22
+I1026 17:33:48.513187 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.56086e-22
+I1026 17:33:48.652901 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.73176e-22
+I1026 17:33:48.773468 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.75756e-22
+I1026 17:33:48.907246 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1232, down_pts_size: 1232, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:48.912559 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.81335e-22
+I1026 17:33:49.031615 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.68734e-22
+I1026 17:33:49.171659 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.85689e-22
+I1026 17:33:49.294555 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.0454e-22
+I1026 17:33:49.434572 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.77226e-22
+I1026 17:33:49.554194 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.90543e-22
+I1026 17:33:49.692507 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.96468e-22
+I1026 17:33:49.811534 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.00084e-22
+I1026 17:33:49.953263 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.19519e-22
+I1026 17:33:50.072533 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.00177e-22
+I1026 17:33:50.207474 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1312, down_pts_size: 1312, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:50.212836 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.09108e-22
+I1026 17:33:50.333200 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.21809e-22
+I1026 17:33:50.473610 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.28741e-22
+I1026 17:33:50.594942 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.1969e-22
+I1026 17:33:50.734344 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.30656e-22
+I1026 17:33:50.855705 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.65685e-22
+I1026 17:33:50.992208 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.20034e-22
+I1026 17:33:51.111003 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.78746e-22
+I1026 17:33:51.253036 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.19085e-22
+I1026 17:33:51.374087 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.95286e-22
+I1026 17:33:51.508342 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1643, down_pts_size: 1643, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:51.514024 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.92469e-22
+I1026 17:33:51.634205 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.4487e-22
+I1026 17:33:51.775956 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.05561e-22
+I1026 17:33:51.892246 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.33073e-22
+I1026 17:33:52.032972 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.69122e-22
+I1026 17:33:52.157241 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.39479e-22
+I1026 17:33:52.295564 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.86532e-22
+I1026 17:33:52.416157 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.6638e-22
+I1026 17:33:52.553506 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.81096e-22
+I1026 17:33:52.676250 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.18426e-22
+I1026 17:33:52.807626 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1271, down_pts_size: 1271, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:52.813469 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 3.96207e-22
+I1026 17:33:52.932785 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.04428e-22
+I1026 17:33:53.071596 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.15433e-22
+I1026 17:33:53.193321 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.07363e-22
+I1026 17:33:53.334859 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.17498e-22
+I1026 17:33:53.456451 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.23579e-22
+I1026 17:33:53.594702 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.6804e-22
+I1026 17:33:53.716456 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.29975e-22
+I1026 17:33:53.856003 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 4.78477e-22
+I1026 17:33:53.971753 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.08271e-22
+I1026 17:33:54.107059 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1203, down_pts_size: 1203, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:54.113243 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.27548e-22
+I1026 17:33:54.236407 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.41582e-22
+I1026 17:33:54.378268 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.2608e-22
+I1026 17:33:54.495597 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.26803e-22
+I1026 17:33:54.636178 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.19086e-22
+I1026 17:33:54.754539 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.03762e-22
+I1026 17:33:54.893224 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.1587e-22
+I1026 17:33:55.012269 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.01736e-22
+I1026 17:33:55.153029 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.94294e-22
+I1026 17:33:55.274550 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.9824e-22
+I1026 17:33:55.408711 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1592, down_pts_size: 1592, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:55.415258 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.74857e-22
+I1026 17:33:55.572995 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 5.96456e-22
+I1026 17:33:55.677325 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 6.72253e-22
+I1026 17:33:55.796401 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.00994e-22
+I1026 17:33:55.935402 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.57335e-22
+I1026 17:33:56.052923 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.55007e-22
+I1026 17:33:56.196143 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.02055e-22
+I1026 17:33:56.317893 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 7.29296e-22
+I1026 17:33:56.455896 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 7.54473e-22
+I1026 17:33:56.575413 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 7.97892e-22
+I1026 17:33:56.709091 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1383, down_pts_size: 1383, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:56.716164 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.08157e-22
+I1026 17:33:56.833827 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.63097e-22
+I1026 17:33:56.984683 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.52953e-22
+I1026 17:33:57.096244 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.23368e-22
+I1026 17:33:57.235586 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.86839e-22
+I1026 17:33:57.355109 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.58668e-22
+I1026 17:33:57.494529 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.2093e-22
+I1026 17:33:57.619834 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.39631e-22
+I1026 17:33:57.753062 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.85074e-22
+I1026 17:33:57.873782 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.09892e-22
+I1026 17:33:58.008644 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1254, down_pts_size: 1254, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:58.015636 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.8122e-22
+I1026 17:33:58.134907 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 8.73796e-22
+I1026 17:33:58.275233 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.06222e-21
+I1026 17:33:58.399454 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.13445e-21
+I1026 17:33:58.534538 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.01959e-21
+I1026 17:33:58.655627 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.03726e-22
+I1026 17:33:58.793422 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.0764e-21
+I1026 17:33:58.913635 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.17519e-21
+I1026 17:33:59.053686 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.80932e-22
+I1026 17:33:59.174496 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 9.92748e-22
+I1026 17:33:59.308012 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1561, down_pts_size: 1561, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:33:59.315164 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.16746e-21
+I1026 17:33:59.438627 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.18617e-21
+I1026 17:33:59.575156 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.25705e-21
+I1026 17:33:59.693197 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.10569e-21
+I1026 17:33:59.834776 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.19219e-21
+I1026 17:33:59.953553 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.31185e-21
+I1026 17:34:00.094448 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.39124e-21
+I1026 17:34:00.216604 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.19395e-21
+I1026 17:34:00.357980 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.23761e-21
+I1026 17:34:00.476130 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.31259e-21
+I1026 17:34:00.606477 48993 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1393, down_pts_size: 1393, success_pts_size: 0, p2p_count: 0, ndt_count: 0}
+I1026 17:34:00.613516 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.24147e-21
+I1026 17:34:00.733690 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.3928e-21
+I1026 17:34:00.874051 49026 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 1.23895e-21
+I1026 17:34:00.9

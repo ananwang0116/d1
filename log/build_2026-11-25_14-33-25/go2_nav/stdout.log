@@ -1,0 +1,26 @@
+[35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[35m[1mConsolidate compiler generated dependencies of target mot_nav[0m
+[ 50%] Built target gtest_main
+[ 50%] Built target gtest
+[ 62%] [32mBuilding CXX object CMakeFiles/mot_nav.dir/src/mot_nav.cpp.o[0m
+[35m[1mConsolidate compiler generated dependencies of target test_nav_logic[0m
+[ 87%] Built target test_nav_logic
+[100%] [32m[1mLinking CXX executable mot_nav[0m
+[100%] Built target mot_nav
+-- Install configuration: "Release"
+-- Installing: /home/an/go2_v5/install/go2_nav/lib/go2_nav/mot_nav
+-- Set runtime path of "/home/an/go2_v5/install/go2_nav/lib/go2_nav/mot_nav" to ""
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/ament_index/resource_index/package_run_dependencies/go2_nav
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/ament_index/resource_index/parent_prefix_path/go2_nav
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/environment/path.dsv
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/local_setup.bash
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/local_setup.sh
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/local_setup.zsh
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/local_setup.dsv
+-- Installing: /home/an/go2_v5/install/go2_nav/share/go2_nav/package.dsv
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/ament_index/resource_index/packages/go2_nav
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/cmake/go2_navConfig.cmake
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/cmake/go2_navConfig-version.cmake
+-- Up-to-date: /home/an/go2_v5/install/go2_nav/share/go2_nav/package.xml

@@ -1,0 +1,136 @@
+........................................................................ [ 31%]
+..................................................................s..... [ 62%]
+...........................s............................................ [ 93%]
+.............
+227 passed, 2 skipped in 3.04s
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 43 tests from 13 test suites.
+[----------] Global test environment set-up.
+[----------] 2 tests from Edt
+[ RUN      ] Edt.MatchesBruteForce
+[       OK ] Edt.MatchesBruteForce (1 ms)
+[ RUN      ] Edt.NoSourcesIsFar
+[       OK ] Edt.NoSourcesIsFar (0 ms)
+[----------] 2 tests from Edt (1 ms total)
+
+[----------] 1 test from Config
+[ RUN      ] Config.LoadsAndRejects
+[       OK ] Config.LoadsAndRejects (1 ms)
+[----------] 1 test from Config (1 ms total)
+
+[----------] 11 tests from Planner
+[ RUN      ] Planner.OpenRoomIsNearlyStraight
+[       OK ] Planner.OpenRoomIsNearlyStraight (1 ms)
+[ RUN      ] Planner.GoesThroughTheGapAndKeepsClearance
+[       OK ] Planner.GoesThroughTheGapAndKeepsClearance (1 ms)
+[ RUN      ] Planner.NarrowDoorBlocksWideDoorPasses
+[       OK ] Planner.NarrowDoorBlocksWideDoorPasses (4 ms)
+[ RUN      ] Planner.StartInsideTheSoftZoneStillLeaves
+[       OK ] Planner.StartInsideTheSoftZoneStillLeaves (1 ms)
+[ RUN      ] Planner.GoalInsideWallSnapsOrFails
+[       OK ] Planner.GoalInsideWallSnapsOrFails (3 ms)
+[ RUN      ] Planner.UnknownIsPassable
+[       OK ] Planner.UnknownIsPassable (1 ms)
+[ RUN      ] Planner.UnseenPriorWallIsADetourNotABarrier
+[       OK ] Planner.UnseenPriorWallIsADetourNotABarrier (9 ms)
+[ RUN      ] Planner.KeepsAwayFromUnseenPriorWalls
+[       OK ] Planner.KeepsAwayFromUnseenPriorWalls (2 ms)
+[ RUN      ] Planner.FreshScanPointsBlock
+[       OK ] Planner.FreshScanPointsBlock (2 ms)
+[ RUN      ] Planner.PerformanceOnABigMap
+[       OK ] Planner.PerformanceOnABigMap (10 ms)
+[ RUN      ] Planner.PerWaypointRadiusLetsTheGoalEndAnywhereInTheArea
+[       OK ] Planner.PerWaypointRadiusLetsTheGoalEndAnywhereInTheArea (2 ms)
+[----------] 11 tests from Planner (36 ms total)
+
+[----------] 3 tests from Checker
+[ RUN      ] Checker.UnseenPriorWallDoesNotFailTheCheckButARealOneDoes
+[       OK ] Checker.UnseenPriorWallDoesNotFailTheCheckButARealOneDoes (4 ms)
+[ RUN      ] Checker.ReachableWaypointsAndWhyNot
+[       OK ] Checker.ReachableWaypointsAndWhyNot (3 ms)
+[ RUN      ] Checker.WallUnknownAndPathProblems
+[       OK ] Checker.WallUnknownAndPathProblems (2 ms)
+[----------] 3 tests from Checker (9 ms total)
+
+[----------] 5 tests from Follower
+[ RUN      ] Follower.UnknownBoxWithoutReplanStopsBeforeItAndNeverTouches
+[       OK ] Follower.UnknownBoxWithoutReplanStopsBeforeItAndNeverTouches (7818 ms)
+[ RUN      ] Follower.UnknownBoxWithReplanGoesAround
+[       OK ] Follower.UnknownBoxWithReplanGoesAround (2341 ms)
+[ RUN      ] Follower.BlockedWhenBoxedIn
+[       OK ] Follower.BlockedWhenBoxedIn (0 ms)
+[ RUN      ] Follower.TurnsInPlaceWhenFacingAway
+[       OK ] Follower.TurnsInPlaceWhenFacingAway (1 ms)
+[ RUN      ] Follower.SpeedsRespectLimitsAndMinMove
+[       OK ] Follower.SpeedsRespectLimitsAndMinMove (32 ms)
+[----------] 5 tests from Follower (10192 ms total)
+
+[----------] 2 tests from ClosedLoop
+[ RUN      ] ClosedLoop.CrossesTheRoomThroughADoor
+[       OK ] ClosedLoop.CrossesTheRoomThroughADoor (881 ms)
+[ RUN      ] ClosedLoop.RelayAndSmootherStillCrossTheRoomThroughADoor
+[       OK ] ClosedLoop.RelayAndSmootherStillCrossTheRoomThroughADoor (914 ms)
+[----------] 2 tests from ClosedLoop (1795 ms total)
+
+[----------] 4 tests from PathMode
+[ RUN      ] PathMode.OnThePathJustFollowsIt
+[       OK ] PathMode.OnThePathJustFollowsIt (0 ms)
+[ RUN      ] PathMode.FarFromThePathJoinsWithAStar
+[       OK ] PathMode.FarFromThePathJoinsWithAStar (1 ms)
+[ RUN      ] PathMode.BlockedStretchIsDetouredAndRejoined
+[       OK ] PathMode.BlockedStretchIsDetouredAndRejoined (1 ms)
+[ RUN      ] PathMode.IndexNeverJumpsBackOrAcrossALoop
+[       OK ] PathMode.IndexNeverJumpsBackOrAcrossALoop (0 ms)
+[----------] 4 tests from PathMode (2 ms total)
+
+[----------] 1 test from FinalTurn
+[ RUN      ] FinalTurn.TurnsTowardTheTargetAndStopsInsideTheTolerance
+[       OK ] FinalTurn.TurnsTowardTheTargetAndStopsInsideTheTolerance (0 ms)
+[----------] 1 test from FinalTurn (0 ms total)
+
+[----------] 4 tests from Footprint
+[ RUN      ] Footprint.DerivedFromTheGeometryWithoutNewKeys
+[       OK ] Footprint.DerivedFromTheGeometryWithoutNewKeys (0 ms)
+[ RUN      ] Footprint.ReadsBothCentresAndTheDirectionAwayFromAWall
+[       OK ] Footprint.ReadsBothCentresAndTheDirectionAwayFromAWall (1 ms)
+[ RUN      ] Footprint.PlannedPathKeepsBothCentresClear
+[       OK ] Footprint.PlannedPathKeepsBothCentresClear (1 ms)
+[ RUN      ] Footprint.ChangesTheDecisionAtADeadEndWall
+[       OK ] Footprint.ChangesTheDecisionAtADeadEndWall (1 ms)
+[----------] 4 tests from Footprint (3 ms total)
+
+[----------] 2 tests from PathCheck
+[ RUN      ] PathCheck.FindsTheFirstHitAsADistanceAlongThePath
+[       OK ] PathCheck.FindsTheFirstHitAsADistanceAlongThePath (1 ms)
+[ RUN      ] PathCheck.NothingToCheckInTheGoalAreaOrAtTheStart
+[       OK ] PathCheck.NothingToCheckInTheGoalAreaOrAtTheStart (0 ms)
+[----------] 2 tests from PathCheck (1 ms total)
+
+[----------] 2 tests from Relay
+[ RUN      ] Relay.KeepsTheNearPartAndOnlyReplansBeyondIt
+[       OK ] Relay.KeepsTheNearPartAndOnlyReplansBeyondIt (2 ms)
+[ RUN      ] Relay.FallsBackToAPlainPlanWhenTheKeptStretchIsBlockedOrTheDogIsOff
+[       OK ] Relay.FallsBackToAPlainPlanWhenTheKeptStretchIsBlockedOrTheDogIsOff (1 ms)
+[----------] 2 tests from Relay (3 ms total)
+
+[----------] 5 tests from Smoother
+[ RUN      ] Smoother.RoundsTheCornerAndNeverMakesItWorse
+[       OK ] Smoother.RoundsTheCornerAndNeverMakesItWorse (8 ms)
+[ RUN      ] Smoother.TurnsAreSofterThanThePolyline
+[       OK ] Smoother.TurnsAreSofterThanThePolyline (5 ms)
+[ RUN      ] Smoother.AKeptHeadStaysWhereItWas
+[       OK ] Smoother.AKeptHeadStaysWhereItWas (4 ms)
+[ RUN      ] Smoother.GivesUpInsteadOfBeingWorse
+[       OK ] Smoother.GivesUpInsteadOfBeingWorse (0 ms)
+[ RUN      ] Smoother.PerformanceOnALongPath
+[       OK ] Smoother.PerformanceOnALongPath (18 ms)
+[----------] 5 tests from Smoother (35 ms total)
+
+[----------] 1 test from PlanTrace
+[ RUN      ] PlanTrace.DeviationHeadingAndCause
+[       OK ] PlanTrace.DeviationHeadingAndCause (0 ms)
+[----------] 1 test from PlanTrace (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 43 tests from 13 test suites ran. (12078 ms total)
+[  PASSED  ] 43 tests.

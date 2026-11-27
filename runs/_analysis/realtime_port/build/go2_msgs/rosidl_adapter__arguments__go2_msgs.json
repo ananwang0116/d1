@@ -1,0 +1,15 @@
+{
+  "package_name": "go2_msgs",
+  "non_idl_tuples": [
+    "/home/an/go2_v3/src/go2_msgs:msg/Event.msg",
+    "/home/an/go2_v3/src/go2_msgs:msg/DevState.msg",
+    "/home/an/go2_v3/src/go2_msgs:msg/LocStatus.msg",
+    "/home/an/go2_v3/src/go2_msgs:msg/SafeStatus.msg",
+    "/home/an/go2_v3/src/go2_msgs:msg/TaskCmd.msg",
+    "/home/an/go2_v3/src/go2_msgs:msg/TaskStatus.msg",
+    "/home/an/go2_v3/src/go2_msgs:msg/RecoverCmd.msg",
+    "/home/an/go2_v3/src/go2_msgs:msg/NavGoal.msg",
+    "/home/an/go2_v3/src/go2_msgs:msg/NavStatus.msg",
+    "/home/an/go2_v3/src/go2_msgs:srv/NavCheck.srv"
+  ]
+}

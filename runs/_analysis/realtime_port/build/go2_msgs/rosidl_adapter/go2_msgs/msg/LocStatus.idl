@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from go2_msgs/msg/LocStatus.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module go2_msgs {
+  module msg {
+    module LocStatus_Constants {
+      const uint8 OK = 0;
+      const uint8 DEGRADED = 1;
+      const uint8 LOST = 2;
+    };
+    @verbatim (language="comment", text=
+      "/loc_status from loc_pose: the single judge of \"is the localisation trustworthy\" (spec 4).")
+    struct LocStatus {
+      std_msgs::msg::Header header;
+
+      uint8 state;
+
+      @verbatim (language="comment", text=
+        "why not OK; empty when OK")
+      string reason;
+
+      @verbatim (language="comment", text=
+        "age of the newest /kilo_odom")
+      double kilo_age_s;
+
+      @verbatim (language="comment", text=
+        "last /loc_map_score, NaN when unknown")
+      double map_score;
+    };
+  };
+};

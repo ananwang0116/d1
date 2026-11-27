@@ -1,0 +1,215 @@
+Log file created at: 2026/10/25 18:25:29
+Running on machine: u
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1025 18:25:29.828634 227636 glog_utils.hpp:129] Pruned 1 old log files (keep per level = 20) — oldest deleted about 0 days old.
+I1025 18:25:29.828830 227636 ros_interface.cc:41] Ros2 Interface is being Constructed
+I1025 18:25:29.832544 227636 yaml_helper.hpp:64] YAML Key:  lidar_topic = /dev_lidar_cloud
+I1025 18:25:29.832569 227636 yaml_helper.hpp:64] YAML Key:  sensor_type = LIO
+I1025 18:25:29.832579 227636 yaml_helper.hpp:80] YAML Key: redundancy = true
+I1025 18:25:29.832616 227636 yaml_helper.hpp:80] YAML Key: lidar_time_offset = -0.065
+I1025 18:25:29.832644 227636 yaml_helper.hpp:64] YAML Key:  imu_topic = /dev_imu
+I1025 18:25:29.833428 227636 yaml_helper.hpp:64] YAML Key:  sensor_type = LIO
+I1025 18:25:29.833438 227636 KILO.cc:60] SensorType = LIO
+I1025 18:25:29.833457 227636 yaml_helper.hpp:80] YAML Key: vel_process_cov = 20
+I1025 18:25:29.833474 227636 yaml_helper.hpp:80] YAML Key: imu_acc_process_cov = 500
+I1025 18:25:29.833487 227636 yaml_helper.hpp:80] YAML Key: imu_gyr_process_cov = 1000
+I1025 18:25:29.833499 227636 yaml_helper.hpp:80] YAML Key: acc_bias_process_cov = 0.001
+I1025 18:25:29.833513 227636 yaml_helper.hpp:80] YAML Key: gyr_bias_process_cov = 0.001
+I1025 18:25:29.833524 227636 yaml_helper.hpp:64] YAML Key:  imu_acc_meas_noise = 0.1
+I1025 18:25:29.833537 227636 yaml_helper.hpp:64] YAML Key:  imu_gyr_meas_noise = 0.01
+I1025 18:25:29.833549 227636 yaml_helper.hpp:80] YAML Key: p2plane_kernel_threshold = 5
+I1025 18:25:29.833560 227636 yaml_helper.hpp:80] YAML Key: ndt_kernel_threshold = 5
+I1025 18:25:29.833572 227636 yaml_helper.hpp:80] YAML Key: two_step_lidar_eskf = true
+I1025 18:25:29.833580 227636 yaml_helper.hpp:80] YAML Key: p2plane_enable = true
+I1025 18:25:29.833586 227636 yaml_helper.hpp:80] YAML Key: ndt_enable = true
+I1025 18:25:29.833607 227636 yaml_helper.hpp:80] YAML Key: use_state_covariance_for_lidar_points = true
+I1025 18:25:29.833619 227636 yaml_helper.hpp:80] YAML Key: ieskf_max_iterations = 3
+I1025 18:25:29.833645 227636 yaml_helper.hpp:80] YAML Key: gravity = 9.81
+I1025 18:25:29.833654 227636 yaml_helper.hpp:80] YAML Key: init_type = 2
+I1025 18:25:29.833673 227636 yaml_helper.hpp:64] YAML Key:  dept_err = 0.04
+I1025 18:25:29.833683 227636 yaml_helper.hpp:64] YAML Key:  beam_err = 0.2
+I1025 18:25:29.833691 227636 yaml_helper.hpp:64] YAML Key:  voxel_size = 0.5
+I1025 18:25:29.833703 227636 yaml_helper.hpp:80] YAML Key: capacity = 300000
+I1025 18:25:29.833711 227636 yaml_helper.hpp:80] YAML Key: nearby_type = 0
+I1025 18:25:29.833719 227636 yaml_helper.hpp:80] YAML Key: voxel_max_num = 50
+I1025 18:25:29.833727 227636 yaml_helper.hpp:80] YAML Key: planar_ratio = 0.1
+I1025 18:25:29.833737 227636 yaml_helper.hpp:80] YAML Key: planar_thickness = 0.1
+I1025 18:25:29.833746 227636 yaml_helper.hpp:80] YAML Key: ndt_min_points = 5
+I1025 18:25:29.833758 227636 yaml_helper.hpp:80] YAML Key: ndt_jitter = 1e-06
+I1025 18:25:29.833771 227636 yaml_helper.hpp:80] YAML Key: ndt_eigenvalue_regularization = true
+I1025 18:25:29.833783 227636 yaml_helper.hpp:80] YAML Key: ndt_min_eigenvalue = 1e-06
+I1025 18:25:29.833796 227636 yaml_helper.hpp:80] YAML Key: ndt_max_condition = 1000
+I1025 18:25:29.833817 227636 yaml_helper.hpp:64] YAML Key:  extrinsic_T = [0, 0, 0]
+I1025 18:25:29.833832 227636 yaml_helper.hpp:64] YAML Key:  extrinsic_R = [1, 0, 0, 0, 1, 0, 0, 0, 1]
+I1025 18:25:29.833848 227636 yaml_helper.hpp:64] YAML Key:  voxel_grid_resolution = 0.3
+I1025 18:25:29.833856 227636 yaml_helper.hpp:80] YAML Key: voxel_grid_mode = 1
+I1025 18:25:29.833863 227636 yaml_helper.hpp:80] YAML Key: voxel_grid_target_num = 3000
+I1025 18:25:29.833873 227636 yaml_helper.hpp:80] YAML Key: voxel_grid_overshoot = 1.5
+I1025 18:25:29.834652 227636 yaml_helper.hpp:80] YAML Key: kf_trans_threshold = 0.3
+I1025 18:25:29.834668 227636 yaml_helper.hpp:80] YAML Key: kf_degree_threshold = 10
+I1025 18:25:29.834679 227636 yaml_helper.hpp:80] YAML Key: kf_max_num_submap = 20
+I1025 18:25:29.834689 227636 yaml_helper.hpp:80] YAML Key: kf_max_dist_submap = 5
+I1025 18:25:29.834703 227636 yaml_helper.hpp:80] YAML Key: submap_idle_finish_timeout = 1
+I1025 18:25:29.834717 227636 yaml_helper.hpp:80] YAML Key: temp_result_save_folder = go2_run
+I1025 18:25:29.882956 227636 yaml_helper.hpp:80] YAML Key: factor_graph_max_iterations = 100
+I1025 18:25:29.883033 227636 yaml_helper.hpp:80] YAML Key: odom_near_trans_sigma = 0.1
+I1025 18:25:29.883056 227636 yaml_helper.hpp:80] YAML Key: odom_near_rot_sigma_deg = 5
+I1025 18:25:29.883070 227636 yaml_helper.hpp:80] YAML Key: odom_next_trans_sigma_multiplier = 2
+I1025 18:25:29.883085 227636 yaml_helper.hpp:80] YAML Key: odom_next_rot_sigma_multiplier = 2
+I1025 18:25:29.883100 227636 yaml_helper.hpp:80] YAML Key: loopclosure_trans_sigma_multiplier = 10
+I1025 18:25:29.883113 227636 yaml_helper.hpp:80] YAML Key: loopclosure_rot_sigma_multiplier = 4
+I1025 18:25:29.883127 227636 yaml_helper.hpp:80] YAML Key: loopclosure_loss_scale = 3
+I1025 18:25:29.883132 227636 factor_graph.cc:38] FactorGraph is constructed
+I1025 18:25:29.883179 227636 yaml_helper.hpp:80] YAML Key: loop_closure_enable = true
+I1025 18:25:29.883945 227636 yaml_helper.hpp:80] YAML Key: loop_search_radius = 10
+I1025 18:25:29.883963 227636 yaml_helper.hpp:80] YAML Key: loop_min_id_separation = 2
+I1025 18:25:29.883973 227636 yaml_helper.hpp:80] YAML Key: loop_icp_max_corr_dist = 2
+I1025 18:25:29.883988 227636 yaml_helper.hpp:80] YAML Key: loop_icp_inlier_dist_threshold = 0.5
+I1025 18:25:29.883999 227636 yaml_helper.hpp:80] YAML Key: loop_icp_max_iterations = 20
+I1025 18:25:29.884009 227636 yaml_helper.hpp:80] YAML Key: loop_icp_fitness_threshold = 0.7
+I1025 18:25:29.884022 227636 yaml_helper.hpp:80] YAML Key: loop_icp_num_threads = 2
+I1025 18:25:29.884032 227636 yaml_helper.hpp:80] YAML Key: loop_verify_max_attempts = 1
+I1025 18:25:29.884042 227636 yaml_helper.hpp:80] YAML Key: loop_kiss_matcher_enabled = false
+I1025 18:25:29.884051 227636 yaml_helper.hpp:80] YAML Key: loop_kiss_inliers_threshold = 40
+I1025 18:25:29.884061 227636 yaml_helper.hpp:80] YAML Key: loop_kiss_refine_min_id_gap = 100
+I1025 18:25:29.884070 227636 yaml_helper.hpp:80] YAML Key: loop_kiss_use_quatro = true
+I1025 18:25:29.884081 227636 yaml_helper.hpp:80] YAML Key: temp_result_save_folder = go2_run
+I1025 18:25:29.884330 227636 yaml_helper.hpp:80] YAML Key: min_range = 0.5
+I1025 18:25:29.884341 227636 yaml_helper.hpp:80] YAML Key: max_range = 20
+I1025 18:25:29.884351 227636 yaml_helper.hpp:80] YAML Key: filter_num = 1
+I1025 18:25:29.884358 227636 yaml_helper.hpp:64] YAML Key:  time_scale = 1
+I1025 18:25:29.884366 227636 yaml_helper.hpp:64] YAML Key:  lidar_type = 1
+I1025 18:25:29.884372 227636 lidar_processing.cc:5] Lidar Processing is Constructed
+I1025 18:25:29.892266 227683 ros_interface.cc:151] Lidar Loop Begin
+I1025 18:25:29.996688 227721 ros_interface.cc:156] IMU Loop Begin
+I1025 18:25:30.096738 227636 leg_kilo_node_ros2.cc:64] Leg KILO Node Starts
+I1025 18:25:31.101105 227636 KILO.cc:556] Gravity is initialized to  0.000  0.000 -9.810
+I1025 18:25:31.101130 227636 KILO.cc:557] IMU bw is initialized to -0.00279173   0.0020938  0.00444472
+I1025 18:25:31.101158 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1414, down_pts_size: 1414, success_pts_size: 1414, p2p_count: 0, ndt_count: 0}
+I1025 18:25:32.408021 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1673, down_pts_size: 1673, success_pts_size: 1630, p2p_count: 1506, ndt_count: 124}
+I1025 18:25:33.704174 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1346, down_pts_size: 1346, success_pts_size: 1330, p2p_count: 1241, ndt_count: 89}
+I1025 18:25:35.005354 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1343, down_pts_size: 1343, success_pts_size: 1332, p2p_count: 1201, ndt_count: 131}
+I1025 18:25:36.307554 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1690, down_pts_size: 1690, success_pts_size: 1685, p2p_count: 1562, ndt_count: 123}
+I1025 18:25:37.601903 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1418, down_pts_size: 1418, success_pts_size: 1416, p2p_count: 1273, ndt_count: 143}
+I1025 18:25:38.906862 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1322, down_pts_size: 1322, success_pts_size: 1322, p2p_count: 1238, ndt_count: 84}
+I1025 18:25:40.204684 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1668, down_pts_size: 1668, success_pts_size: 1666, p2p_count: 1511, ndt_count: 155}
+I1025 18:25:41.504241 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1387, down_pts_size: 1387, success_pts_size: 1386, p2p_count: 1293, ndt_count: 93}
+I1025 18:25:42.801139 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1340, down_pts_size: 1340, success_pts_size: 1338, p2p_count: 1234, ndt_count: 104}
+I1025 18:25:44.106689 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1682, down_pts_size: 1682, success_pts_size: 1681, p2p_count: 1530, ndt_count: 151}
+I1025 18:25:45.402249 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1404, down_pts_size: 1404, success_pts_size: 1404, p2p_count: 1293, ndt_count: 111}
+I1025 18:25:46.707439 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1338, down_pts_size: 1338, success_pts_size: 1337, p2p_count: 1226, ndt_count: 111}
+I1025 18:25:48.003995 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1669, down_pts_size: 1669, success_pts_size: 1669, p2p_count: 1523, ndt_count: 146}
+I1025 18:25:49.303674 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1441, down_pts_size: 1441, success_pts_size: 1440, p2p_count: 1307, ndt_count: 133}
+I1025 18:25:50.607518 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1294, down_pts_size: 1294, success_pts_size: 1294, p2p_count: 1192, ndt_count: 102}
+I1025 18:25:51.906306 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1636, down_pts_size: 1636, success_pts_size: 1635, p2p_count: 1497, ndt_count: 138}
+I1025 18:25:53.207975 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1465, down_pts_size: 1465, success_pts_size: 1465, p2p_count: 1343, ndt_count: 122}
+I1025 18:25:54.506922 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1278, down_pts_size: 1278, success_pts_size: 1277, p2p_count: 1151, ndt_count: 126}
+I1025 18:25:55.804606 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1632, down_pts_size: 1632, success_pts_size: 1632, p2p_count: 1496, ndt_count: 136}
+I1025 18:25:57.104841 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1508, down_pts_size: 1508, success_pts_size: 1508, p2p_count: 1357, ndt_count: 151}
+I1025 18:25:58.401208 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1272, down_pts_size: 1272, success_pts_size: 1269, p2p_count: 1140, ndt_count: 129}
+I1025 18:25:59.704487 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1586, down_pts_size: 1586, success_pts_size: 1586, p2p_count: 1456, ndt_count: 130}
+I1025 18:26:01.002230 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1539, down_pts_size: 1539, success_pts_size: 1539, p2p_count: 1386, ndt_count: 153}
+I1025 18:26:02.307145 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1285, down_pts_size: 1285, success_pts_size: 1285, p2p_count: 1188, ndt_count: 97}
+I1025 18:26:03.607136 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1459, down_pts_size: 1459, success_pts_size: 1459, p2p_count: 1324, ndt_count: 135}
+I1025 18:26:04.924631 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1598, down_pts_size: 1598, success_pts_size: 1598, p2p_count: 1447, ndt_count: 151}
+I1025 18:26:06.222572 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1318, down_pts_size: 1318, success_pts_size: 1318, p2p_count: 1185, ndt_count: 133}
+I1025 18:26:07.524245 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1474, down_pts_size: 1474, success_pts_size: 1474, p2p_count: 1346, ndt_count: 128}
+I1025 18:26:08.822427 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1601, down_pts_size: 1601, success_pts_size: 1600, p2p_count: 1465, ndt_count: 135}
+I1025 18:26:10.121351 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1316, down_pts_size: 1316, success_pts_size: 1316, p2p_count: 1213, ndt_count: 103}
+I1025 18:26:11.424202 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1481, down_pts_size: 1481, success_pts_size: 1481, p2p_count: 1363, ndt_count: 118}
+I1025 18:26:12.722620 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1628, down_pts_size: 1628, success_pts_size: 1626, p2p_count: 1461, ndt_count: 165}
+I1025 18:26:14.021065 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1309, down_pts_size: 1309, success_pts_size: 1309, p2p_count: 1184, ndt_count: 125}
+I1025 18:26:15.321058 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1432, down_pts_size: 1432, success_pts_size: 1432, p2p_count: 1296, ndt_count: 136}
+I1025 18:26:16.625260 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1590, down_pts_size: 1590, success_pts_size: 1590, p2p_count: 1439, ndt_count: 151}
+I1025 18:26:17.922374 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1328, down_pts_size: 1328, success_pts_size: 1328, p2p_count: 1185, ndt_count: 143}
+I1025 18:26:19.226949 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1436, down_pts_size: 1436, success_pts_size: 1436, p2p_count: 1298, ndt_count: 138}
+I1025 18:26:20.522066 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1593, down_pts_size: 1593, success_pts_size: 1593, p2p_count: 1434, ndt_count: 159}
+I1025 18:26:21.827149 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1373, down_pts_size: 1373, success_pts_size: 1373, p2p_count: 1233, ndt_count: 140}
+I1025 18:26:23.127118 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1397, down_pts_size: 1397, success_pts_size: 1397, p2p_count: 1288, ndt_count: 109}
+I1025 18:26:24.424185 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1617, down_pts_size: 1617, success_pts_size: 1617, p2p_count: 1477, ndt_count: 140}
+I1025 18:26:25.723218 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1449, down_pts_size: 1449, success_pts_size: 1449, p2p_count: 1326, ndt_count: 123}
+I1025 18:26:27.021313 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1330, down_pts_size: 1330, success_pts_size: 1330, p2p_count: 1216, ndt_count: 114}
+I1025 18:26:28.322642 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1588, down_pts_size: 1588, success_pts_size: 1588, p2p_count: 1462, ndt_count: 126}
+I1025 18:26:29.621827 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1492, down_pts_size: 1492, success_pts_size: 1492, p2p_count: 1347, ndt_count: 145}
+I1025 18:26:30.920678 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1319, down_pts_size: 1319, success_pts_size: 1319, p2p_count: 1203, ndt_count: 116}
+I1025 18:26:32.224737 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1578, down_pts_size: 1578, success_pts_size: 1578, p2p_count: 1446, ndt_count: 132}
+I1025 18:26:33.527415 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1526, down_pts_size: 1526, success_pts_size: 1526, p2p_count: 1392, ndt_count: 134}
+I1025 18:26:34.822455 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1271, down_pts_size: 1271, success_pts_size: 1271, p2p_count: 1155, ndt_count: 116}
+I1025 18:26:36.126924 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1559, down_pts_size: 1559, success_pts_size: 1559, p2p_count: 1413, ndt_count: 146}
+I1025 18:26:37.427539 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1572, down_pts_size: 1572, success_pts_size: 1572, p2p_count: 1412, ndt_count: 160}
+I1025 18:26:38.726210 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1256, down_pts_size: 1256, success_pts_size: 1256, p2p_count: 1132, ndt_count: 124}
+I1025 18:26:40.027194 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1491, down_pts_size: 1491, success_pts_size: 1491, p2p_count: 1338, ndt_count: 153}
+I1025 18:26:41.324923 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1602, down_pts_size: 1602, success_pts_size: 1600, p2p_count: 1449, ndt_count: 151}
+I1025 18:26:42.619864 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1263, down_pts_size: 1263, success_pts_size: 1263, p2p_count: 1188, ndt_count: 75}
+I1025 18:26:43.924085 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1499, down_pts_size: 1499, success_pts_size: 1499, p2p_count: 1345, ndt_count: 154}
+I1025 18:26:45.225050 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1627, down_pts_size: 1627, success_pts_size: 1627, p2p_count: 1456, ndt_count: 171}
+I1025 18:26:46.522468 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1256, down_pts_size: 1256, success_pts_size: 1256, p2p_count: 1146, ndt_count: 110}
+I1025 18:26:47.527897 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 0, final cost: 0
+I1025 18:26:48.601737 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 1, final cost: 2.78675e-29
+I1025 18:26:49.283787 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.02951e-24
+I1025 18:26:49.587957 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1645, down_pts_size: 1645, success_pts_size: 1261, p2p_count: 1220, ndt_count: 41}
+I1025 18:26:49.970515 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.09009e-24
+I1025 18:26:50.754143 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.09697e-24
+I1025 18:26:50.887498 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1264, down_pts_size: 1264, success_pts_size: 899, p2p_count: 847, ndt_count: 52}
+I1025 18:26:51.789729 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.0961e-24
+I1025 18:26:52.183887 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1413, down_pts_size: 1413, success_pts_size: 1128, p2p_count: 873, ndt_count: 255}
+I1025 18:26:53.494470 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1662, down_pts_size: 1662, success_pts_size: 1426, p2p_count: 799, ndt_count: 627}
+I1025 18:26:54.726948 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.09883e-24
+I1025 18:26:54.782955 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1322, down_pts_size: 1322, success_pts_size: 1233, p2p_count: 1009, ndt_count: 224}
+I1025 18:26:56.086295 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1354, down_pts_size: 1354, success_pts_size: 1159, p2p_count: 666, ndt_count: 493}
+I1025 18:26:57.069185 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.10499e-24
+I1025 18:26:57.069257 227674 loop_closure.cc:126] Verifying candidate number: 1
+I1025 18:26:57.086086 227674 loop_closure.cc:226] LoopClosure verify [5, 7] id_gap=2 result1_converged=0 result1_error=1990.21 result1_num_inliers=5132 result1_source_inlier_ratio=0.701403 kiss_checked=0 kiss_passed=0 kiss_final_inliers=0 result2_converged=0 result2_error=0 result2_num_inliers=0 result2_source_inlier_ratio=0 selected=result1 min_source_inlier_ratio=0.7 verified=0
+I1025 18:26:57.387061 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1701, down_pts_size: 1701, success_pts_size: 1515, p2p_count: 605, ndt_count: 910}
+I1025 18:26:58.684162 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1411, down_pts_size: 1411, success_pts_size: 1278, p2p_count: 573, ndt_count: 705}
+I1025 18:26:58.946292 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.13187e-24
+I1025 18:26:59.983264 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1334, down_pts_size: 1334, success_pts_size: 1064, p2p_count: 811, ndt_count: 253}
+I1025 18:27:00.449905 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.13748e-24
+I1025 18:27:01.289740 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1700, down_pts_size: 1700, success_pts_size: 1517, p2p_count: 1307, ndt_count: 210}
+I1025 18:27:02.007535 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.14804e-24
+I1025 18:27:02.584926 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1395, down_pts_size: 1395, success_pts_size: 1247, p2p_count: 552, ndt_count: 695}
+I1025 18:27:03.687142 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.15334e-24
+I1025 18:27:03.888628 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1329, down_pts_size: 1329, success_pts_size: 1074, p2p_count: 817, ndt_count: 257}
+I1025 18:27:05.189973 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1676, down_pts_size: 1676, success_pts_size: 1502, p2p_count: 695, ndt_count: 807}
+I1025 18:27:05.389449 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.16287e-24
+I1025 18:27:06.484874 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1428, down_pts_size: 1428, success_pts_size: 1266, p2p_count: 727, ndt_count: 539}
+I1025 18:27:07.065106 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.17124e-24
+I1025 18:27:07.782780 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1323, down_pts_size: 1323, success_pts_size: 1061, p2p_count: 929, ndt_count: 132}
+I1025 18:27:08.887437 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.18297e-24
+I1025 18:27:09.086519 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1664, down_pts_size: 1664, success_pts_size: 1456, p2p_count: 1068, ndt_count: 388}
+I1025 18:27:10.384684 227636 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1445, down_pts_size: 1445, success_pts_size: 1300, p2p_count: 553, ndt_count: 747}
+I1025 18:27:10.510710 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.20763e-24
+I1025 18:27:11.113751 227636 ros_interface.cc:192] Lidar thread stopped
+I1025 18:27:11.114346 227636 ros_interface.cc:196] IMU thread stopped
+I1025 18:27:11.129693 227675 factor_graph.cc:117] FactorGraph optimization done. Iterations: 2, final cost: 2.22086e-24
+I1025 18:27:11.136560 227636 ros_interface.cc:216] Backend stopped
+I1025 18:27:11.136584 227636 ros_interface.cc:46] Ros2 Interface is being Destructed
+I1025 18:27:11.136909 227636 backend.cc:42] Backend is destroyed
+I1025 18:27:11.136917 227636 factor_graph.cc:41] FactorGraph is destructed
+I1025 18:27:11.145290 227636 lidar_processing.cc:11] Lidar Processing is Destructed
+I1025 18:27:11.148417 227636 yaml_helper.hpp:80] YAML Key: auto_save_root = /home/an/go2_v2/runs/20261025_182529_map/kilo
+I1025 18:27:11.148447 227636 yaml_helper.hpp:80] YAML Key: temp_result_save_folder = go2_run
+I1025 18:27:11.148515 227636 leg_kilo_node_ros2.cc:103] Auto save: /home/an/go2_v2/src/legkilo/result/go2_run/ -> /home/an/go2_v2/runs/20261025_182529_map/kilo/kilo_20261025_182711
+I1025 18:27:11.148537 227636 yaml_helper.hpp:80] YAML Key: auto_save_voxel = 0.05
+I1025 18:27:11.148555 227636 headless_save.hpp:17] [save] Preparing output folder
+I1025 18:27:11.148756 227636 headless_save.hpp:17] [save] Loading runtime records
+I1025 18:27:11.154155 227636 yaml_helper.hpp:64] YAML Key:  extrinsic_T = [0, 0, 0]
+I1025 18:27:11.154201 227636 yaml_helper.hpp:64] YAML Key:  extrinsic_R = [1, 0, 0, 0, 1, 0, 0, 0, 1]
+I1025 18:27:11.191246 227636 headless_save.hpp:17] [save] Saving trajectories
+I1025 18:27:11.203867 227636 headless_save.hpp:17] [save] Saving global map
+I1025 18:27:11.233455 227636 headless_save.hpp:17] [save] Saving SLAM runtime results
+I1025 18:27:11.233470 227636 headless_save.hpp:17] [save] Writing documents
+I1025 18:27:11.233639 227636 leg_kilo_node_ros2.cc:105] Auto save done: /home/an/go2_v2/runs/20261025_182529_map/kilo/kilo_20261025_182711
+I1025 18:27:11.233798 227636 leg_kilo_node_ros2.cc:109] RosInterface destroyed
+I1025 18:27:11.233803 227636 leg_kilo_node_ros2.cc:110] Leg KILO Node Ends
+I1025 18:27:11.233807 227636 timer_utils.hpp:66] ===== Every Component Average Time =====
+I1025 18:27:11.233814 227636 timer_utils.hpp:70] Lidar Processing average time : 0.0491181 ms
+I1025 18:27:11.233819 227636 timer_utils.hpp:70] Downsampling average time : 0.0100378 ms
+I1025 18:27:11.233824 227636 timer_utils.hpp:70] State predict/update - 1st average time : 1.73794 ms
+I1025 18:27:11.233850 227636 timer_utils.hpp:70] Backpropagate average time : 0.0624597 ms
+I1025 18:27:11.233855 227636 timer_utils.hpp:70] State predict/update - 2nd average time : 1.7596 ms
+I1025 18:27:11.233860 227636 timer_utils.hpp:70] Voxel map update average time : 0.193623 ms
+I1025 18:27:11.233865 227636 timer_utils.hpp:70] FactorGraph Optimize:  average time : 0.669743 ms
+I1025 18:27:11.233870 227636 timer_utils.hpp:70] SLAM Result Recorder:  average time : 0.00680035 ms
+I1025 18:27:11.233875 227636 timer_utils.hpp:70] LoopClosure::verify average time : 16.796 ms
+I1025 18:27:11.233881 227636 timer_utils.hpp:72] ======================================

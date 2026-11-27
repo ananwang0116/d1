@@ -1,0 +1,62 @@
+[0.596s] Invoking command in '/home/an/go2_v5/build/go2_task': AMENT_PREFIX_PATH=/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v3/install/go2_msgs CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v3/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/build/go2_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/an/go2_v5/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/an/go2_v5/build/go2_task/build
+[0.798s] running develop
+[0.926s] Removing /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2-task.egg-link (link to .)
+[0.926s] Link points to ['/home/an/go2_v3/build/go2_task', '.']: uninstall aborted
+[0.949s] Invoked command in '/home/an/go2_v5/build/go2_task' returned '0': AMENT_PREFIX_PATH=/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v3/install/go2_msgs CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v3/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/build/go2_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/an/go2_v5/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/an/go2_v5/build/go2_task/build
+[0.951s] Invoking command in '/home/an/go2_v5/src/go2_task': AMENT_PREFIX_PATH=/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v3/install/go2_msgs CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v3/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/build/go2_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/an/go2_v5/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/go2_task build --build-base /home/an/go2_v5/build/go2_task/build install --record /home/an/go2_v5/build/go2_task/install.log --install-scripts $base/lib/go2_task --single-version-externally-managed install_data --force
+[1.135s] running egg_info
+[1.135s] writing ../../build/go2_task/go2_task.egg-info/PKG-INFO
+[1.135s] writing dependency_links to ../../build/go2_task/go2_task.egg-info/dependency_links.txt
+[1.136s] writing entry points to ../../build/go2_task/go2_task.egg-info/entry_points.txt
+[1.136s] writing requirements to ../../build/go2_task/go2_task.egg-info/requires.txt
+[1.136s] writing top-level names to ../../build/go2_task/go2_task.egg-info/top_level.txt
+[1.137s] reading manifest file '../../build/go2_task/go2_task.egg-info/SOURCES.txt'
+[1.138s] writing manifest file '../../build/go2_task/go2_task.egg-info/SOURCES.txt'
+[1.138s] running build
+[1.138s] running build_py
+[1.138s] creating /home/an/go2_v5/build/go2_task/build
+[1.138s] creating /home/an/go2_v5/build/go2_task/build/lib
+[1.138s] creating /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[1.138s] copying go2_task/task_logic.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[1.139s] copying go2_task/local_recovery.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[1.139s] copying go2_task/task_preflight.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[1.139s] copying go2_task/realtime.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[1.139s] copying go2_task/__init__.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[1.139s] copying go2_task/task_cli.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[1.139s] copying go2_task/route_policy.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[1.139s] copying go2_task/task_executor.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[1.139s] copying go2_task/route_execution.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[1.139s] running install
+[1.140s] running install_lib
+[1.140s] creating /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[1.140s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/task_logic.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[1.141s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/local_recovery.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[1.141s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/task_preflight.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[1.141s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/realtime.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[1.141s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/__init__.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[1.141s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/task_cli.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[1.141s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/route_policy.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[1.141s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/task_executor.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[1.141s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/route_execution.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[1.142s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/task_logic.py to task_logic.cpython-310.pyc
+[1.143s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/local_recovery.py to local_recovery.cpython-310.pyc
+[1.145s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/task_preflight.py to task_preflight.cpython-310.pyc
+[1.146s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/realtime.py to realtime.cpython-310.pyc
+[1.149s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/__init__.py to __init__.cpython-310.pyc
+[1.149s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/task_cli.py to task_cli.cpython-310.pyc
+[1.150s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/route_policy.py to route_policy.cpython-310.pyc
+[1.150s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/task_executor.py to task_executor.cpython-310.pyc
+[1.155s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/route_execution.py to route_execution.cpython-310.pyc
+[1.156s] running install_data
+[1.156s] copying resource/go2_task -> /home/an/go2_v5/install/go2_task/share/ament_index/resource_index/packages
+[1.156s] copying package.xml -> /home/an/go2_v5/install/go2_task/share/go2_task
+[1.156s] copying config/README.md -> /home/an/go2_v5/install/go2_task/share/go2_task/config
+[1.157s] running install_egg_info
+[1.159s] Copying ../../build/go2_task/go2_task.egg-info to /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task-0.1.0-py3.10.egg-info
+[1.160s] running install_scripts
+[1.175s] Installing task_cli script to /home/an/go2_v5/install/go2_task/lib/go2_task
+[1.175s] Installing task_executor script to /home/an/go2_v5/install/go2_task/lib/go2_task
+[1.175s] Installing task_preflight script to /home/an/go2_v5/install/go2_task/lib/go2_task
+[1.175s] Installing task_realtime script to /home/an/go2_v5/install/go2_task/lib/go2_task
+[1.176s] writing list of installed files to '/home/an/go2_v5/build/go2_task/install.log'
+[1.199s] Invoked command in '/home/an/go2_v5/src/go2_task' returned '0': AMENT_PREFIX_PATH=/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v3/install/go2_msgs CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v3/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/build/go2_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/an/go2_v5/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/go2_task build --build-base /home/an/go2_v5/build/go2_task/build install --record /home/an/go2_v5/build/go2_task/install.log --install-scripts $base/lib/go2_task --single-version-externally-managed install_data --force

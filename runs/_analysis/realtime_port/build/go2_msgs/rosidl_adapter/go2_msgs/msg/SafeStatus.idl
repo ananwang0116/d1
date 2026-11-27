@@ -1,0 +1,44 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from go2_msgs/msg/SafeStatus.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module go2_msgs {
+  module msg {
+    typedef double double__3[3];
+    @verbatim (language="comment", text=
+      "/safe_status from safe_gate: what was limited and why (spec 2, L4). safe_gate only limits, never creates motion.")
+    struct SafeStatus {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "true while any component of the command is reduced")
+      boolean limiting;
+
+      @verbatim (language="comment", text=
+        "front | back | left | right | turn | all | \"\"")
+      string direction;
+
+      @verbatim (language="comment", text=
+        "obstacle | stale_scan | loc_lost | dev_fault | no_input | \"\"")
+      string reason;
+
+      @verbatim (language="comment", text=
+        "free distance in the limited direction, NaN when unknown")
+      double gap_m;
+
+      @verbatim (language="comment", text=
+        "distance needed to stop from the incoming speed")
+      double brake_distance_m;
+
+      @verbatim (language="comment", text=
+        "vx_mps vy_mps wz_radps from /mot_cmd_vel")
+      double__3 cmd_in;
+
+      @verbatim (language="comment", text=
+        "vx_mps vy_mps wz_radps on /safe_cmd_vel")
+      double__3 cmd_out;
+    };
+  };
+};

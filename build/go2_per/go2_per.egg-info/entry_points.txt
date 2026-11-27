@@ -1,0 +1,5 @@
+[console_scripts]
+per_evidence = go2_per.per_evidence:main
+per_map = go2_per.per_map:main
+per_scan = go2_per.per_scan:main
+

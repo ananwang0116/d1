@@ -1,0 +1,25 @@
+Log file created at: 2026/10/25 14:41:06
+Running on machine: u
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+W1025 14:41:06.174059 151267 yaml_helper.hpp:75] Key not found: vel_process_cov, returning default: 20
+W1025 14:41:06.174199 151267 yaml_helper.hpp:75] Key not found: imu_acc_process_cov, returning default: 500
+W1025 14:41:06.174216 151267 yaml_helper.hpp:75] Key not found: imu_gyr_process_cov, returning default: 1000
+W1025 14:41:06.174226 151267 yaml_helper.hpp:75] Key not found: acc_bias_process_cov, returning default: 0.001
+W1025 14:41:06.174237 151267 yaml_helper.hpp:75] Key not found: gyr_bias_process_cov, returning default: 0.001
+W1025 14:41:06.174284 151267 yaml_helper.hpp:75] Key not found: two_step_lidar_eskf, returning default: true
+W1025 14:41:06.174305 151267 yaml_helper.hpp:75] Key not found: use_state_covariance_for_lidar_points, returning default: true
+W1025 14:41:06.174423 151267 yaml_helper.hpp:75] Key not found: ndt_jitter, returning default: 1e-06
+W1025 14:41:06.174435 151267 yaml_helper.hpp:75] Key not found: ndt_eigenvalue_regularization, returning default: true
+W1025 14:41:06.174444 151267 yaml_helper.hpp:75] Key not found: ndt_min_eigenvalue, returning default: 1e-06
+W1025 14:41:06.174455 151267 yaml_helper.hpp:75] Key not found: ndt_max_condition, returning default: 1000
+W1025 14:41:06.174897 151267 yaml_helper.hpp:75] Key not found: submap_idle_finish_timeout, returning default: 1
+W1025 14:41:06.179908 151267 yaml_helper.hpp:75] Key not found: factor_graph_max_iterations, returning default: 100
+W1025 14:41:06.179962 151267 yaml_helper.hpp:75] Key not found: odom_near_trans_sigma, returning default: 0.1
+W1025 14:41:06.179992 151267 yaml_helper.hpp:75] Key not found: odom_near_rot_sigma_deg, returning default: 5
+W1025 14:41:06.180011 151267 yaml_helper.hpp:75] Key not found: odom_next_trans_sigma_multiplier, returning default: 2
+W1025 14:41:06.180027 151267 yaml_helper.hpp:75] Key not found: odom_next_rot_sigma_multiplier, returning default: 2
+W1025 14:41:06.180044 151267 yaml_helper.hpp:75] Key not found: loopclosure_trans_sigma_multiplier, returning default: 10
+W1025 14:41:06.180061 151267 yaml_helper.hpp:75] Key not found: loopclosure_rot_sigma_multiplier, returning default: 4
+W1025 14:41:06.180076 151267 yaml_helper.hpp:75] Key not found: loopclosure_loss_scale, returning default: 3
+W1025 14:41:06.180778 151267 yaml_helper.hpp:75] Key not found: loop_icp_inlier_dist_threshold, returning default: 0.5
+W1025 14:41:06.180824 151267 yaml_helper.hpp:75] Key not found: loop_icp_num_threads, returning default: 2

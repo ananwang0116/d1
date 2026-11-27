@@ -1,0 +1,5 @@
+t,goal,trigger,ok,kind,relay,relay_why,smooth,smooth_skip,expanded,ms,len_old_m,len_new_m,dev_m,head_turn_deg,x,y,yaw_deg,map_odom_jump_m,scan_pts,scan_near_dog_m,scan_near_newpath_m,overlay_new_cells,overlay_near_old_m,map_flips,map_flip_near_old_m,map_n,cause
+1794561189.313,g1,goal,1,astar,0,no_old_path,0,short,11,1.1,0.00,1.00,0.000,0.0,0.000,0.000,0.0,0.000,7200,3.00,2.00,0,inf,0,inf,3,forced:goal
+1794561190.513,g1,periodic,1,astar,0,almost_done,0,short,11,1.2,1.00,1.00,0.000,0.0,0.000,0.000,0.0,0.000,7200,3.00,2.00,0,inf,0,inf,5,periodic
+1794561384.211,g1,goal,1,astar,0,no_old_path,0,short,11,1.6,0.00,1.00,0.000,0.0,0.000,0.000,0.0,0.000,7200,3.00,2.00,0,inf,0,inf,3,forced:goal
+1794561385.407,g1,periodic,1,astar,0,almost_done,0,short,11,1.2,1.00,1.00,0.000,0.0,0.000,0.000,0.0,0.000,7200,3.00,2.00,0,inf,0,inf,5,periodic

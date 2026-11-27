@@ -1,0 +1,25 @@
+[0.340s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'go2_msgs' is in: /home/an/go2_v3/install/go2_msgs
+	'go2_nav' is in: /home/an/go2_v3/install/go2_nav
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding go2_msgs go2_nav
+
+This may be promoted to an error in a future release of colcon-override-check.
+Starting >>> go2_msgs
+Finished <<< go2_msgs [18.1s]
+Starting >>> go2_nav
+--- stderr: go2_nav
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    PYTHON_EXECUTABLE
+
+
+---
+Finished <<< go2_nav [24.4s]
+
+Summary: 2 packages finished [42.7s]
+  1 package had stderr output: go2_nav

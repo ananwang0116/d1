@@ -1,0 +1,6 @@
+[console_scripts]
+lio_bridge = go2_loc.lio_bridge:main
+loc_align = go2_loc.loc_align:main
+loc_map_check = go2_loc.loc_map_check:main
+loc_pose = go2_loc.loc_pose:main
+

@@ -1,0 +1,7 @@
+# User-requested limits, shared by Web/mux/safety/planner and the SDK bridge.
+# These are command limits, not measured braking capability.
+forward_mps: 0.50
+back_mps: 0.50
+side_mps: 0.50
+manual_side_mps: 0.50
+turn_radps: 0.50

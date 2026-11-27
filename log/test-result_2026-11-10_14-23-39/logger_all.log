@@ -1,0 +1,17 @@
+[0.071s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'test-result', '--verbose']
+[0.071s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='test-result', test_result_base='build', all=False, result_files_only=False, verbose=True, delete=False, delete_yes=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x70afd58713f0>, verb_extension=<colcon_test_result.verb.test_result.TestResultVerb object at 0x70afd59f1ea0>, main=<bound method TestResultVerb.main of <colcon_test_result.verb.test_result.TestResultVerb object at 0x70afd59f1ea0>>)
+[0.074s] Level 1:colcon.colcon_test_result.test_result:get_test_results(ctest)
+[0.085s] Level 1:colcon.colcon_test_result.test_result:get_test_results(xunit)
+[0.086s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_bringup/package.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.086s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_common/package.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.087s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_dev/package.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.087s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_loc/package.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.087s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_mot/package.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.090s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_nav/Testing/20261110-0407/Test.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.090s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_nav/Testing/20261110-0410/Test.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.090s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_nav/Testing/20261110-0454/Test.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.091s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_nav/Testing/20261110-0501/Test.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.091s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_per/package.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.092s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_safe/package.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.092s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_task/package.xml': the root tag is neither 'testsuite' nor 'testsuites'
+[0.092s] DEBUG:colcon.colcon_test_result.test_result.xunit:Skipping 'build/go2_web/package.xml': the root tag is neither 'testsuite' nor 'testsuites'

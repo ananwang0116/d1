@@ -1,0 +1,18 @@
+[0.000000] (-) TimerEvent: {}
+[0.001075] (-) JobUnselected: {'identifier': 'go2_common'}
+[0.001110] (-) JobUnselected: {'identifier': 'go2_description'}
+[0.001139] (-) JobUnselected: {'identifier': 'go2_dev'}
+[0.001159] (-) JobUnselected: {'identifier': 'go2_loc'}
+[0.001182] (-) JobUnselected: {'identifier': 'go2_mot'}
+[0.001205] (-) JobUnselected: {'identifier': 'go2_msgs'}
+[0.001222] (-) JobUnselected: {'identifier': 'go2_nav'}
+[0.001238] (-) JobUnselected: {'identifier': 'go2_per'}
+[0.001254] (-) JobUnselected: {'identifier': 'go2_safe'}
+[0.001270] (-) JobUnselected: {'identifier': 'go2_task'}
+[0.001286] (-) JobUnselected: {'identifier': 'go2_web'}
+[0.001307] (-) JobUnselected: {'identifier': 'legkilo'}
+[0.001331] (-) JobUnselected: {'identifier': 'wganavi_sdk'}
+[0.001359] (go2_bringup) JobQueued: {'identifier': 'go2_bringup', 'dependencies': OrderedDict([('go2_msgs', '/home/an/go2_v5/install/go2_msgs'), ('legkilo', '/home/an/go2_v5/install/legkilo'), ('go2_common', '/home/an/go2_v5/install/go2_common'), ('go2_nav', '/home/an/go2_v5/install/go2_nav'), ('wganavi_sdk', '/home/an/go2_v5/install/wganavi_sdk'), ('go2_loc', '/home/an/go2_v5/install/go2_loc'), ('go2_mot', '/home/an/go2_v5/install/go2_mot'), ('go2_per', '/home/an/go2_v5/install/go2_per'), ('go2_safe', '/home/an/go2_v5/install/go2_safe'), ('go2_task', '/home/an/go2_v5/install/go2_task'), ('go2_web', '/home/an/go2_v5/install/go2_web')])}
+[0.001399] (go2_bringup) JobStarted: {'identifier': 'go2_bringup'}
+[0.006377] (go2_bringup) JobEnded: {'identifier': 'go2_bringup', 'rc': 1}
+[0.016657] (-) EventReactorShutdown: {}

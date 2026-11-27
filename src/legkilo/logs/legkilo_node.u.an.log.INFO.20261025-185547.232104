@@ -1,0 +1,133 @@
+Log file created at: 2026/10/25 18:55:47
+Running on machine: u
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1025 18:55:47.933931 232104 glog_utils.hpp:129] Pruned 1 old log files (keep per level = 20) — oldest deleted about 0 days old.
+I1025 18:55:47.934134 232104 ros_interface.cc:41] Ros2 Interface is being Constructed
+I1025 18:55:47.937856 232104 yaml_helper.hpp:64] YAML Key:  lidar_topic = /dev_lidar_cloud
+I1025 18:55:47.937875 232104 yaml_helper.hpp:64] YAML Key:  sensor_type = LIO
+I1025 18:55:47.937883 232104 yaml_helper.hpp:80] YAML Key: redundancy = true
+I1025 18:55:47.937904 232104 yaml_helper.hpp:80] YAML Key: lidar_time_offset = -0.065
+I1025 18:55:47.937927 232104 yaml_helper.hpp:64] YAML Key:  imu_topic = /dev_imu
+I1025 18:55:47.938503 232104 yaml_helper.hpp:64] YAML Key:  sensor_type = LIO
+I1025 18:55:47.938510 232104 KILO.cc:60] SensorType = LIO
+I1025 18:55:47.938521 232104 yaml_helper.hpp:80] YAML Key: vel_process_cov = 20
+I1025 18:55:47.938534 232104 yaml_helper.hpp:80] YAML Key: imu_acc_process_cov = 500
+I1025 18:55:47.938546 232104 yaml_helper.hpp:80] YAML Key: imu_gyr_process_cov = 1000
+I1025 18:55:47.938557 232104 yaml_helper.hpp:80] YAML Key: acc_bias_process_cov = 0.001
+I1025 18:55:47.938570 232104 yaml_helper.hpp:80] YAML Key: gyr_bias_process_cov = 0.001
+I1025 18:55:47.938580 232104 yaml_helper.hpp:64] YAML Key:  imu_acc_meas_noise = 0.1
+I1025 18:55:47.938603 232104 yaml_helper.hpp:64] YAML Key:  imu_gyr_meas_noise = 0.01
+I1025 18:55:47.938614 232104 yaml_helper.hpp:80] YAML Key: p2plane_kernel_threshold = 5
+I1025 18:55:47.938624 232104 yaml_helper.hpp:80] YAML Key: ndt_kernel_threshold = 5
+I1025 18:55:47.938635 232104 yaml_helper.hpp:80] YAML Key: two_step_lidar_eskf = true
+I1025 18:55:47.938642 232104 yaml_helper.hpp:80] YAML Key: p2plane_enable = true
+I1025 18:55:47.938648 232104 yaml_helper.hpp:80] YAML Key: ndt_enable = true
+I1025 18:55:47.938658 232104 yaml_helper.hpp:80] YAML Key: use_state_covariance_for_lidar_points = true
+I1025 18:55:47.938668 232104 yaml_helper.hpp:80] YAML Key: ieskf_max_iterations = 3
+I1025 18:55:47.938707 232104 yaml_helper.hpp:80] YAML Key: gravity = 9.81
+I1025 18:55:47.938719 232104 yaml_helper.hpp:80] YAML Key: init_type = 2
+I1025 18:55:47.938733 232104 yaml_helper.hpp:64] YAML Key:  dept_err = 0.04
+I1025 18:55:47.938745 232104 yaml_helper.hpp:64] YAML Key:  beam_err = 0.2
+I1025 18:55:47.938755 232104 yaml_helper.hpp:64] YAML Key:  voxel_size = 0.5
+I1025 18:55:47.938769 232104 yaml_helper.hpp:80] YAML Key: capacity = 300000
+I1025 18:55:47.938778 232104 yaml_helper.hpp:80] YAML Key: nearby_type = 0
+I1025 18:55:47.938786 232104 yaml_helper.hpp:80] YAML Key: voxel_max_num = 50
+I1025 18:55:47.938793 232104 yaml_helper.hpp:80] YAML Key: planar_ratio = 0.1
+I1025 18:55:47.938802 232104 yaml_helper.hpp:80] YAML Key: planar_thickness = 0.1
+I1025 18:55:47.938808 232104 yaml_helper.hpp:80] YAML Key: ndt_min_points = 5
+I1025 18:55:47.938819 232104 yaml_helper.hpp:80] YAML Key: ndt_jitter = 1e-06
+I1025 18:55:47.938831 232104 yaml_helper.hpp:80] YAML Key: ndt_eigenvalue_regularization = true
+I1025 18:55:47.938841 232104 yaml_helper.hpp:80] YAML Key: ndt_min_eigenvalue = 1e-06
+I1025 18:55:47.938853 232104 yaml_helper.hpp:80] YAML Key: ndt_max_condition = 1000
+I1025 18:55:47.938879 232104 yaml_helper.hpp:64] YAML Key:  extrinsic_T = [0, 0, 0]
+I1025 18:55:47.938896 232104 yaml_helper.hpp:64] YAML Key:  extrinsic_R = [1, 0, 0, 0, 1, 0, 0, 0, 1]
+I1025 18:55:47.938915 232104 yaml_helper.hpp:64] YAML Key:  voxel_grid_resolution = 0.3
+I1025 18:55:47.938921 232104 yaml_helper.hpp:80] YAML Key: voxel_grid_mode = 1
+I1025 18:55:47.938927 232104 yaml_helper.hpp:80] YAML Key: voxel_grid_target_num = 3000
+I1025 18:55:47.938934 232104 yaml_helper.hpp:80] YAML Key: voxel_grid_overshoot = 1.5
+I1025 18:55:47.939488 232104 yaml_helper.hpp:80] YAML Key: kf_trans_threshold = 0.3
+I1025 18:55:47.939500 232104 yaml_helper.hpp:80] YAML Key: kf_degree_threshold = 10
+I1025 18:55:47.939509 232104 yaml_helper.hpp:80] YAML Key: kf_max_num_submap = 20
+I1025 18:55:47.939517 232104 yaml_helper.hpp:80] YAML Key: kf_max_dist_submap = 5
+I1025 18:55:47.939529 232104 yaml_helper.hpp:80] YAML Key: submap_idle_finish_timeout = 1
+I1025 18:55:47.939539 232104 yaml_helper.hpp:80] YAML Key: temp_result_save_folder = go2_run
+I1025 18:55:48.000329 232104 yaml_helper.hpp:80] YAML Key: factor_graph_max_iterations = 100
+I1025 18:55:48.000387 232104 yaml_helper.hpp:80] YAML Key: odom_near_trans_sigma = 0.1
+I1025 18:55:48.000406 232104 yaml_helper.hpp:80] YAML Key: odom_near_rot_sigma_deg = 5
+I1025 18:55:48.000420 232104 yaml_helper.hpp:80] YAML Key: odom_next_trans_sigma_multiplier = 2
+I1025 18:55:48.000432 232104 yaml_helper.hpp:80] YAML Key: odom_next_rot_sigma_multiplier = 2
+I1025 18:55:48.000444 232104 yaml_helper.hpp:80] YAML Key: loopclosure_trans_sigma_multiplier = 10
+I1025 18:55:48.000456 232104 yaml_helper.hpp:80] YAML Key: loopclosure_rot_sigma_multiplier = 4
+I1025 18:55:48.000468 232104 yaml_helper.hpp:80] YAML Key: loopclosure_loss_scale = 3
+I1025 18:55:48.000473 232104 factor_graph.cc:38] FactorGraph is constructed
+I1025 18:55:48.000510 232104 yaml_helper.hpp:80] YAML Key: loop_closure_enable = true
+I1025 18:55:48.001192 232104 yaml_helper.hpp:80] YAML Key: loop_search_radius = 10
+I1025 18:55:48.001216 232104 yaml_helper.hpp:80] YAML Key: loop_min_id_separation = 2
+I1025 18:55:48.001230 232104 yaml_helper.hpp:80] YAML Key: loop_icp_max_corr_dist = 2
+I1025 18:55:48.001250 232104 yaml_helper.hpp:80] YAML Key: loop_icp_inlier_dist_threshold = 0.5
+I1025 18:55:48.001262 232104 yaml_helper.hpp:80] YAML Key: loop_icp_max_iterations = 20
+I1025 18:55:48.001273 232104 yaml_helper.hpp:80] YAML Key: loop_icp_fitness_threshold = 0.7
+I1025 18:55:48.001292 232104 yaml_helper.hpp:80] YAML Key: loop_icp_num_threads = 2
+I1025 18:55:48.001303 232104 yaml_helper.hpp:80] YAML Key: loop_verify_max_attempts = 1
+I1025 18:55:48.001317 232104 yaml_helper.hpp:80] YAML Key: loop_kiss_matcher_enabled = false
+I1025 18:55:48.001329 232104 yaml_helper.hpp:80] YAML Key: loop_kiss_inliers_threshold = 40
+I1025 18:55:48.001344 232104 yaml_helper.hpp:80] YAML Key: loop_kiss_refine_min_id_gap = 100
+I1025 18:55:48.001367 232104 yaml_helper.hpp:80] YAML Key: loop_kiss_use_quatro = true
+I1025 18:55:48.001381 232104 yaml_helper.hpp:80] YAML Key: temp_result_save_folder = go2_run
+I1025 18:55:48.001739 232104 yaml_helper.hpp:80] YAML Key: min_range = 0.5
+I1025 18:55:48.001758 232104 yaml_helper.hpp:80] YAML Key: max_range = 20
+I1025 18:55:48.001770 232104 yaml_helper.hpp:80] YAML Key: filter_num = 1
+I1025 18:55:48.001780 232104 yaml_helper.hpp:64] YAML Key:  time_scale = 1
+I1025 18:55:48.001791 232104 yaml_helper.hpp:64] YAML Key:  lidar_type = 1
+I1025 18:55:48.001797 232104 lidar_processing.cc:5] Lidar Processing is Constructed
+I1025 18:55:48.013053 232203 ros_interface.cc:151] Lidar Loop Begin
+I1025 18:55:48.121096 232204 ros_interface.cc:156] IMU Loop Begin
+I1025 18:55:48.221154 232104 leg_kilo_node_ros2.cc:64] Leg KILO Node Starts
+I1025 18:55:48.383548 232104 KILO.cc:556] Gravity is initialized to  0.000  0.000 -9.810
+I1025 18:55:48.383615 232104 KILO.cc:557] IMU bw is initialized to 0.000365234  0.00423062  0.00191748
+I1025 18:55:48.383632 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1246, down_pts_size: 1246, success_pts_size: 1246, p2p_count: 0, ndt_count: 0}
+I1025 18:55:49.668649 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1329, down_pts_size: 1329, success_pts_size: 1313, p2p_count: 1167, ndt_count: 146}
+I1025 18:55:50.952950 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1487, down_pts_size: 1487, success_pts_size: 1478, p2p_count: 1219, ndt_count: 259}
+I1025 18:55:52.270769 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1259, down_pts_size: 1259, success_pts_size: 1254, p2p_count: 1059, ndt_count: 195}
+I1025 18:55:53.569723 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1319, down_pts_size: 1319, success_pts_size: 1319, p2p_count: 1170, ndt_count: 149}
+I1025 18:55:54.869055 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1498, down_pts_size: 1498, success_pts_size: 1492, p2p_count: 1262, ndt_count: 230}
+I1025 18:55:56.169641 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1306, down_pts_size: 1306, success_pts_size: 1306, p2p_count: 1074, ndt_count: 232}
+I1025 18:55:57.445981 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1208, down_pts_size: 1208, success_pts_size: 1208, p2p_count: 1075, ndt_count: 133}
+I1025 18:55:58.753054 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1483, down_pts_size: 1483, success_pts_size: 1481, p2p_count: 1209, ndt_count: 272}
+I1025 18:56:00.072850 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1410, down_pts_size: 1410, success_pts_size: 1410, p2p_count: 1143, ndt_count: 267}
+I1025 18:56:01.364915 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1121, down_pts_size: 1121, success_pts_size: 1121, p2p_count: 976, ndt_count: 145}
+I1025 18:56:02.673139 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1436, down_pts_size: 1436, success_pts_size: 1435, p2p_count: 1244, ndt_count: 191}
+I1025 18:56:03.972892 232104 ros_interface.cc:454] Lidar ProcessResult: { valid: 1, total_pts_size: 1407, down_pts_size: 1407, success_pts_size: 1404, p2p_count: 1140, ndt_count: 264}
+I1025 18:56:04.068104 232104 ros_interface.cc:192] Lidar thread stopped
+I1025 18:56:04.068128 232104 ros_interface.cc:196] IMU thread stopped
+I1025 18:56:04.079633 232202 factor_graph.cc:117] FactorGraph optimization done. Iterations: 0, final cost: 0
+I1025 18:56:04.081770 232104 ros_interface.cc:216] Backend stopped
+I1025 18:56:04.081794 232104 ros_interface.cc:46] Ros2 Interface is being Destructed
+I1025 18:56:04.081835 232104 backend.cc:42] Backend is destroyed
+I1025 18:56:04.081842 232104 factor_graph.cc:41] FactorGraph is destructed
+I1025 18:56:04.082386 232104 lidar_processing.cc:11] Lidar Processing is Destructed
+I1025 18:56:04.085232 232104 yaml_helper.hpp:80] YAML Key: auto_save_root = /home/an/go2_v2/runs/20261025_185547_map/kilo
+I1025 18:56:04.085269 232104 yaml_helper.hpp:80] YAML Key: temp_result_save_folder = go2_run
+I1025 18:56:04.085338 232104 leg_kilo_node_ros2.cc:103] Auto save: /home/an/go2_v2/src/legkilo/result/go2_run/ -> /home/an/go2_v2/runs/20261025_185547_map/kilo/kilo_20261025_185604
+I1025 18:56:04.085363 232104 yaml_helper.hpp:80] YAML Key: auto_save_voxel = 0.05
+I1025 18:56:04.085383 232104 headless_save.hpp:17] [save] Preparing output folder
+I1025 18:56:04.085585 232104 headless_save.hpp:17] [save] Loading runtime records
+I1025 18:56:04.087301 232104 yaml_helper.hpp:64] YAML Key:  extrinsic_T = [0, 0, 0]
+I1025 18:56:04.087339 232104 yaml_helper.hpp:64] YAML Key:  extrinsic_R = [1, 0, 0, 0, 1, 0, 0, 0, 1]
+I1025 18:56:04.135214 232104 headless_save.hpp:17] [save] Saving trajectories
+I1025 18:56:04.137400 232104 headless_save.hpp:17] [save] Saving global map
+I1025 18:56:04.138077 232104 headless_save.hpp:17] [save] Saving SLAM runtime results
+I1025 18:56:04.138087 232104 headless_save.hpp:17] [save] Writing documents
+I1025 18:56:04.138167 232104 leg_kilo_node_ros2.cc:105] Auto save done: /home/an/go2_v2/runs/20261025_185547_map/kilo/kilo_20261025_185604
+I1025 18:56:04.138288 232104 leg_kilo_node_ros2.cc:109] RosInterface destroyed
+I1025 18:56:04.138291 232104 leg_kilo_node_ros2.cc:110] Leg KILO Node Ends
+I1025 18:56:04.138296 232104 timer_utils.hpp:66] ===== Every Component Average Time =====
+I1025 18:56:04.138304 232104 timer_utils.hpp:70] Lidar Processing average time : 0.0529226 ms
+I1025 18:56:04.138309 232104 timer_utils.hpp:70] Downsampling average time : 0.0116573 ms
+I1025 18:56:04.138315 232104 timer_utils.hpp:70] State predict/update - 1st average time : 1.98879 ms
+I1025 18:56:04.138319 232104 timer_utils.hpp:70] Backpropagate average time : 0.0714614 ms
+I1025 18:56:04.138324 232104 timer_utils.hpp:70] State predict/update - 2nd average time : 2.62724 ms
+I1025 18:56:04.138329 232104 timer_utils.hpp:70] Voxel map update average time : 0.192705 ms
+I1025 18:56:04.138334 232104 timer_utils.hpp:70] FactorGraph Optimize:  average time : 0.167506 ms
+I1025 18:56:04.138339 232104 timer_utils.hpp:70] SLAM Result Recorder:  average time : 0.003772 ms
+I1025 18:56:04.138398 232104 timer_utils.hpp:72] ======================================

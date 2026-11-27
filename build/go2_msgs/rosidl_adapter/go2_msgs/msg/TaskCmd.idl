@@ -1,0 +1,39 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from go2_msgs/msg/TaskCmd.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module go2_msgs {
+  module msg {
+    module TaskCmd_Constants {
+      @verbatim (language="comment", text=
+        "start collecting waypoints from /goal_pose")
+      const string COLLECT = "collect";
+      const string RUN_ONCE = "run_once";
+      const string RUN_LOOP = "run_loop";
+      @verbatim (language="comment", text=
+        "drop the last collected waypoint")
+      const string UNDO = "undo";
+      const string CLEAR = "clear";
+      @verbatim (language="comment", text=
+        "stop the current task (the dog stops; the remote is the e-stop)")
+      const string CANCEL = "cancel";
+      @verbatim (language="comment", text=
+        "arg = mission name")
+      const string SAVE = "save";
+      @verbatim (language="comment", text=
+        "arg = mission name")
+      const string LOAD = "load";
+    };
+    @verbatim (language="comment", text=
+      "/task_cmd from task_cli to task_executor. task_cli only sends; every judgement is in task_executor (spec 6.5).")
+    struct TaskCmd {
+      std_msgs::msg::Header header;
+
+      string command;
+
+      string arg;
+    };
+  };
+};

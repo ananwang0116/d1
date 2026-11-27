@@ -1,0 +1,51 @@
+Starting >>> legkilo
+[ 21%] Built target pmc
+[ 41%] Built target robin
+[ 53%] Built target kiss_matcher
+Consolidate compiler generated dependencies of target legkilo.lib
+[ 56%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/backend/backend.cc.o
+[ 58%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/tool/slam_result_saver.cc.o
+[ 60%] Building CXX object CMakeFiles/legkilo.lib.dir/src/core/slam/tool/tiled_map.cc.o
+[ 63%] Linking CXX static library liblegkilo.lib.a
+[ 90%] Built target legkilo.lib
+Consolidate compiler generated dependencies of target legkilo_node
+[ 92%] Building CXX object CMakeFiles/legkilo_node.dir/src/apps/leg_kilo_node_ros2.cc.o
+[ 95%] Linking CXX executable legkilo_node
+[Processing: legkilo]
+[ 95%] Built target legkilo_node
+Consolidate compiler generated dependencies of target legkilo_save_map
+[ 97%] Building CXX object CMakeFiles/legkilo_save_map.dir/src/apps/save_map_cli.cc.o
+[100%] Linking CXX executable legkilo_save_map
+[100%] Built target legkilo_save_map
+-- Install configuration: "Release"
+-- Installing: /tmp/wganavi_lio_install/legkilo/lib/legkilo/legkilo_node
+-- Set runtime path of "/tmp/wganavi_lio_install/legkilo/lib/legkilo/legkilo_node" to ""
+-- Installing: /tmp/wganavi_lio_install/legkilo/lib/legkilo/legkilo_save_map
+-- Set runtime path of "/tmp/wganavi_lio_install/legkilo/lib/legkilo/legkilo_save_map" to ""
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/config
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/config/viewer_background.png
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/config/go2_mid360.yaml
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/config/reference_legkilo_go1_velodyne.yaml
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/rviz
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/rviz/legkilo_robot.rviz
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/rviz/legkilo.rviz
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/launch
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/launch/kilo_go2.launch.py
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/ament_index/resource_index/package_run_dependencies/legkilo
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/ament_index/resource_index/parent_prefix_path/legkilo
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/environment/ament_prefix_path.sh
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/environment/ament_prefix_path.dsv
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/environment/path.sh
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/environment/path.dsv
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/local_setup.bash
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/local_setup.sh
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/local_setup.zsh
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/local_setup.dsv
+-- Installing: /tmp/wganavi_lio_install/legkilo/share/legkilo/package.dsv
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/ament_index/resource_index/packages/legkilo
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/cmake/legkiloConfig.cmake
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/cmake/legkiloConfig-version.cmake
+-- Up-to-date: /tmp/wganavi_lio_install/legkilo/share/legkilo/package.xml
+Finished <<< legkilo [35.6s]
+
+Summary: 1 package finished [35.9s]

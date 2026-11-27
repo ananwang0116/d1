@@ -1,0 +1,78 @@
+# Historical dog-IMU integration template (records 28-43). NOT loaded by slam:=liosam since record 44.
+# External attachment now snapshots the running owner configuration without overriding it.
+# LIO-SAM parameters for `go2.launch.py slam:=liosam`. The board owner's build reads this copy (run_dir.write_lio_config writes it to
+# <run>/lio/lio_sam.yaml with extrinsicTrans / extrinsicRot / extrinsicRPY filled in from geometry.yaml: never typed here).
+# Starting point: the owner's config/localization/lio_sam/params.mid360.round1.yaml (2026-11-09), changed on purpose where noted.
+# Inputs are OUR topics: the raw Mid360 cloud from dev_mid360 (frame mid360_link, not rotated) and the dog's IMU (frame base, with the
+# dog's own orientation). The owner's adapter (pre-rotation Ry -61.4) and his Madgwick filter are NOT used.
+/**:
+  ros__parameters:
+    pointCloudTopic: /dev_lidar_cloud
+    imuTopic: /dev_imu
+    odomTopic: odometry/imu
+    gpsTopic: odometry/gpsz
+    # LIO-SAM's own TF frames get names nothing else uses: with baselinkFrame == lidarFrame it publishes lio_odom -> lio_lidar and
+    # never looks one up. (mid360_link / base already have parents in OUR tree; a second parent would break TF.)
+    lidarFrame: lio_lidar
+    baselinkFrame: lio_lidar
+    odometryFrame: lio_odom
+    mapFrame: lio_map
+    useImuHeadingInitialization: false
+    useGpsElevation: false
+    gpsCovThreshold: 2.0
+    poseCovThreshold: 25.0
+    savePCD: false
+    savePCDDirectory: /Downloads/LOAM/
+    sensor: livox
+    N_SCAN: 4
+    Horizon_SCAN: 10000
+    downsampleRate: 1
+    lidarMinRange: 0.5
+    lidarMaxRange: 70.0
+    # IMU noise: the owner's baseline numbers (written for the Livox IMU). The dog's IMU has not been characterised: 【先量】.
+    imuAccNoise: 0.003993957088823881
+    imuGyrNoise: 0.0015636343949698187
+    imuAccBiasN: 6.435665935353257e-05
+    imuGyrBiasN: 3.564031869636761e-05
+    imuGravity: 9.80665
+    imuRPYWeight: 0.01
+    extrinsicTrans: [0.0, 0.0, 0.0]                      # replaced from geometry.yaml
+    extrinsicRot: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]   # replaced from geometry.yaml
+    extrinsicRPY: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]   # replaced from geometry.yaml
+    edgeThreshold: 1.0
+    surfThreshold: 0.1
+    edgeFeatureMinValidNum: 10
+    surfFeatureMinValidNum: 100
+    odometrySurfLeafSize: 0.05
+    mappingCornerLeafSize: 0.2
+    mappingSurfLeafSize: 0.2
+    scanSurfLeafSize: 0.1
+    # Explicit conservative initial gates (2026-11-10; still need robot tuning). Zero in the external build DISABLES them.
+    degeneracyEigenThreshold: 100.0
+    degeneracyNormalizedThreshold: 0.02
+    registrationMaxRotationDiff: 10.0
+    registrationMaxHorizontalSpeed: 1.5
+    registrationMaxVerticalSpeed: 0.3
+    z_tollerance: 1000.0
+    rotation_tollerance: 1000.0
+    numberOfCores: 2
+    mappingProcessInterval: 0.15
+    surroundingkeyframeAddingDistThreshold: 1.0
+    surroundingkeyframeAddingAngleThreshold: 0.2
+    surroundingKeyframeDensity: 2.0
+    surroundingKeyframeSearchRadius: 50.0
+    # CHANGED (owner: true): loop closure OFF. A closure moves the whole pose by metres in one step; the bridge, loc_pose and the
+    # planner assume a pose that only moves continuously, and the owner's own stairs report shows closures dragging the pose 6 m.
+    # Without it the map drifts slowly instead of jumping; turn it on only after the jump handling for it exists.
+    loopClosureEnableFlag: false
+    loopClosureFrequency: 1.0
+    surroundingKeyframeSize: 50
+    historyKeyframeSearchRadius: 15.0
+    historyKeyframeSearchTimeDiff: 30.0
+    historyKeyframeSearchNum: 25
+    historyKeyframeFitnessScore: 0.3
+    loopClosureMaxHeightDiff: 2.0
+    loopClosureMaxHeightCorrection: 2.0
+    globalMapVisualizationSearchRadius: 1000.0
+    globalMapVisualizationPoseDensity: 1.0
+    globalMapVisualizationLeafSize: 0.1

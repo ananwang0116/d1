@@ -1,0 +1,6 @@
+Invoking command in '/home/an/go2_v5/build/go2_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/an/go2_v5/src/go2_msgs -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/an/go2_v5/install/go2_msgs
+Invoked command in '/home/an/go2_v5/build/go2_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake /home/an/go2_v5/src/go2_msgs -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/an/go2_v5/install/go2_msgs
+Invoking command in '/home/an/go2_v5/build/go2_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/an/go2_v5/build/go2_msgs -- -j16 -l16
+Invoked command in '/home/an/go2_v5/build/go2_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/an/go2_v5/build/go2_msgs -- -j16 -l16
+Invoking command in '/home/an/go2_v5/build/go2_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/an/go2_v5/build/go2_msgs
+Invoked command in '/home/an/go2_v5/build/go2_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/an/go2_v5/build/go2_msgs

@@ -1,0 +1,83 @@
+Starting >>> go2_per
+running develop
+running egg_info
+writing go2_per.egg-info/PKG-INFO
+writing dependency_links to go2_per.egg-info/dependency_links.txt
+writing entry points to go2_per.egg-info/entry_points.txt
+writing requirements to go2_per.egg-info/requires.txt
+writing top-level names to go2_per.egg-info/top_level.txt
+reading manifest file 'go2_per.egg-info/SOURCES.txt'
+writing manifest file 'go2_per.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/cat/ros2_ws/gonavi/install/go2_per/lib/python3.10/site-packages/go2-per.egg-link (link to .)
+Installing per_evidence script to /home/cat/ros2_ws/gonavi/install/go2_per/lib/go2_per
+Installing per_map script to /home/cat/ros2_ws/gonavi/install/go2_per/lib/go2_per
+Installing per_online_map script to /home/cat/ros2_ws/gonavi/install/go2_per/lib/go2_per
+Installing per_realtime_evidence script to /home/cat/ros2_ws/gonavi/install/go2_per/lib/go2_per
+Installing per_scan script to /home/cat/ros2_ws/gonavi/install/go2_per/lib/go2_per
+
+Installed /home/cat/ros2_ws/gonavi/build/go2_per
+running symlink_data
+Finished <<< go2_per [2.44s]
+Starting >>> go2_task
+running develop
+running egg_info
+writing go2_task.egg-info/PKG-INFO
+writing dependency_links to go2_task.egg-info/dependency_links.txt
+writing entry points to go2_task.egg-info/entry_points.txt
+writing requirements to go2_task.egg-info/requires.txt
+writing top-level names to go2_task.egg-info/top_level.txt
+reading manifest file 'go2_task.egg-info/SOURCES.txt'
+writing manifest file 'go2_task.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/cat/ros2_ws/gonavi/install/go2_task/lib/python3.10/site-packages/go2-task.egg-link (link to .)
+Installing task_cli script to /home/cat/ros2_ws/gonavi/install/go2_task/lib/go2_task
+Installing task_executor script to /home/cat/ros2_ws/gonavi/install/go2_task/lib/go2_task
+Installing task_preflight script to /home/cat/ros2_ws/gonavi/install/go2_task/lib/go2_task
+Installing task_realtime script to /home/cat/ros2_ws/gonavi/install/go2_task/lib/go2_task
+
+Installed /home/cat/ros2_ws/gonavi/build/go2_task
+running symlink_data
+Finished <<< go2_task [2.17s]
+Starting >>> go2_web
+running develop
+running egg_info
+writing go2_web.egg-info/PKG-INFO
+writing dependency_links to go2_web.egg-info/dependency_links.txt
+writing entry points to go2_web.egg-info/entry_points.txt
+writing requirements to go2_web.egg-info/requires.txt
+writing top-level names to go2_web.egg-info/top_level.txt
+reading manifest file 'go2_web.egg-info/SOURCES.txt'
+writing manifest file 'go2_web.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/cat/ros2_ws/gonavi/install/go2_web/lib/python3.10/site-packages/go2-web.egg-link (link to .)
+Installing web_server script to /home/cat/ros2_ws/gonavi/install/go2_web/lib/go2_web
+
+Installed /home/cat/ros2_ws/gonavi/build/go2_web
+running symlink_data
+Finished <<< go2_web [2.10s]
+Starting >>> go2_bringup
+[7.632s] WARNING:colcon.colcon_core.shell:The following packages are in the workspace but haven't been built:
+- livox_ros_driver2
+They are being used from the following locations instead:
+- /home/cat/ros2_ws/install/livox_ros_driver2
+To suppress this warning ignore these packages in the workspace:
+--packages-ignore livox_ros_driver2
+running develop
+running egg_info
+writing go2_bringup.egg-info/PKG-INFO
+writing dependency_links to go2_bringup.egg-info/dependency_links.txt
+writing entry points to go2_bringup.egg-info/entry_points.txt
+writing requirements to go2_bringup.egg-info/requires.txt
+writing top-level names to go2_bringup.egg-info/top_level.txt
+reading manifest file 'go2_bringup.egg-info/SOURCES.txt'
+writing manifest file 'go2_bringup.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/cat/ros2_ws/gonavi/install/go2_bringup/lib/python3.10/site-packages/go2-bringup.egg-link (link to .)
+Installing go2_check script to /home/cat/ros2_ws/gonavi/install/go2_bringup/lib/go2_bringup
+
+Installed /home/cat/ros2_ws/gonavi/build/go2_bringup
+running symlink_data
+Finished <<< go2_bringup [2.32s]
+
+Summary: 4 packages finished [9.66s]

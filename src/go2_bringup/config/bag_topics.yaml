@@ -1,0 +1,44 @@
+# Topics recorded in every run (spec 9). Every /*_event topic is always added.
+light:
+  - /tf
+  - /tf_static
+  - /dev_imu
+  - /dev_state
+  - /kilo_odom
+  - /lio_sam/mapping/odometry_incremental     # only exists with slam:=liosam: pose + the owner's degeneracy / rejection fields (covariance[0..7])
+  - /loc_odom
+  - /loc_status
+  - /loc_map_score
+  - /per_obstacle_scan
+  - /task_cmd
+  - /mot_nav_cmd_vel
+  - /mot_recover_cmd_vel
+  - /dev_teleop_cmd_vel
+  - /mot_cmd_vel
+  - /safe_cmd_vel
+  - /safe_status
+  - /task_status
+  - /initialpose
+  - /goal_pose
+  - /mot_recover_cmd
+  - /mot_nav_goal
+  - /mot_nav_status
+  - /mot_nav_path
+  - /per_map_scan
+  - /per_free_scan        # the floor the laser saw (per_evidence's free evidence): without it an evidence map cannot be replayed from a bag
+# bag:=full adds these (about 150-200 MB/min): offline Leg-KILO replay, divergence analysis, map rebuilding
+full_extra:
+  - /dev_lidar_cloud
+  - /joint_states
+# Short diagnostic runs: adds full inputs plus the inertial prediction and both mapping outputs.
+# Cloud payload alone was ~265 MB/min at 18k points x 24 B x 10 Hz; measure disk/CPU on the board.
+diagnostic_extra:
+  - /odometry/imu_incremental
+  - /lio_sam/mapping/odometry
+  - /lio_sam/deskew/cloud_deskewed
+  - /lio_sam/mapping/cloud_registered_raw
+# The external mapper's actual inputs, unchanged names; only full/diagnostic external runs need these.
+external_lio_inputs:
+  - /mid360/points_lio
+  - /mid360/imu_oriented
+  - /livox/imu

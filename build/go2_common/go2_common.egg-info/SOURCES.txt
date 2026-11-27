@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+go2_common/__init__.py
+go2_common/events.py
+go2_common/geometry.py
+go2_common/names.py
+go2_common/node.py
+go2_common/speeds.py
+go2_common.egg-info/PKG-INFO
+go2_common.egg-info/SOURCES.txt
+go2_common.egg-info/dependency_links.txt
+go2_common.egg-info/requires.txt
+go2_common.egg-info/top_level.txt
+go2_common.egg-info/zip-safe
+resource/go2_common

@@ -1,0 +1,10 @@
+[run] CHECK OK   python: /usr/bin/python3
+[run] CHECK OK   overlay: no old workspace sourced
+[run] CHECK OK   ros_env: ROS_DOMAIN_ID=24 RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+[run] CHECK OK   network: eth1 carrier=1, route to 192.168.123.161: 192.168.123.161 dev eth1 src 192.168.123.18 uid 1000
+[run] CHECK OK   processes: no robot stack running (go2_v2 or old workspaces)
+[run] CHECK OK   lock: /home/cat/ros2_ws/gonavi/runs/.go2.lock free
+[run] CHECK OK   geometry: /home/cat/ros2_ws/gonavi/src/go2_bringup/config/geometry.yaml: nesting holds
+[run] CHECK OK   disk: 17.6 GB free (need 5.0)
+[run] CHECK OK   bag_budget: runs/ uses 0.0 GB of 10.0 GB (nothing is deleted automatically)
+[run] CHECK PASS failed=0

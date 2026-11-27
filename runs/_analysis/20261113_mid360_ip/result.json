@@ -1,0 +1,35 @@
+{
+  "old_ip": "192.168.1.110",
+  "new_ip": "192.168.1.141",
+  "raw_cloud_hz_range": [
+    9.926,
+    10.005
+  ],
+  "kilo_odom_hz_range": [
+    9.618,
+    10.061
+  ],
+  "watch_ready_seconds": 5.1,
+  "hold_seconds": 60,
+  "degraded_episodes": 0,
+  "run": "20261113_082615_map",
+  "motion_enabled": false,
+  "max_observed_web_cloud_points": 55607,
+  "cloud_trace_rows": 126,
+  "cloud_trace_decisions": {
+    "accepted": 121,
+    "drop_localisation": 5
+  },
+  "event_counts": {
+    "IMU_GAP": 0,
+    "JUMP": 0,
+    "FAULT": 0,
+    "MOTION_ON": 0,
+    "STALL": 0
+  },
+  "KILO_SAVED_returncode": 0,
+  "final_stack_state": "idle",
+  "lock_released": true,
+  "local_ssh_client_exit": 255,
+  "remote_watch_log_contains_HOLD_OK_and_OWNED_STACK_STOPPED": true
+}

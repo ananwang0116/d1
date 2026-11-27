@@ -1,0 +1,41 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from go2_msgs/msg/TaskStatus.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module go2_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "/task_status from task_executor.")
+    struct TaskStatus {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "mission name, \"\" for a single goal")
+      string mission;
+
+      @verbatim (language="comment", text=
+        "idle | collecting | once | loop")
+      string mode;
+
+      @verbatim (language="comment", text=
+        "-1 when idle")
+      int32 waypoint_index;
+
+      int32 waypoint_count;
+
+      @verbatim (language="comment", text=
+        "PENDING | APPROACH | RECOVER | ARRIVED | SKIPPED")
+      string waypoint_state;
+
+      double budget_used_s;
+
+      int32 tries;
+
+      @verbatim (language="comment", text=
+        "along the path, NaN when unknown")
+      double remaining_m;
+    };
+  };
+};

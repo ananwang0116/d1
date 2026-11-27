@@ -1,0 +1,18 @@
+[INFO] [1794561143.880925085] [per_online_map]: [per] START source=scans_only out=/map frame=map
+[INFO] [1794561143.881599496] [per_online_map]: [per] ONLINE_MAP_START source=scans_only width=600 height=600 resolution=0.05
+[INFO] [1794561143.889399986] [per_realtime_evidence]: [per] START out=/per_nav_map prior_wall_cost=60 dynamic_ttl_s=5.0 static_ttl_s=90.0 static_min_s=3.0
+[INFO] [1794561143.898644424] [task_realtime]: [run] START enable_motion=true goal_out=/goal_pose planner=/mot_nav_check
+[INFO] [1794561143.899150232] [task_realtime]: [run] REALTIME_START mapping=observed_only localisation=legkilo unknown=blocked lease_s=3.0
+[INFO] [1794561143.918278388] [task_executor]: [task] START goal_in=/goal_pose cmd_in=/task_cmd arrive_radius_m=0.4 budget_s=90.0
+[INFO] [1794561143.925335532] [per_realtime_evidence]: [per] EVIDENCE_RESET reason=new_map_epoch
+[INFO] [1794561143.926256560] [task_executor]: [task] CMD command=cancel arg=-
+[INFO] [1794561143.926494517] [task_realtime]: [run] REALTIME_STOP reason=new_map_epoch mode=paused
+[INFO] [1794561143.931577600] [per_realtime_evidence]: [per] MAP width=600 height=600 resolution_m=0.05
+READY_OFFLINE {'epoch': '1794561143853114174', 'bounds_failure': '', 'mode': 'paused', 'phase': 'idle', 'reason': 'new_map_epoch', 'error': '', 'goal': None, 'frontiers': [], 'known_cells': 8380, 'free_cells': 8200, 'observed_m2': 20.95000062435866, 'map_rev': 1, 'bounds': [-2.9999998211860657, -2.9999998211860657, 3.0000002682209015, 3.0000002682209015], 'width': 600, 'height': 600, 'resolution': 0.05000000074505806, 'origin': [-15.0, -15.0], 'lease_ok': False, 'healthy': True, 'enable_motion': True, 'control_client': None, 'saved': '', 'localisation': 'legkilo'}
+[INFO] [1794561144.547123285] [task_realtime]: [run] REALTIME_REJECT reason=target_not_known_free_or_too_close_to_boundary
+Traceback (most recent call last):
+  File "/home/an/go2_v3/runs/_analysis/realtime_port/check_planner_ros.py", line 96, in <module>
+    until(lambda:bool(fixture.nav_goals) and any(m.linear.x>0 for m in fixture.commands),12)
+  File "/home/an/go2_v3/runs/_analysis/realtime_port/check_planner_ros.py", line 85, in until
+    raise AssertionError('deadline: '+repr(fixture.latest))
+AssertionError: deadline: {'epoch': '1794561143853114174', 'bounds_failure': '', 'mode': 'paused', 'phase': 'idle', 'reason': 'new_map_epoch', 'error': 'target_not_known_free_or_too_close_to_boundary', 'goal': None, 'frontiers': [], 'known_cells': 8380, 'free_cells': 8200, 'observed_m2': 20.95000062435866, 'map_rev': 61, 'bounds': [-2.9999998211860657, -2.9999998211860657, 3.0000002682209015, 3.0000002682209015], 'width': 600, 'height': 600, 'resolution': 0.05000000074505806, 'origin': [-15.0, -15.0], 'lease_ok': False, 'healthy': True, 'enable_motion': True, 'control_client': None, 'saved': '', 'localisation': 'legkilo'}

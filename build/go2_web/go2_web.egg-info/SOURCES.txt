@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+go2_web/__init__.py
+go2_web/stack_manager.py
+go2_web/web_logic.py
+go2_web/web_server.py
+go2_web.egg-info/PKG-INFO
+go2_web.egg-info/SOURCES.txt
+go2_web.egg-info/dependency_links.txt
+go2_web.egg-info/entry_points.txt
+go2_web.egg-info/requires.txt
+go2_web.egg-info/top_level.txt
+go2_web.egg-info/zip-safe
+resource/go2_web
+web/index.html

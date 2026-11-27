@@ -1,0 +1,1053 @@
+[0.000000] (-) TimerEvent: {}
+[0.000324] (-) JobUnselected: {'identifier': 'go2_bringup'}
+[0.000355] (-) JobUnselected: {'identifier': 'go2_common'}
+[0.000375] (-) JobUnselected: {'identifier': 'go2_description'}
+[0.000392] (-) JobUnselected: {'identifier': 'go2_dev'}
+[0.000409] (-) JobUnselected: {'identifier': 'go2_loc'}
+[0.000424] (-) JobUnselected: {'identifier': 'go2_mot'}
+[0.000439] (-) JobUnselected: {'identifier': 'go2_per'}
+[0.000454] (-) JobUnselected: {'identifier': 'go2_safe'}
+[0.000469] (-) JobUnselected: {'identifier': 'go2_task'}
+[0.000484] (-) JobUnselected: {'identifier': 'go2_web'}
+[0.000500] (-) JobUnselected: {'identifier': 'legkilo'}
+[0.000517] (-) JobUnselected: {'identifier': 'livox_ros_driver2'}
+[0.000533] (-) JobUnselected: {'identifier': 'unitree_legged_msgs'}
+[0.000550] (go2_msgs) JobQueued: {'identifier': 'go2_msgs', 'dependencies': OrderedDict()}
+[0.000571] (go2_nav) JobQueued: {'identifier': 'go2_nav', 'dependencies': OrderedDict([('go2_msgs', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs')])}
+[0.000592] (go2_msgs) JobStarted: {'identifier': 'go2_msgs'}
+[0.008757] (go2_msgs) JobProgress: {'identifier': 'go2_msgs', 'progress': 'cmake'}
+[0.009085] (go2_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/an/go2_v3/src/go2_msgs', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3', '-DCMAKE_INSTALL_PREFIX=/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs'], 'cwd': '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs', 'env': OrderedDict([('CODEX_TECTONIC_PATH', '/usr/lib/chatgpt/resources/tectonic/tectonic'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE', '1'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'an'), ('LC_TIME', 'en_US.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'Codex Desktop'), ('CODEX_SHELL', '1'), ('XDG_SESSION_TYPE', 'x11'), ('LOG_FORMAT', 'json'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/an/go2_v3/install/unitree_legged_msgs/lib:/home/an/go2_v3/install/livox_ros_driver2/lib:/home/an/go2_v3/install/go2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CODEX_CLI_PATH', '/usr/lib/chatgpt/resources/codex'), ('HOME', '/home/an'), ('CHROME_DESKTOP', 'chatgpt.desktop'), ('CONDA_SHLVL', '1'), ('DISABLE_AUTO_UPDATE', 'true'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/chatgpt.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'cat'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '975'), ('CODEX_APP_TOOLS_PIPE_PATH', '/tmp/codex-browser-use/ff11542a-0da9-4ee8-82d7-2c0dcad0bfbd.sock'), ('LC_CTYPE', 'C.UTF-8'), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '1286'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('_CE_M', ''), ('_CONDA_ROOT', '/home/an/miniconda3'), ('CODEX_MCP_NODE_PATH', '/usr/lib/chatgpt/resources/cua_node/bin/node'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8180'), ('COLCON_PREFIX_PATH', '/home/an/go2_v3/install'), ('CODEX_PERMISSION_PROFILE', ':danger-full-access'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('ZSH_TMUX_AUTOSTARTED', 'true'), ('LOGNAME', 'an'), ('JOURNAL_STREAM', '8:2670'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('USERNAME', 'an'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/bin:/usr/local/bin'), ('SESSION_MANAGER', 'local/u:@/tmp/.ICE-unix/1259,unix/u:/tmp/.ICE-unix/1259'), ('CODEX_VERSION', '0.162.0-alpha.17.2'), ('CODEX_SESSION_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('INVOCATION_ID', '235f03ebdc54426e88a2fc1189df900a'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('BROWSER_USE_ACCESS_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '77'), ('AMENT_PREFIX_PATH', '/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/an/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CODEX_THREAD_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('ZSH_TMUX_AUTOSTART', 'false'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/an/go2_v3/build/go2_bringup:/home/an/go2_v3/install/go2_bringup/lib/python3.10/site-packages:/home/an/go2_v3/install/unitree_legged_msgs/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_dev:/home/an/go2_v3/install/go2_dev/lib/python3.10/site-packages:/home/an/go2_v3/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_web:/home/an/go2_v3/install/go2_web/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_task:/home/an/go2_v3/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_safe:/home/an/go2_v3/install/go2_safe/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_mot:/home/an/go2_v3/install/go2_mot/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_loc:/home/an/go2_v3/install/go2_loc/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('CONDA_PREFIX', '/home/an/miniconda3'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/opt/ros/humble')]), 'shell': False}
+[0.062409] (go2_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 12.3.0\n'}
+[0.099554] (-) TimerEvent: {}
+[0.114004] (go2_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 12.3.0\n'}
+[0.119982] (go2_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.180138] (go2_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.185407] (go2_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.185571] (go2_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.185852] (go2_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.188079] (go2_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199651] (-) TimerEvent: {}
+[0.261010] (go2_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.266449] (go2_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.266674] (go2_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.266951] (go2_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.270963] (go2_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.299743] (-) TimerEvent: {}
+[0.399911] (-) TimerEvent: {}
+[0.421002] (go2_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.500007] (-) TimerEvent: {}
+[0.527075] (go2_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.532217] (go2_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.542868] (go2_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.595847] (go2_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.600089] (-) TimerEvent: {}
+[0.640463] (go2_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[0.666083] (go2_msgs) StdoutLine: {'line': b'-- Found diagnostic_msgs: 4.9.2 (/opt/ros/humble/share/diagnostic_msgs/cmake)\n'}
+[0.700193] (-) TimerEvent: {}
+[0.800355] (-) TimerEvent: {}
+[0.900511] (-) TimerEvent: {}
+[0.968872] (go2_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.000613] (-) TimerEvent: {}
+[1.100780] (-) TimerEvent: {}
+[1.183984] (go2_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.200877] (-) TimerEvent: {}
+[1.301058] (-) TimerEvent: {}
+[1.401247] (-) TimerEvent: {}
+[1.471822] (go2_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.496123] (go2_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.499339] (go2_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.501319] (-) TimerEvent: {}
+[1.528492] (go2_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.528736] (go2_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.528808] (go2_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.528866] (go2_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.551798] (go2_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.601444] (-) TimerEvent: {}
+[1.693338] (go2_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.701555] (-) TimerEvent: {}
+[1.737651] (go2_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[1.748693] (go2_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs\n'}
+[1.756451] (go2_msgs) CommandEnded: {'returncode': 0}
+[1.757149] (go2_msgs) JobProgress: {'identifier': 'go2_msgs', 'progress': 'build'}
+[1.757759] (go2_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs'], 'cwd': '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs', 'env': OrderedDict([('CODEX_TECTONIC_PATH', '/usr/lib/chatgpt/resources/tectonic/tectonic'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE', '1'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'an'), ('LC_TIME', 'en_US.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'Codex Desktop'), ('CODEX_SHELL', '1'), ('XDG_SESSION_TYPE', 'x11'), ('LOG_FORMAT', 'json'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/an/go2_v3/install/unitree_legged_msgs/lib:/home/an/go2_v3/install/livox_ros_driver2/lib:/home/an/go2_v3/install/go2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CODEX_CLI_PATH', '/usr/lib/chatgpt/resources/codex'), ('HOME', '/home/an'), ('CHROME_DESKTOP', 'chatgpt.desktop'), ('CONDA_SHLVL', '1'), ('DISABLE_AUTO_UPDATE', 'true'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/chatgpt.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'cat'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '975'), ('CODEX_APP_TOOLS_PIPE_PATH', '/tmp/codex-browser-use/ff11542a-0da9-4ee8-82d7-2c0dcad0bfbd.sock'), ('LC_CTYPE', 'C.UTF-8'), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '1286'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('_CE_M', ''), ('_CONDA_ROOT', '/home/an/miniconda3'), ('CODEX_MCP_NODE_PATH', '/usr/lib/chatgpt/resources/cua_node/bin/node'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8180'), ('COLCON_PREFIX_PATH', '/home/an/go2_v3/install'), ('CODEX_PERMISSION_PROFILE', ':danger-full-access'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('ZSH_TMUX_AUTOSTARTED', 'true'), ('LOGNAME', 'an'), ('JOURNAL_STREAM', '8:2670'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('USERNAME', 'an'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/bin:/usr/local/bin'), ('SESSION_MANAGER', 'local/u:@/tmp/.ICE-unix/1259,unix/u:/tmp/.ICE-unix/1259'), ('CODEX_VERSION', '0.162.0-alpha.17.2'), ('CODEX_SESSION_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('INVOCATION_ID', '235f03ebdc54426e88a2fc1189df900a'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('BROWSER_USE_ACCESS_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '77'), ('AMENT_PREFIX_PATH', '/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/an/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CODEX_THREAD_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('ZSH_TMUX_AUTOSTART', 'false'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/an/go2_v3/build/go2_bringup:/home/an/go2_v3/install/go2_bringup/lib/python3.10/site-packages:/home/an/go2_v3/install/unitree_legged_msgs/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_dev:/home/an/go2_v3/install/go2_dev/lib/python3.10/site-packages:/home/an/go2_v3/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_web:/home/an/go2_v3/install/go2_web/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_task:/home/an/go2_v3/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_safe:/home/an/go2_v3/install/go2_safe/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_mot:/home/an/go2_v3/install/go2_mot/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_loc:/home/an/go2_v3/install/go2_loc/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('CONDA_PREFIX', '/home/an/miniconda3'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/opt/ros/humble')]), 'shell': False}
+[1.801673] (-) TimerEvent: {}
+[1.802405] (go2_msgs) StdoutLine: {'line': b'[  1%] Generating C code for ROS interfaces\n'}
+[1.814491] (go2_msgs) StdoutLine: {'line': b'[  2%] Generating Rust code for ROS interfaces\n'}
+[1.901781] (-) TimerEvent: {}
+[2.001957] (-) TimerEvent: {}
+[2.102165] (-) TimerEvent: {}
+[2.202325] (-) TimerEvent: {}
+[2.302479] (-) TimerEvent: {}
+[2.402634] (-) TimerEvent: {}
+[2.502791] (-) TimerEvent: {}
+[2.602964] (-) TimerEvent: {}
+[2.667399] (go2_msgs) StdoutLine: {'line': b'[  2%] Built target go2_msgs__rs\n'}
+[2.688289] (go2_msgs) StdoutLine: {'line': b'[  2%] Generating C++ code for ROS interfaces\n'}
+[2.703071] (-) TimerEvent: {}
+[2.803238] (-) TimerEvent: {}
+[2.903409] (-) TimerEvent: {}
+[3.003597] (-) TimerEvent: {}
+[3.103768] (-) TimerEvent: {}
+[3.203940] (-) TimerEvent: {}
+[3.254735] (go2_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/go2_msgs__rosidl_generator_c.dir/rosidl_generator_c/go2_msgs/msg/detail/event__functions.c.o\n'}
+[3.304043] (-) TimerEvent: {}
+[3.305613] (go2_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/go2_msgs__rosidl_generator_c.dir/rosidl_generator_c/go2_msgs/msg/detail/dev_state__functions.c.o\n'}
+[3.353124] (go2_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/go2_msgs__rosidl_generator_c.dir/rosidl_generator_c/go2_msgs/msg/detail/loc_status__functions.c.o\n'}
+[3.398696] (go2_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/go2_msgs__rosidl_generator_c.dir/rosidl_generator_c/go2_msgs/msg/detail/safe_status__functions.c.o\n'}
+[3.404130] (-) TimerEvent: {}
+[3.447438] (go2_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/go2_msgs__rosidl_generator_c.dir/rosidl_generator_c/go2_msgs/msg/detail/task_cmd__functions.c.o\n'}
+[3.497658] (go2_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/go2_msgs__rosidl_generator_c.dir/rosidl_generator_c/go2_msgs/msg/detail/task_status__functions.c.o\n'}
+[3.504239] (-) TimerEvent: {}
+[3.546044] (go2_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/go2_msgs__rosidl_generator_c.dir/rosidl_generator_c/go2_msgs/msg/detail/recover_cmd__functions.c.o\n'}
+[3.597132] (go2_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/go2_msgs__rosidl_generator_c.dir/rosidl_generator_c/go2_msgs/msg/detail/nav_goal__functions.c.o\n'}
+[3.604354] (-) TimerEvent: {}
+[3.647433] (go2_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/go2_msgs__rosidl_generator_c.dir/rosidl_generator_c/go2_msgs/msg/detail/nav_status__functions.c.o\n'}
+[3.695328] (go2_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/go2_msgs__rosidl_generator_c.dir/rosidl_generator_c/go2_msgs/srv/detail/nav_check__functions.c.o\n'}
+[3.704463] (-) TimerEvent: {}
+[3.754656] (go2_msgs) StdoutLine: {'line': b'[ 13%] Linking C shared library libgo2_msgs__rosidl_generator_c.so\n'}
+[3.788855] (go2_msgs) StdoutLine: {'line': b'[ 13%] Built target go2_msgs__rosidl_generator_c\n'}
+[3.804571] (-) TimerEvent: {}
+[3.814366] (go2_msgs) StdoutLine: {'line': b'[ 13%] Built target ament_cmake_python_copy_go2_msgs\n'}
+[3.904688] (-) TimerEvent: {}
+[3.948766] (go2_msgs) StdoutLine: {'line': b'[ 14%] Generating C type support for eProsima Fast-RTPS\n'}
+[3.953157] (go2_msgs) StdoutLine: {'line': b'[ 14%] Built target go2_msgs__cpp\n'}
+[3.963211] (go2_msgs) StdoutLine: {'line': b'[ 15%] Generating C introspection for ROS interfaces\n'}
+[4.004788] (-) TimerEvent: {}
+[4.104952] (-) TimerEvent: {}
+[4.205123] (-) TimerEvent: {}
+[4.305292] (-) TimerEvent: {}
+[4.405468] (-) TimerEvent: {}
+[4.505635] (-) TimerEvent: {}
+[4.605815] (-) TimerEvent: {}
+[4.705993] (-) TimerEvent: {}
+[4.806182] (-) TimerEvent: {}
+[4.906373] (-) TimerEvent: {}
+[4.980537] (go2_msgs) StdoutLine: {'line': b'[ 15%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_msgs/msg/detail/event__type_support.c.o\n'}
+[5.004945] (go2_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_msgs/msg/detail/event__type_support_c.cpp.o\n'}
+[5.006444] (-) TimerEvent: {}
+[5.064287] (go2_msgs) StdoutLine: {'line': b'[ 16%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_msgs/msg/detail/dev_state__type_support.c.o\n'}
+[5.102837] (go2_msgs) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_msgs/msg/detail/loc_status__type_support.c.o\n'}
+[5.106536] (-) TimerEvent: {}
+[5.137844] (go2_msgs) StdoutLine: {'line': b'[ 18%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_msgs/msg/detail/safe_status__type_support.c.o\n'}
+[5.176650] (go2_msgs) StdoutLine: {'line': b'[ 19%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_msgs/msg/detail/task_cmd__type_support.c.o\n'}
+[5.206647] (-) TimerEvent: {}
+[5.210857] (go2_msgs) StdoutLine: {'line': b'[ 20%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_msgs/msg/detail/task_status__type_support.c.o\n'}
+[5.246836] (go2_msgs) StdoutLine: {'line': b'[ 21%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_msgs/msg/detail/recover_cmd__type_support.c.o\n'}
+[5.281779] (go2_msgs) StdoutLine: {'line': b'[ 22%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_msgs/msg/detail/nav_goal__type_support.c.o\n'}
+[5.306771] (-) TimerEvent: {}
+[5.324436] (go2_msgs) StdoutLine: {'line': b'[ 23%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_msgs/msg/detail/nav_status__type_support.c.o\n'}
+[5.333364] (go2_msgs) StdoutLine: {'line': b'[ 24%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_msgs/msg/detail/dev_state__type_support_c.cpp.o\n'}
+[5.359466] (go2_msgs) StdoutLine: {'line': b'[ 25%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/go2_msgs/srv/detail/nav_check__type_support.c.o\n'}
+[5.406918] (-) TimerEvent: {}
+[5.420158] (go2_msgs) StdoutLine: {'line': b'[ 26%] Linking C shared library libgo2_msgs__rosidl_typesupport_introspection_c.so\n'}
+[5.452970] (go2_msgs) StdoutLine: {'line': b'[ 26%] Built target go2_msgs__rosidl_typesupport_introspection_c\n'}
+[5.462911] (go2_msgs) StdoutLine: {'line': b'[ 27%] Generating C type support dispatch for ROS interfaces\n'}
+[5.506942] (-) TimerEvent: {}
+[5.607108] (-) TimerEvent: {}
+[5.707293] (-) TimerEvent: {}
+[5.710692] (go2_msgs) StdoutLine: {'line': b'[ 28%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_msgs/msg/detail/loc_status__type_support_c.cpp.o\n'}
+[5.807400] (-) TimerEvent: {}
+[5.907589] (-) TimerEvent: {}
+[6.007767] (-) TimerEvent: {}
+[6.049692] (go2_msgs) StdoutLine: {'line': b'[ 29%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_msgs/msg/detail/safe_status__type_support_c.cpp.o\n'}
+[6.107882] (-) TimerEvent: {}
+[6.208088] (-) TimerEvent: {}
+[6.308288] (-) TimerEvent: {}
+[6.348952] (go2_msgs) StdoutLine: {'line': b'[ 29%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_msgs/msg/event__type_support.cpp.o\n'}
+[6.408409] (-) TimerEvent: {}
+[6.428384] (go2_msgs) StdoutLine: {'line': b'[ 30%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_msgs/msg/dev_state__type_support.cpp.o\n'}
+[6.430701] (go2_msgs) StdoutLine: {'line': b'[ 31%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_msgs/msg/detail/task_cmd__type_support_c.cpp.o\n'}
+[6.463143] (go2_msgs) StdoutLine: {'line': b'[ 32%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_msgs/msg/loc_status__type_support.cpp.o\n'}
+[6.498023] (go2_msgs) StdoutLine: {'line': b'[ 33%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_msgs/msg/safe_status__type_support.cpp.o\n'}
+[6.508530] (-) TimerEvent: {}
+[6.529997] (go2_msgs) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_msgs/msg/task_cmd__type_support.cpp.o\n'}
+[6.564543] (go2_msgs) StdoutLine: {'line': b'[ 35%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_msgs/msg/task_status__type_support.cpp.o\n'}
+[6.596453] (go2_msgs) StdoutLine: {'line': b'[ 36%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_msgs/msg/recover_cmd__type_support.cpp.o\n'}
+[6.608642] (-) TimerEvent: {}
+[6.628076] (go2_msgs) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_msgs/msg/nav_goal__type_support.cpp.o\n'}
+[6.659349] (go2_msgs) StdoutLine: {'line': b'[ 38%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_msgs/msg/nav_status__type_support.cpp.o\n'}
+[6.689636] (go2_msgs) StdoutLine: {'line': b'[ 39%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/go2_msgs/srv/nav_check__type_support.cpp.o\n'}
+[6.708751] (-) TimerEvent: {}
+[6.721778] (go2_msgs) StdoutLine: {'line': b'[ 40%] Linking CXX shared library libgo2_msgs__rosidl_typesupport_c.so\n'}
+[6.764096] (go2_msgs) StdoutLine: {'line': b'[ 40%] Built target go2_msgs__rosidl_typesupport_c\n'}
+[6.774691] (go2_msgs) StdoutLine: {'line': b'[ 41%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[6.785556] (go2_msgs) StdoutLine: {'line': b'[ 42%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_msgs/msg/detail/task_status__type_support_c.cpp.o\n'}
+[6.808852] (-) TimerEvent: {}
+[6.909056] (-) TimerEvent: {}
+[7.009237] (-) TimerEvent: {}
+[7.109411] (-) TimerEvent: {}
+[7.123338] (go2_msgs) StdoutLine: {'line': b'[ 43%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_msgs/msg/detail/recover_cmd__type_support_c.cpp.o\n'}
+[7.209517] (-) TimerEvent: {}
+[7.309684] (-) TimerEvent: {}
+[7.409852] (-) TimerEvent: {}
+[7.493345] (go2_msgs) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_msgs/msg/detail/nav_goal__type_support_c.cpp.o\n'}
+[7.509947] (-) TimerEvent: {}
+[7.610114] (-) TimerEvent: {}
+[7.710273] (-) TimerEvent: {}
+[7.810446] (-) TimerEvent: {}
+[7.829818] (go2_msgs) StdoutLine: {'line': b'[ 45%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_msgs/msg/detail/nav_status__type_support_c.cpp.o\n'}
+[7.910558] (-) TimerEvent: {}
+[7.923826] (go2_msgs) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_msgs/msg/detail/dds_fastrtps/event__type_support.cpp.o\n'}
+[8.010663] (-) TimerEvent: {}
+[8.110845] (-) TimerEvent: {}
+[8.157579] (go2_msgs) StdoutLine: {'line': b'[ 47%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/go2_msgs/srv/detail/nav_check__type_support_c.cpp.o\n'}
+[8.210960] (-) TimerEvent: {}
+[8.311157] (-) TimerEvent: {}
+[8.394559] (go2_msgs) StdoutLine: {'line': b'[ 48%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_msgs/msg/detail/dds_fastrtps/dev_state__type_support.cpp.o\n'}
+[8.411282] (-) TimerEvent: {}
+[8.511481] (-) TimerEvent: {}
+[8.524209] (go2_msgs) StdoutLine: {'line': b'[ 49%] Linking CXX shared library libgo2_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[8.602687] (go2_msgs) StdoutLine: {'line': b'[ 49%] Built target go2_msgs__rosidl_typesupport_fastrtps_c\n'}
+[8.611598] (-) TimerEvent: {}
+[8.614232] (go2_msgs) StdoutLine: {'line': b'[ 50%] Generating C++ introspection for ROS interfaces\n'}
+[8.711699] (-) TimerEvent: {}
+[8.792576] (go2_msgs) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_msgs/msg/detail/dds_fastrtps/loc_status__type_support.cpp.o\n'}
+[8.811803] (-) TimerEvent: {}
+[8.911954] (-) TimerEvent: {}
+[9.012131] (-) TimerEvent: {}
+[9.112332] (-) TimerEvent: {}
+[9.207026] (go2_msgs) StdoutLine: {'line': b'[ 52%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_msgs/msg/detail/dds_fastrtps/safe_status__type_support.cpp.o\n'}
+[9.212483] (-) TimerEvent: {}
+[9.312667] (-) TimerEvent: {}
+[9.412864] (-) TimerEvent: {}
+[9.513050] (-) TimerEvent: {}
+[9.597915] (go2_msgs) StdoutLine: {'line': b'[ 53%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_msgs/msg/detail/dds_fastrtps/task_cmd__type_support.cpp.o\n'}
+[9.613183] (-) TimerEvent: {}
+[9.639832] (go2_msgs) StdoutLine: {'line': b'[ 54%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_msgs/msg/detail/event__type_support.cpp.o\n'}
+[9.713303] (-) TimerEvent: {}
+[9.813494] (-) TimerEvent: {}
+[9.913667] (-) TimerEvent: {}
+[10.007064] (go2_msgs) StdoutLine: {'line': b'[ 55%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_msgs/msg/detail/dds_fastrtps/task_status__type_support.cpp.o\n'}
+[10.007225] (go2_msgs) StdoutLine: {'line': b'[ 56%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_msgs/msg/detail/dev_state__type_support.cpp.o\n'}
+[10.013783] (-) TimerEvent: {}
+[10.113951] (-) TimerEvent: {}
+[10.236373] (-) TimerEvent: {}
+[10.336545] (-) TimerEvent: {}
+[10.355843] (go2_msgs) StdoutLine: {'line': b'[ 57%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_msgs/msg/detail/loc_status__type_support.cpp.o\n'}
+[10.394408] (go2_msgs) StdoutLine: {'line': b'[ 58%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_msgs/msg/detail/dds_fastrtps/recover_cmd__type_support.cpp.o\n'}
+[10.436654] (-) TimerEvent: {}
+[10.536839] (-) TimerEvent: {}
+[10.637034] (-) TimerEvent: {}
+[10.686795] (go2_msgs) StdoutLine: {'line': b'[ 59%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_msgs/msg/detail/safe_status__type_support.cpp.o\n'}
+[10.737139] (-) TimerEvent: {}
+[10.772038] (go2_msgs) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_msgs/msg/detail/dds_fastrtps/nav_goal__type_support.cpp.o\n'}
+[10.837270] (-) TimerEvent: {}
+[10.937445] (-) TimerEvent: {}
+[11.000067] (go2_msgs) StdoutLine: {'line': b'[ 61%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_msgs/msg/detail/task_cmd__type_support.cpp.o\n'}
+[11.037548] (-) TimerEvent: {}
+[11.137721] (-) TimerEvent: {}
+[11.237905] (-) TimerEvent: {}
+[11.248700] (go2_msgs) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_msgs/msg/detail/dds_fastrtps/nav_status__type_support.cpp.o\n'}
+[11.307510] (go2_msgs) StdoutLine: {'line': b'[ 63%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_msgs/msg/detail/task_status__type_support.cpp.o\n'}
+[11.337947] (-) TimerEvent: {}
+[11.438109] (-) TimerEvent: {}
+[11.538300] (-) TimerEvent: {}
+[11.638482] (-) TimerEvent: {}
+[11.659750] (go2_msgs) StdoutLine: {'line': b'[ 64%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_msgs/msg/detail/recover_cmd__type_support.cpp.o\n'}
+[11.661220] (go2_msgs) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/go2_msgs/srv/detail/dds_fastrtps/nav_check__type_support.cpp.o\n'}
+[11.738576] (-) TimerEvent: {}
+[11.838743] (-) TimerEvent: {}
+[11.938954] (-) TimerEvent: {}
+[12.006606] (go2_msgs) StdoutLine: {'line': b'[ 66%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_msgs/msg/detail/nav_goal__type_support.cpp.o\n'}
+[12.039055] (-) TimerEvent: {}
+[12.139231] (-) TimerEvent: {}
+[12.205417] (go2_msgs) StdoutLine: {'line': b'[ 67%] Linking CXX shared library libgo2_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[12.239343] (-) TimerEvent: {}
+[12.282045] (go2_msgs) StdoutLine: {'line': b'[ 67%] Built target go2_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[12.292417] (go2_msgs) StdoutLine: {'line': b'[ 68%] Generating C++ type support dispatch for ROS interfaces\n'}
+[12.339461] (-) TimerEvent: {}
+[12.357332] (go2_msgs) StdoutLine: {'line': b'[ 69%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_msgs/msg/detail/nav_status__type_support.cpp.o\n'}
+[12.439567] (-) TimerEvent: {}
+[12.539742] (-) TimerEvent: {}
+[12.639956] (-) TimerEvent: {}
+[12.700109] (go2_msgs) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/go2_msgs/srv/detail/nav_check__type_support.cpp.o\n'}
+[12.740068] (-) TimerEvent: {}
+[12.840242] (-) TimerEvent: {}
+[12.940433] (-) TimerEvent: {}
+[13.040623] (-) TimerEvent: {}
+[13.140795] (-) TimerEvent: {}
+[13.167114] (go2_msgs) StdoutLine: {'line': b'[ 71%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_msgs/msg/event__type_support.cpp.o\n'}
+[13.194786] (go2_msgs) StdoutLine: {'line': b'[ 72%] Linking CXX shared library libgo2_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[13.240941] (-) TimerEvent: {}
+[13.267467] (go2_msgs) StdoutLine: {'line': b'[ 72%] Built target go2_msgs__rosidl_typesupport_introspection_cpp\n'}
+[13.341038] (-) TimerEvent: {}
+[13.441217] (-) TimerEvent: {}
+[13.467947] (go2_msgs) StdoutLine: {'line': b'[ 73%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_msgs/msg/dev_state__type_support.cpp.o\n'}
+[13.478401] (go2_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[13.478952] (go2_msgs) StdoutLine: {'line': b'creating go2_msgs.egg-info\n'}
+[13.479156] (go2_msgs) StdoutLine: {'line': b'writing go2_msgs.egg-info/PKG-INFO\n'}
+[13.479313] (go2_msgs) StdoutLine: {'line': b'writing dependency_links to go2_msgs.egg-info/dependency_links.txt\n'}
+[13.479440] (go2_msgs) StdoutLine: {'line': b'writing top-level names to go2_msgs.egg-info/top_level.txt\n'}
+[13.479602] (go2_msgs) StdoutLine: {'line': b"writing manifest file 'go2_msgs.egg-info/SOURCES.txt'\n"}
+[13.481097] (go2_msgs) StdoutLine: {'line': b"reading manifest file 'go2_msgs.egg-info/SOURCES.txt'\n"}
+[13.481467] (go2_msgs) StdoutLine: {'line': b"writing manifest file 'go2_msgs.egg-info/SOURCES.txt'\n"}
+[13.508280] (go2_msgs) StdoutLine: {'line': b'[ 73%] Built target ament_cmake_python_build_go2_msgs_egg\n'}
+[13.516742] (go2_msgs) StdoutLine: {'line': b'[ 74%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_msgs/msg/loc_status__type_support.cpp.o\n'}
+[13.541333] (-) TimerEvent: {}
+[13.641511] (-) TimerEvent: {}
+[13.741692] (-) TimerEvent: {}
+[13.775453] (go2_msgs) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_msgs/msg/safe_status__type_support.cpp.o\n'}
+[13.776184] (go2_msgs) StdoutLine: {'line': b'[ 76%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_msgs/msg/task_cmd__type_support.cpp.o\n'}
+[13.841817] (-) TimerEvent: {}
+[13.942028] (-) TimerEvent: {}
+[14.042211] (-) TimerEvent: {}
+[14.079443] (go2_msgs) StdoutLine: {'line': b'[ 77%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_msgs/msg/task_status__type_support.cpp.o\n'}
+[14.080551] (go2_msgs) StdoutLine: {'line': b'[ 78%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_msgs/msg/recover_cmd__type_support.cpp.o\n'}
+[14.142320] (-) TimerEvent: {}
+[14.242518] (-) TimerEvent: {}
+[14.342705] (-) TimerEvent: {}
+[14.377649] (go2_msgs) StdoutLine: {'line': b'[ 79%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_msgs/msg/nav_goal__type_support.cpp.o\n'}
+[14.378370] (go2_msgs) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_msgs/msg/nav_status__type_support.cpp.o\n'}
+[14.442821] (-) TimerEvent: {}
+[14.543042] (-) TimerEvent: {}
+[14.643220] (-) TimerEvent: {}
+[14.675513] (go2_msgs) StdoutLine: {'line': b'[ 81%] Building CXX object CMakeFiles/go2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/go2_msgs/srv/nav_check__type_support.cpp.o\n'}
+[14.743328] (-) TimerEvent: {}
+[14.843497] (-) TimerEvent: {}
+[14.929840] (go2_msgs) StdoutLine: {'line': b'[ 82%] Linking CXX shared library libgo2_msgs__rosidl_typesupport_cpp.so\n'}
+[14.943598] (-) TimerEvent: {}
+[14.968137] (go2_msgs) StdoutLine: {'line': b'[ 82%] Built target go2_msgs__rosidl_typesupport_cpp\n'}
+[14.987705] (go2_msgs) StdoutLine: {'line': b'[ 82%] Built target go2_msgs\n'}
+[15.007652] (go2_msgs) StdoutLine: {'line': b'[ 83%] Generating Python code for ROS interfaces\n'}
+[15.043704] (-) TimerEvent: {}
+[15.143879] (-) TimerEvent: {}
+[15.244066] (-) TimerEvent: {}
+[15.344253] (-) TimerEvent: {}
+[15.444426] (-) TimerEvent: {}
+[15.544607] (-) TimerEvent: {}
+[15.644787] (-) TimerEvent: {}
+[15.744960] (-) TimerEvent: {}
+[15.845155] (-) TimerEvent: {}
+[15.945336] (-) TimerEvent: {}
+[16.045500] (-) TimerEvent: {}
+[16.145681] (-) TimerEvent: {}
+[16.245862] (-) TimerEvent: {}
+[16.346054] (-) TimerEvent: {}
+[16.446235] (-) TimerEvent: {}
+[16.546423] (-) TimerEvent: {}
+[16.646611] (-) TimerEvent: {}
+[16.746796] (-) TimerEvent: {}
+[16.846971] (-) TimerEvent: {}
+[16.920917] (go2_msgs) StdoutLine: {'line': b'[ 83%] Built target go2_msgs__py\n'}
+[16.940770] (go2_msgs) StdoutLine: {'line': b'[ 85%] Building C object CMakeFiles/go2_msgs__rosidl_generator_py.dir/rosidl_generator_py/go2_msgs/msg/_event_s.c.o\n'}
+[16.940933] (go2_msgs) StdoutLine: {'line': b'[ 85%] Building C object CMakeFiles/go2_msgs__rosidl_generator_py.dir/rosidl_generator_py/go2_msgs/msg/_dev_state_s.c.o\n'}
+[16.947076] (-) TimerEvent: {}
+[17.037857] (go2_msgs) StdoutLine: {'line': b'[ 86%] Building C object CMakeFiles/go2_msgs__rosidl_generator_py.dir/rosidl_generator_py/go2_msgs/msg/_loc_status_s.c.o\n'}
+[17.047186] (-) TimerEvent: {}
+[17.050559] (go2_msgs) StdoutLine: {'line': b'[ 87%] Building C object CMakeFiles/go2_msgs__rosidl_generator_py.dir/rosidl_generator_py/go2_msgs/msg/_safe_status_s.c.o\n'}
+[17.133312] (go2_msgs) StdoutLine: {'line': b'[ 88%] Building C object CMakeFiles/go2_msgs__rosidl_generator_py.dir/rosidl_generator_py/go2_msgs/msg/_task_cmd_s.c.o\n'}
+[17.147294] (-) TimerEvent: {}
+[17.153627] (go2_msgs) StdoutLine: {'line': b'[ 89%] Building C object CMakeFiles/go2_msgs__rosidl_generator_py.dir/rosidl_generator_py/go2_msgs/msg/_task_status_s.c.o\n'}
+[17.225585] (go2_msgs) StdoutLine: {'line': b'[ 90%] Building C object CMakeFiles/go2_msgs__rosidl_generator_py.dir/rosidl_generator_py/go2_msgs/msg/_recover_cmd_s.c.o\n'}
+[17.247402] (-) TimerEvent: {}
+[17.248908] (go2_msgs) StdoutLine: {'line': b'[ 91%] Building C object CMakeFiles/go2_msgs__rosidl_generator_py.dir/rosidl_generator_py/go2_msgs/msg/_nav_goal_s.c.o\n'}
+[17.321872] (go2_msgs) StdoutLine: {'line': b'[ 92%] Building C object CMakeFiles/go2_msgs__rosidl_generator_py.dir/rosidl_generator_py/go2_msgs/msg/_nav_status_s.c.o\n'}
+[17.347506] (-) TimerEvent: {}
+[17.356457] (go2_msgs) StdoutLine: {'line': b'[ 93%] Building C object CMakeFiles/go2_msgs__rosidl_generator_py.dir/rosidl_generator_py/go2_msgs/srv/_nav_check_s.c.o\n'}
+[17.447616] (-) TimerEvent: {}
+[17.508169] (go2_msgs) StdoutLine: {'line': b'[ 94%] Linking C shared library rosidl_generator_py/go2_msgs/libgo2_msgs__rosidl_generator_py.so\n'}
+[17.547718] (-) TimerEvent: {}
+[17.548162] (go2_msgs) StdoutLine: {'line': b'[ 94%] Built target go2_msgs__rosidl_generator_py\n'}
+[17.567767] (go2_msgs) StdoutLine: {'line': b'[ 96%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/go2_msgs/_go2_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[17.567942] (go2_msgs) StdoutLine: {'line': b'[ 96%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/go2_msgs/_go2_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[17.647827] (-) TimerEvent: {}
+[17.685372] (go2_msgs) StdoutLine: {'line': b'[ 97%] Linking C shared library rosidl_generator_py/go2_msgs/go2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.687272] (go2_msgs) StdoutLine: {'line': b'[ 98%] Linking C shared library rosidl_generator_py/go2_msgs/go2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.723496] (go2_msgs) StdoutLine: {'line': b'[ 98%] Built target go2_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[17.723683] (go2_msgs) StdoutLine: {'line': b'[ 98%] Built target go2_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[17.743844] (go2_msgs) StdoutLine: {'line': b'[ 99%] Building C object CMakeFiles/go2_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/go2_msgs/_go2_msgs_s.ep.rosidl_typesupport_c.c.o\n'}
+[17.747911] (-) TimerEvent: {}
+[17.848061] (-) TimerEvent: {}
+[17.863462] (go2_msgs) StdoutLine: {'line': b'[100%] Linking C shared library rosidl_generator_py/go2_msgs/go2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.901161] (go2_msgs) StdoutLine: {'line': b'[100%] Built target go2_msgs__rosidl_typesupport_c__pyext\n'}
+[17.913608] (go2_msgs) CommandEnded: {'returncode': 0}
+[17.914273] (go2_msgs) JobProgress: {'identifier': 'go2_msgs', 'progress': 'install'}
+[17.922757] (go2_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs'], 'cwd': '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs', 'env': OrderedDict([('CODEX_TECTONIC_PATH', '/usr/lib/chatgpt/resources/tectonic/tectonic'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE', '1'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'an'), ('LC_TIME', 'en_US.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'Codex Desktop'), ('CODEX_SHELL', '1'), ('XDG_SESSION_TYPE', 'x11'), ('LOG_FORMAT', 'json'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/an/go2_v3/install/unitree_legged_msgs/lib:/home/an/go2_v3/install/livox_ros_driver2/lib:/home/an/go2_v3/install/go2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CODEX_CLI_PATH', '/usr/lib/chatgpt/resources/codex'), ('HOME', '/home/an'), ('CHROME_DESKTOP', 'chatgpt.desktop'), ('CONDA_SHLVL', '1'), ('DISABLE_AUTO_UPDATE', 'true'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/chatgpt.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'cat'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '975'), ('CODEX_APP_TOOLS_PIPE_PATH', '/tmp/codex-browser-use/ff11542a-0da9-4ee8-82d7-2c0dcad0bfbd.sock'), ('LC_CTYPE', 'C.UTF-8'), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '1286'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('_CE_M', ''), ('_CONDA_ROOT', '/home/an/miniconda3'), ('CODEX_MCP_NODE_PATH', '/usr/lib/chatgpt/resources/cua_node/bin/node'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8180'), ('COLCON_PREFIX_PATH', '/home/an/go2_v3/install'), ('CODEX_PERMISSION_PROFILE', ':danger-full-access'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('ZSH_TMUX_AUTOSTARTED', 'true'), ('LOGNAME', 'an'), ('JOURNAL_STREAM', '8:2670'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('USERNAME', 'an'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/bin:/usr/local/bin'), ('SESSION_MANAGER', 'local/u:@/tmp/.ICE-unix/1259,unix/u:/tmp/.ICE-unix/1259'), ('CODEX_VERSION', '0.162.0-alpha.17.2'), ('CODEX_SESSION_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('INVOCATION_ID', '235f03ebdc54426e88a2fc1189df900a'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('BROWSER_USE_ACCESS_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '77'), ('AMENT_PREFIX_PATH', '/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/an/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CODEX_THREAD_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('ZSH_TMUX_AUTOSTART', 'false'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/an/go2_v3/build/go2_bringup:/home/an/go2_v3/install/go2_bringup/lib/python3.10/site-packages:/home/an/go2_v3/install/unitree_legged_msgs/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_dev:/home/an/go2_v3/install/go2_dev/lib/python3.10/site-packages:/home/an/go2_v3/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_web:/home/an/go2_v3/install/go2_web/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_task:/home/an/go2_v3/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_safe:/home/an/go2_v3/install/go2_safe/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_mot:/home/an/go2_v3/install/go2_mot/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_loc:/home/an/go2_v3/install/go2_loc/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('CONDA_PREFIX', '/home/an/miniconda3'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/opt/ros/humble')]), 'shell': False}
+[17.929917] (go2_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.930133] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/ament_index/resource_index/rosidl_interfaces/go2_msgs\n'}
+[17.930349] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs\n'}
+[17.930414] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg\n'}
+[17.930483] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/nav_status.h\n'}
+[17.930621] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/recover_cmd.h\n'}
+[17.930690] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/task_cmd.h\n'}
+[17.930869] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/event.h\n'}
+[17.930946] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail\n'}
+[17.931042] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__functions.h\n'}
+[17.931143] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__functions.c\n'}
+[17.931197] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__struct.h\n'}
+[17.931299] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__type_support.h\n'}
+[17.931401] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__type_support.h\n'}
+[17.931495] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__struct.h\n'}
+[17.931595] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__functions.h\n'}
+[17.931690] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__struct.h\n'}
+[17.931796] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__type_support.h\n'}
+[17.931903] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__struct.h\n'}
+[17.932011] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__type_support.h\n'}
+[17.932121] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__functions.c\n'}
+[17.932226] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__type_support.h\n'}
+[17.932348] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__type_support.h\n'}
+[17.932460] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__struct.h\n'}
+[17.932557] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__functions.h\n'}
+[17.932694] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__functions.h\n'}
+[17.932829] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__functions.c\n'}
+[17.932996] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__type_support.h\n'}
+[17.933149] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__functions.h\n'}
+[17.933363] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__struct.h\n'}
+[17.933482] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__functions.h\n'}
+[17.933593] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__functions.h\n'}
+[17.933704] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__functions.c\n'}
+[17.933829] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__functions.c\n'}
+[17.933962] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__struct.h\n'}
+[17.934068] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__functions.c\n'}
+[17.934185] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__functions.h\n'}
+[17.934304] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__functions.c\n'}
+[17.934426] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__struct.h\n'}
+[17.934538] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__struct.h\n'}
+[17.934662] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__functions.h\n'}
+[17.934771] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__functions.c\n'}
+[17.934894] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__functions.c\n'}
+[17.935021] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__type_support.h\n'}
+[17.935129] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__type_support.h\n'}
+[17.935237] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/task_status.h\n'}
+[17.935345] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/nav_goal.h\n'}
+[17.935462] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/dev_state.h\n'}
+[17.935557] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[17.935673] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/safe_status.h\n'}
+[17.935765] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/loc_status.h\n'}
+[17.935880] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv\n'}
+[17.936090] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/nav_check.h\n'}
+[17.936172] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail\n'}
+[17.936338] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__type_support.h\n'}
+[17.936451] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__functions.h\n'}
+[17.936522] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__functions.c\n'}
+[17.936643] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__struct.h\n'}
+[17.936764] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/environment/library_path.sh\n'}
+[17.936880] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/environment/library_path.dsv\n'}
+[17.937032] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_generator_c.so\n'}
+[17.937377] (go2_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_generator_c.so" to ""\n'}
+[17.937483] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs\n'}
+[17.937547] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg\n'}
+[17.937641] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail\n'}
+[17.937707] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__rosidl_typesupport_fastrtps_c.h\n'}
+[17.937797] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__rosidl_typesupport_fastrtps_c.h\n'}
+[17.937883] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__rosidl_typesupport_fastrtps_c.h\n'}
+[17.937939] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__rosidl_typesupport_fastrtps_c.h\n'}
+[17.938035] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[17.938137] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[17.938240] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__rosidl_typesupport_fastrtps_c.h\n'}
+[17.938340] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__rosidl_typesupport_fastrtps_c.h\n'}
+[17.938451] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__rosidl_typesupport_fastrtps_c.h\n'}
+[17.938564] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[17.938680] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv\n'}
+[17.938787] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail\n'}
+[17.938827] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__rosidl_typesupport_fastrtps_c.h\n'}
+[17.938923] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[17.939268] (go2_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[17.939385] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs\n'}
+[17.939429] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg\n'}
+[17.939510] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[17.939589] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail\n'}
+[17.939641] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__rosidl_typesupport_introspection_c.h\n'}
+[17.939744] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__rosidl_typesupport_introspection_c.h\n'}
+[17.939900] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__type_support.c\n'}
+[17.940098] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__rosidl_typesupport_introspection_c.h\n'}
+[17.940281] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__type_support.c\n'}
+[17.940429] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__type_support.c\n'}
+[17.940568] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__rosidl_typesupport_introspection_c.h\n'}
+[17.940653] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__rosidl_typesupport_introspection_c.h\n'}
+[17.940813] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__type_support.c\n'}
+[17.940992] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__type_support.c\n'}
+[17.941085] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__rosidl_typesupport_introspection_c.h\n'}
+[17.941224] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__rosidl_typesupport_introspection_c.h\n'}
+[17.941308] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__type_support.c\n'}
+[17.941442] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__rosidl_typesupport_introspection_c.h\n'}
+[17.941525] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__type_support.c\n'}
+[17.941689] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__type_support.c\n'}
+[17.941770] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__type_support.c\n'}
+[17.941879] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__rosidl_typesupport_introspection_c.h\n'}
+[17.942025] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv\n'}
+[17.942119] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail\n'}
+[17.942190] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__type_support.c\n'}
+[17.942330] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__rosidl_typesupport_introspection_c.h\n'}
+[17.942394] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_introspection_c.so\n'}
+[17.942527] (go2_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[17.942632] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_c.so\n'}
+[17.942878] (go2_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_c.so" to ""\n'}
+[17.943005] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs\n'}
+[17.943086] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg\n'}
+[17.943210] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/event.hpp\n'}
+[17.943263] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[17.943363] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/nav_goal.hpp\n'}
+[17.943487] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/task_cmd.hpp\n'}
+[17.943608] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/nav_status.hpp\n'}
+[17.943718] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail\n'}
+[17.943800] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__traits.hpp\n'}
+[17.943954] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__builder.hpp\n'}
+[17.944077] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__struct.hpp\n'}
+[17.944192] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__struct.hpp\n'}
+[17.944301] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__struct.hpp\n'}
+[17.944430] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__traits.hpp\n'}
+[17.944544] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__builder.hpp\n'}
+[17.944668] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__traits.hpp\n'}
+[17.944811] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__traits.hpp\n'}
+[17.944955] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__type_support.hpp\n'}
+[17.945087] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__struct.hpp\n'}
+[17.945215] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__traits.hpp\n'}
+[17.945342] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__type_support.hpp\n'}
+[17.945449] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__struct.hpp\n'}
+[17.945591] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__builder.hpp\n'}
+[17.945701] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__type_support.hpp\n'}
+[17.945828] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__builder.hpp\n'}
+[17.945984] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__type_support.hpp\n'}
+[17.946109] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__traits.hpp\n'}
+[17.946231] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__traits.hpp\n'}
+[17.946363] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__type_support.hpp\n'}
+[17.946490] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__type_support.hpp\n'}
+[17.946615] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__struct.hpp\n'}
+[17.946730] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__builder.hpp\n'}
+[17.946845] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__builder.hpp\n'}
+[17.946976] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__builder.hpp\n'}
+[17.947099] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__type_support.hpp\n'}
+[17.947214] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__builder.hpp\n'}
+[17.947337] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__struct.hpp\n'}
+[17.947460] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__builder.hpp\n'}
+[17.947580] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__struct.hpp\n'}
+[17.947710] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__traits.hpp\n'}
+[17.947850] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__traits.hpp\n'}
+[17.947989] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__type_support.hpp\n'}
+[17.948110] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__type_support.hpp\n'}
+[17.948153] (-) TimerEvent: {}
+[17.948226] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__struct.hpp\n'}
+[17.948348] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/loc_status.hpp\n'}
+[17.948467] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/safe_status.hpp\n'}
+[17.948567] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/dev_state.hpp\n'}
+[17.948689] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/task_status.hpp\n'}
+[17.948797] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/recover_cmd.hpp\n'}
+[17.948990] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv\n'}
+[17.949133] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/nav_check.hpp\n'}
+[17.949175] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail\n'}
+[17.949219] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__struct.hpp\n'}
+[17.949334] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__type_support.hpp\n'}
+[17.949377] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__builder.hpp\n'}
+[17.949500] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__traits.hpp\n'}
+[17.949679] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs\n'}
+[17.949723] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg\n'}
+[17.949764] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[17.949869] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail\n'}
+[17.949935] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dds_fastrtps\n'}
+[17.950070] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.950115] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.950212] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.950316] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.950423] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.950543] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.950662] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.950801] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.950963] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.951154] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv\n'}
+[17.951209] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail\n'}
+[17.951258] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/dds_fastrtps\n'}
+[17.951358] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[17.951469] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[17.951880] (go2_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[17.952056] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs\n'}
+[17.952103] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg\n'}
+[17.952145] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail\n'}
+[17.952187] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.952319] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.952365] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__type_support.cpp\n'}
+[17.952479] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.952620] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.952755] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/event__type_support.cpp\n'}
+[17.952882] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__type_support.cpp\n'}
+[17.953090] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_goal__type_support.cpp\n'}
+[17.953245] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__type_support.cpp\n'}
+[17.953376] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/dev_state__type_support.cpp\n'}
+[17.953528] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.953661] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/recover_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.953782] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/loc_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.953914] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_cmd__type_support.cpp\n'}
+[17.954031] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.954120] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/task_status__type_support.cpp\n'}
+[17.954264] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/safe_status__type_support.cpp\n'}
+[17.954398] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/msg/detail/nav_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.954511] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv\n'}
+[17.954629] (go2_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail\n'}
+[17.954680] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__type_support.cpp\n'}
+[17.954787] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/include/go2_msgs/go2_msgs/srv/detail/nav_check__rosidl_typesupport_introspection_cpp.hpp\n'}
+[17.954902] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[17.955428] (go2_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[17.955536] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_cpp.so\n'}
+[17.955772] (go2_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[17.955906] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/environment/pythonpath.sh\n'}
+[17.956037] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/environment/pythonpath.dsv\n'}
+[17.956171] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs-0.1.0-py3.10.egg-info\n'}
+[17.956335] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs-0.1.0-py3.10.egg-info/dependency_links.txt\n'}
+[17.956453] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs-0.1.0-py3.10.egg-info/PKG-INFO\n'}
+[17.956574] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs-0.1.0-py3.10.egg-info/top_level.txt\n'}
+[17.956700] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs-0.1.0-py3.10.egg-info/SOURCES.txt\n'}
+[17.956870] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs\n'}
+[17.956932] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/_go2_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[17.957049] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg\n'}
+[17.957156] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_safe_status.py\n'}
+[17.957277] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_nav_status.py\n'}
+[17.957395] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_nav_goal_s.c\n'}
+[17.957515] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_task_cmd.py\n'}
+[17.957635] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_safe_status_s.c\n'}
+[17.957763] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_task_cmd_s.c\n'}
+[17.957879] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_task_status.py\n'}
+[17.958026] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_loc_status.py\n'}
+[17.958144] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_recover_cmd.py\n'}
+[17.958270] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_event_s.c\n'}
+[17.958368] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/__init__.py\n'}
+[17.958472] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_nav_status_s.c\n'}
+[17.958596] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_dev_state.py\n'}
+[17.958786] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_loc_status_s.c\n'}
+[17.958908] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_recover_cmd_s.c\n'}
+[17.959017] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_dev_state_s.c\n'}
+[17.959119] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_event.py\n'}
+[17.959233] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_nav_goal.py\n'}
+[17.959357] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_task_status_s.c\n'}
+[17.959490] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/go2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.959637] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/libgo2_msgs__rosidl_generator_py.so\n'}
+[17.959865] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/__init__.py\n'}
+[17.959993] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/go2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.960143] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/_go2_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[17.960310] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/_go2_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[17.960506] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/go2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[17.960666] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/srv\n'}
+[17.960752] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/srv/_nav_check_s.c\n'}
+[17.960924] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/srv/__init__.py\n'}
+[17.961063] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/srv/_nav_check.py\n'}
+[18.012974] (go2_msgs) StdoutLine: {'line': b"Listing '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs'...\n"}
+[18.013129] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/__init__.py'...\n"}
+[18.013192] (go2_msgs) StdoutLine: {'line': b"Listing '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg'...\n"}
+[18.013248] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/__init__.py'...\n"}
+[18.013318] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_dev_state.py'...\n"}
+[18.013370] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_event.py'...\n"}
+[18.013418] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_loc_status.py'...\n"}
+[18.013470] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_nav_goal.py'...\n"}
+[18.013527] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_nav_status.py'...\n"}
+[18.013576] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_recover_cmd.py'...\n"}
+[18.013620] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_safe_status.py'...\n"}
+[18.013671] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_task_cmd.py'...\n"}
+[18.013719] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/msg/_task_status.py'...\n"}
+[18.013765] (go2_msgs) StdoutLine: {'line': b"Listing '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/srv'...\n"}
+[18.013812] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/srv/__init__.py'...\n"}
+[18.013857] (go2_msgs) StdoutLine: {'line': b"Compiling '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/srv/_nav_check.py'...\n"}
+[18.017287] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/go2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[18.017681] (go2_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/go2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[18.017879] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/go2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[18.018264] (go2_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/go2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[18.018424] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/go2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[18.018757] (go2_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages/go2_msgs/go2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[18.018872] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_generator_py.so\n'}
+[18.019251] (go2_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib/libgo2_msgs__rosidl_generator_py.so" to ""\n'}
+[18.019385] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/rust\n'}
+[18.019429] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/rust/build.rs\n'}
+[18.019532] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/rust/Cargo.toml\n'}
+[18.019621] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/rust/src\n'}
+[18.019706] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/rust/src/msg.rs\n'}
+[18.019798] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/rust/src/msg\n'}
+[18.019916] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/rust/src/msg/rmw.rs\n'}
+[18.020035] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/rust/src/lib.rs\n'}
+[18.020135] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/rust/src/srv.rs\n'}
+[18.020262] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/rust/src/srv\n'}
+[18.020360] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/rust/src/srv/rmw.rs\n'}
+[18.020559] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/Event.idl\n'}
+[18.020697] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/DevState.idl\n'}
+[18.020845] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/LocStatus.idl\n'}
+[18.020995] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/SafeStatus.idl\n'}
+[18.021127] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/TaskCmd.idl\n'}
+[18.021267] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/TaskStatus.idl\n'}
+[18.021400] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/RecoverCmd.idl\n'}
+[18.021532] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/NavGoal.idl\n'}
+[18.021670] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/NavStatus.idl\n'}
+[18.021861] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/srv/NavCheck.idl\n'}
+[18.022016] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/Event.msg\n'}
+[18.022135] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/DevState.msg\n'}
+[18.022306] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/LocStatus.msg\n'}
+[18.022471] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/SafeStatus.msg\n'}
+[18.022659] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/TaskCmd.msg\n'}
+[18.022822] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/TaskStatus.msg\n'}
+[18.023033] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/RecoverCmd.msg\n'}
+[18.023232] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/NavGoal.msg\n'}
+[18.023380] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/msg/NavStatus.msg\n'}
+[18.023511] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/srv/NavCheck.srv\n'}
+[18.023646] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/srv/NavCheck_Request.msg\n'}
+[18.023798] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/srv/NavCheck_Response.msg\n'}
+[18.024011] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/ament_index/resource_index/package_run_dependencies/go2_msgs\n'}
+[18.024194] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/ament_index/resource_index/parent_prefix_path/go2_msgs\n'}
+[18.024382] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/environment/ament_prefix_path.sh\n'}
+[18.024498] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/environment/ament_prefix_path.dsv\n'}
+[18.024637] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/environment/path.sh\n'}
+[18.024766] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/environment/path.dsv\n'}
+[18.024962] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/local_setup.bash\n'}
+[18.025105] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/local_setup.sh\n'}
+[18.025260] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/local_setup.zsh\n'}
+[18.025387] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/local_setup.dsv\n'}
+[18.025526] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/package.dsv\n'}
+[18.025728] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/ament_index/resource_index/packages/go2_msgs\n'}
+[18.025932] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/export_go2_msgs__rosidl_generator_cExport.cmake\n'}
+[18.026078] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/export_go2_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[18.026239] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/export_go2_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[18.026381] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/export_go2_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[18.026552] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/go2_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[18.026690] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/go2_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[18.026891] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/go2_msgs__rosidl_typesupport_cExport.cmake\n'}
+[18.027081] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/go2_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[18.027237] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/export_go2_msgs__rosidl_generator_cppExport.cmake\n'}
+[18.027381] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/export_go2_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[18.027538] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/export_go2_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[18.027720] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/go2_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[18.027892] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/go2_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[18.028051] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/go2_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[18.028203] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/go2_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[18.028356] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/export_go2_msgs__rosidl_generator_pyExport.cmake\n'}
+[18.028512] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/export_go2_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[18.028655] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[18.028801] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[18.028953] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[18.029116] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[18.029256] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[18.029400] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[18.029540] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[18.029687] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[18.029830] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/go2_msgsConfig.cmake\n'}
+[18.029958] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake/go2_msgsConfig-version.cmake\n'}
+[18.030096] (go2_msgs) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/package.xml\n'}
+[18.032334] (go2_msgs) CommandEnded: {'returncode': 0}
+[18.048672] (-) TimerEvent: {}
+[18.094852] (go2_msgs) JobEnded: {'identifier': 'go2_msgs', 'rc': 0}
+[18.095285] (go2_nav) JobStarted: {'identifier': 'go2_nav'}
+[18.105491] (go2_nav) JobProgress: {'identifier': 'go2_nav', 'progress': 'cmake'}
+[18.106052] (go2_nav) Command: {'cmd': ['/usr/bin/cmake', '/home/an/go2_v3/src/go2_nav', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3', '-DCMAKE_INSTALL_PREFIX=/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav'], 'cwd': '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_nav', 'env': OrderedDict([('CODEX_TECTONIC_PATH', '/usr/lib/chatgpt/resources/tectonic/tectonic'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE', '1'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'an'), ('LC_TIME', 'en_US.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'Codex Desktop'), ('CODEX_SHELL', '1'), ('XDG_SESSION_TYPE', 'x11'), ('LOG_FORMAT', 'json'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib:/home/an/go2_v3/install/unitree_legged_msgs/lib:/home/an/go2_v3/install/livox_ros_driver2/lib:/home/an/go2_v3/install/go2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CODEX_CLI_PATH', '/usr/lib/chatgpt/resources/codex'), ('HOME', '/home/an'), ('CHROME_DESKTOP', 'chatgpt.desktop'), ('CONDA_SHLVL', '1'), ('DISABLE_AUTO_UPDATE', 'true'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/chatgpt.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'cat'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '975'), ('CODEX_APP_TOOLS_PIPE_PATH', '/tmp/codex-browser-use/ff11542a-0da9-4ee8-82d7-2c0dcad0bfbd.sock'), ('LC_CTYPE', 'C.UTF-8'), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '1286'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('_CE_M', ''), ('_CONDA_ROOT', '/home/an/miniconda3'), ('CODEX_MCP_NODE_PATH', '/usr/lib/chatgpt/resources/cua_node/bin/node'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8180'), ('COLCON_PREFIX_PATH', '/home/an/go2_v3/install'), ('CODEX_PERMISSION_PROFILE', ':danger-full-access'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('ZSH_TMUX_AUTOSTARTED', 'true'), ('LOGNAME', 'an'), ('JOURNAL_STREAM', '8:2670'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('USERNAME', 'an'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/bin:/usr/local/bin'), ('SESSION_MANAGER', 'local/u:@/tmp/.ICE-unix/1259,unix/u:/tmp/.ICE-unix/1259'), ('CODEX_VERSION', '0.162.0-alpha.17.2'), ('CODEX_SESSION_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('INVOCATION_ID', '235f03ebdc54426e88a2fc1189df900a'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('BROWSER_USE_ACCESS_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '77'), ('AMENT_PREFIX_PATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs:/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/an/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CODEX_THREAD_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_nav'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('ZSH_TMUX_AUTOSTART', 'false'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_bringup:/home/an/go2_v3/install/go2_bringup/lib/python3.10/site-packages:/home/an/go2_v3/install/unitree_legged_msgs/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_dev:/home/an/go2_v3/install/go2_dev/lib/python3.10/site-packages:/home/an/go2_v3/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_web:/home/an/go2_v3/install/go2_web/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_task:/home/an/go2_v3/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_safe:/home/an/go2_v3/install/go2_safe/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_mot:/home/an/go2_v3/install/go2_mot/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_loc:/home/an/go2_v3/install/go2_loc/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('CONDA_PREFIX', '/home/an/miniconda3'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/opt/ros/humble')]), 'shell': False}
+[18.148775] (-) TimerEvent: {}
+[18.155491] (go2_nav) StdoutLine: {'line': b'-- The C compiler identification is GNU 12.3.0\n'}
+[18.204193] (go2_nav) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 12.3.0\n'}
+[18.211148] (go2_nav) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[18.248880] (-) TimerEvent: {}
+[18.273152] (go2_nav) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[18.279213] (go2_nav) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[18.279418] (go2_nav) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[18.279585] (go2_nav) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[18.281812] (go2_nav) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[18.348953] (-) TimerEvent: {}
+[18.354934] (go2_nav) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[18.361441] (go2_nav) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[18.361660] (go2_nav) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[18.361979] (go2_nav) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[18.366126] (go2_nav) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[18.449063] (-) TimerEvent: {}
+[18.520346] (go2_nav) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[18.549178] (-) TimerEvent: {}
+[18.632440] (go2_nav) StdoutLine: {'line': b'-- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[18.649285] (-) TimerEvent: {}
+[18.688868] (go2_nav) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[18.697218] (go2_nav) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[18.708262] (go2_nav) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[18.721584] (go2_nav) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[18.740182] (go2_nav) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[18.749400] (-) TimerEvent: {}
+[18.795102] (go2_nav) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[18.799440] (go2_nav) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[18.849507] (-) TimerEvent: {}
+[18.893657] (go2_nav) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[18.920181] (go2_nav) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[18.949621] (-) TimerEvent: {}
+[18.963055] (go2_nav) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[18.975645] (go2_nav) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[19.049717] (-) TimerEvent: {}
+[19.066577] (go2_nav) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[19.066880] (go2_nav) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[19.136356] (go2_nav) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[19.137193] (go2_nav) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[19.149821] (-) TimerEvent: {}
+[19.190604] (go2_nav) StdoutLine: {'line': b'-- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)\n'}
+[19.216557] (go2_nav) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[19.249945] (-) TimerEvent: {}
+[19.307089] (go2_nav) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[19.322603] (go2_nav) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[19.338508] (go2_nav) StdoutLine: {'line': b'-- Found diagnostic_msgs: 4.9.2 (/opt/ros/humble/share/diagnostic_msgs/cmake)\n'}
+[19.348303] (go2_nav) StdoutLine: {'line': b'-- Found go2_msgs: 0.1.0 (/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/share/go2_msgs/cmake)\n'}
+[19.350025] (-) TimerEvent: {}
+[19.369556] (go2_nav) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.14 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[19.373200] (go2_nav) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[19.438399] (go2_nav) StdoutLine: {'line': b'-- Configuring done\n'}
+[19.450158] (-) TimerEvent: {}
+[19.454549] (go2_nav) StdoutLine: {'line': b'-- Generating done\n'}
+[19.455901] (go2_nav) StderrLine: {'line': b'CMake Warning:\n'}
+[19.456017] (go2_nav) StderrLine: {'line': b'  Manually-specified variables were not used by the project:\n'}
+[19.456081] (go2_nav) StderrLine: {'line': b'\n'}
+[19.456128] (go2_nav) StderrLine: {'line': b'    PYTHON_EXECUTABLE\n'}
+[19.456169] (go2_nav) StderrLine: {'line': b'\n'}
+[19.456209] (go2_nav) StderrLine: {'line': b'\n'}
+[19.459419] (go2_nav) StdoutLine: {'line': b'-- Build files have been written to: /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_nav\n'}
+[19.470278] (go2_nav) CommandEnded: {'returncode': 0}
+[19.470895] (go2_nav) JobProgress: {'identifier': 'go2_nav', 'progress': 'build'}
+[19.471106] (go2_nav) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_nav'], 'cwd': '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_nav', 'env': OrderedDict([('CODEX_TECTONIC_PATH', '/usr/lib/chatgpt/resources/tectonic/tectonic'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE', '1'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'an'), ('LC_TIME', 'en_US.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'Codex Desktop'), ('CODEX_SHELL', '1'), ('XDG_SESSION_TYPE', 'x11'), ('LOG_FORMAT', 'json'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib:/home/an/go2_v3/install/unitree_legged_msgs/lib:/home/an/go2_v3/install/livox_ros_driver2/lib:/home/an/go2_v3/install/go2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CODEX_CLI_PATH', '/usr/lib/chatgpt/resources/codex'), ('HOME', '/home/an'), ('CHROME_DESKTOP', 'chatgpt.desktop'), ('CONDA_SHLVL', '1'), ('DISABLE_AUTO_UPDATE', 'true'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/chatgpt.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'cat'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '975'), ('CODEX_APP_TOOLS_PIPE_PATH', '/tmp/codex-browser-use/ff11542a-0da9-4ee8-82d7-2c0dcad0bfbd.sock'), ('LC_CTYPE', 'C.UTF-8'), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '1286'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('_CE_M', ''), ('_CONDA_ROOT', '/home/an/miniconda3'), ('CODEX_MCP_NODE_PATH', '/usr/lib/chatgpt/resources/cua_node/bin/node'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8180'), ('COLCON_PREFIX_PATH', '/home/an/go2_v3/install'), ('CODEX_PERMISSION_PROFILE', ':danger-full-access'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('ZSH_TMUX_AUTOSTARTED', 'true'), ('LOGNAME', 'an'), ('JOURNAL_STREAM', '8:2670'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('USERNAME', 'an'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/bin:/usr/local/bin'), ('SESSION_MANAGER', 'local/u:@/tmp/.ICE-unix/1259,unix/u:/tmp/.ICE-unix/1259'), ('CODEX_VERSION', '0.162.0-alpha.17.2'), ('CODEX_SESSION_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('INVOCATION_ID', '235f03ebdc54426e88a2fc1189df900a'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('BROWSER_USE_ACCESS_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '77'), ('AMENT_PREFIX_PATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs:/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/an/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CODEX_THREAD_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_nav'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('ZSH_TMUX_AUTOSTART', 'false'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_bringup:/home/an/go2_v3/install/go2_bringup/lib/python3.10/site-packages:/home/an/go2_v3/install/unitree_legged_msgs/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_dev:/home/an/go2_v3/install/go2_dev/lib/python3.10/site-packages:/home/an/go2_v3/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_web:/home/an/go2_v3/install/go2_web/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_task:/home/an/go2_v3/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_safe:/home/an/go2_v3/install/go2_safe/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_mot:/home/an/go2_v3/install/go2_mot/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_loc:/home/an/go2_v3/install/go2_loc/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('CONDA_PREFIX', '/home/an/miniconda3'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/opt/ros/humble')]), 'shell': False}
+[19.522535] (go2_nav) StdoutLine: {'line': b'[ 25%] Building CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\n'}
+[19.522682] (go2_nav) StdoutLine: {'line': b'[ 25%] Building CXX object CMakeFiles/mot_nav.dir/src/mot_nav.cpp.o\n'}
+[19.550267] (-) TimerEvent: {}
+[19.650439] (-) TimerEvent: {}
+[19.750629] (-) TimerEvent: {}
+[19.850851] (-) TimerEvent: {}
+[19.951052] (-) TimerEvent: {}
+[20.051249] (-) TimerEvent: {}
+[20.151453] (-) TimerEvent: {}
+[20.251642] (-) TimerEvent: {}
+[20.351837] (-) TimerEvent: {}
+[20.452026] (-) TimerEvent: {}
+[20.469747] (go2_nav) StdoutLine: {'line': b'[ 37%] Linking CXX static library libgtest_main.a\n'}
+[20.502605] (go2_nav) StdoutLine: {'line': b'[ 37%] Built target gtest_main\n'}
+[20.523875] (go2_nav) StdoutLine: {'line': b'[ 50%] Building CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\n'}
+[20.552133] (-) TimerEvent: {}
+[20.652323] (-) TimerEvent: {}
+[20.752531] (-) TimerEvent: {}
+[20.852724] (-) TimerEvent: {}
+[20.952967] (-) TimerEvent: {}
+[21.053143] (-) TimerEvent: {}
+[21.153314] (-) TimerEvent: {}
+[21.253503] (-) TimerEvent: {}
+[21.353691] (-) TimerEvent: {}
+[21.453905] (-) TimerEvent: {}
+[21.554100] (-) TimerEvent: {}
+[21.654295] (-) TimerEvent: {}
+[21.754492] (-) TimerEvent: {}
+[21.854688] (-) TimerEvent: {}
+[21.954866] (-) TimerEvent: {}
+[22.055069] (-) TimerEvent: {}
+[22.155270] (-) TimerEvent: {}
+[22.255470] (-) TimerEvent: {}
+[22.355668] (-) TimerEvent: {}
+[22.455867] (-) TimerEvent: {}
+[22.556103] (-) TimerEvent: {}
+[22.656295] (-) TimerEvent: {}
+[22.756501] (-) TimerEvent: {}
+[22.856708] (-) TimerEvent: {}
+[22.956926] (-) TimerEvent: {}
+[23.057118] (-) TimerEvent: {}
+[23.157303] (-) TimerEvent: {}
+[23.257512] (-) TimerEvent: {}
+[23.357699] (-) TimerEvent: {}
+[23.457900] (-) TimerEvent: {}
+[23.558089] (-) TimerEvent: {}
+[23.658286] (-) TimerEvent: {}
+[23.758466] (-) TimerEvent: {}
+[23.858655] (-) TimerEvent: {}
+[23.958824] (-) TimerEvent: {}
+[24.059018] (-) TimerEvent: {}
+[24.159209] (-) TimerEvent: {}
+[24.259390] (-) TimerEvent: {}
+[24.359581] (-) TimerEvent: {}
+[24.459760] (-) TimerEvent: {}
+[24.559965] (-) TimerEvent: {}
+[24.660141] (-) TimerEvent: {}
+[24.760316] (-) TimerEvent: {}
+[24.860501] (-) TimerEvent: {}
+[24.960675] (-) TimerEvent: {}
+[25.060867] (-) TimerEvent: {}
+[25.168665] (-) TimerEvent: {}
+[25.268845] (-) TimerEvent: {}
+[25.369036] (-) TimerEvent: {}
+[25.469213] (-) TimerEvent: {}
+[25.569397] (-) TimerEvent: {}
+[25.669568] (-) TimerEvent: {}
+[25.769746] (-) TimerEvent: {}
+[25.869930] (-) TimerEvent: {}
+[25.970105] (-) TimerEvent: {}
+[26.070287] (-) TimerEvent: {}
+[26.170470] (-) TimerEvent: {}
+[26.270648] (-) TimerEvent: {}
+[26.371938] (-) TimerEvent: {}
+[26.472116] (-) TimerEvent: {}
+[26.572302] (-) TimerEvent: {}
+[26.672493] (-) TimerEvent: {}
+[26.726703] (go2_nav) StdoutLine: {'line': b'[ 62%] Linking CXX static library libgtest.a\n'}
+[26.763773] (go2_nav) StdoutLine: {'line': b'[ 62%] Built target gtest\n'}
+[26.772570] (-) TimerEvent: {}
+[26.783923] (go2_nav) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/test_nav_logic.dir/test/test_nav_logic.cpp.o\n'}
+[26.872702] (-) TimerEvent: {}
+[26.972926] (-) TimerEvent: {}
+[27.073120] (-) TimerEvent: {}
+[27.173315] (-) TimerEvent: {}
+[27.273520] (-) TimerEvent: {}
+[27.373711] (-) TimerEvent: {}
+[27.473935] (-) TimerEvent: {}
+[27.574148] (-) TimerEvent: {}
+[27.674352] (-) TimerEvent: {}
+[27.774534] (-) TimerEvent: {}
+[27.874716] (-) TimerEvent: {}
+[27.974906] (-) TimerEvent: {}
+[28.075114] (-) TimerEvent: {}
+[28.175335] (-) TimerEvent: {}
+[28.275549] (-) TimerEvent: {}
+[28.375755] (-) TimerEvent: {}
+[28.475969] (-) TimerEvent: {}
+[28.576187] (-) TimerEvent: {}
+[28.676409] (-) TimerEvent: {}
+[28.776624] (-) TimerEvent: {}
+[28.876827] (-) TimerEvent: {}
+[28.977035] (-) TimerEvent: {}
+[29.077227] (-) TimerEvent: {}
+[29.177418] (-) TimerEvent: {}
+[29.277619] (-) TimerEvent: {}
+[29.377814] (-) TimerEvent: {}
+[29.478047] (-) TimerEvent: {}
+[29.578238] (-) TimerEvent: {}
+[29.678406] (-) TimerEvent: {}
+[29.778580] (-) TimerEvent: {}
+[29.878756] (-) TimerEvent: {}
+[29.978973] (-) TimerEvent: {}
+[30.079162] (-) TimerEvent: {}
+[30.179337] (-) TimerEvent: {}
+[30.279522] (-) TimerEvent: {}
+[30.379702] (-) TimerEvent: {}
+[30.479905] (-) TimerEvent: {}
+[30.580098] (-) TimerEvent: {}
+[30.680277] (-) TimerEvent: {}
+[30.780480] (-) TimerEvent: {}
+[30.880677] (-) TimerEvent: {}
+[30.980856] (-) TimerEvent: {}
+[31.081048] (-) TimerEvent: {}
+[31.181230] (-) TimerEvent: {}
+[31.281410] (-) TimerEvent: {}
+[31.381606] (-) TimerEvent: {}
+[31.481791] (-) TimerEvent: {}
+[31.581974] (-) TimerEvent: {}
+[31.682159] (-) TimerEvent: {}
+[31.782333] (-) TimerEvent: {}
+[31.882525] (-) TimerEvent: {}
+[31.982700] (-) TimerEvent: {}
+[32.082881] (-) TimerEvent: {}
+[32.183080] (-) TimerEvent: {}
+[32.283272] (-) TimerEvent: {}
+[32.383466] (-) TimerEvent: {}
+[32.483657] (-) TimerEvent: {}
+[32.583847] (-) TimerEvent: {}
+[32.684050] (-) TimerEvent: {}
+[32.784241] (-) TimerEvent: {}
+[32.884409] (-) TimerEvent: {}
+[32.984602] (-) TimerEvent: {}
+[33.084792] (-) TimerEvent: {}
+[33.184986] (-) TimerEvent: {}
+[33.285162] (-) TimerEvent: {}
+[33.385363] (-) TimerEvent: {}
+[33.485548] (-) TimerEvent: {}
+[33.585752] (-) TimerEvent: {}
+[33.685958] (-) TimerEvent: {}
+[33.786148] (-) TimerEvent: {}
+[33.886350] (-) TimerEvent: {}
+[33.986538] (-) TimerEvent: {}
+[34.086733] (-) TimerEvent: {}
+[34.186938] (-) TimerEvent: {}
+[34.287129] (-) TimerEvent: {}
+[34.387324] (-) TimerEvent: {}
+[34.487512] (-) TimerEvent: {}
+[34.587704] (-) TimerEvent: {}
+[34.687915] (-) TimerEvent: {}
+[34.705327] (go2_nav) StdoutLine: {'line': b'[ 87%] Linking CXX executable test_nav_logic\n'}
+[34.788025] (-) TimerEvent: {}
+[34.805535] (go2_nav) StdoutLine: {'line': b'[ 87%] Built target test_nav_logic\n'}
+[34.888156] (-) TimerEvent: {}
+[34.988343] (-) TimerEvent: {}
+[35.088533] (-) TimerEvent: {}
+[35.188709] (-) TimerEvent: {}
+[35.288922] (-) TimerEvent: {}
+[35.389141] (-) TimerEvent: {}
+[35.489334] (-) TimerEvent: {}
+[35.589546] (-) TimerEvent: {}
+[35.689786] (-) TimerEvent: {}
+[35.789974] (-) TimerEvent: {}
+[35.890170] (-) TimerEvent: {}
+[35.990360] (-) TimerEvent: {}
+[36.090538] (-) TimerEvent: {}
+[36.190731] (-) TimerEvent: {}
+[36.290940] (-) TimerEvent: {}
+[36.391137] (-) TimerEvent: {}
+[36.491336] (-) TimerEvent: {}
+[36.591523] (-) TimerEvent: {}
+[36.691729] (-) TimerEvent: {}
+[36.791935] (-) TimerEvent: {}
+[36.892107] (-) TimerEvent: {}
+[36.992280] (-) TimerEvent: {}
+[37.092454] (-) TimerEvent: {}
+[37.192627] (-) TimerEvent: {}
+[37.292801] (-) TimerEvent: {}
+[37.392956] (-) TimerEvent: {}
+[37.493130] (-) TimerEvent: {}
+[37.593307] (-) TimerEvent: {}
+[37.693484] (-) TimerEvent: {}
+[37.793667] (-) TimerEvent: {}
+[37.893844] (-) TimerEvent: {}
+[37.994033] (-) TimerEvent: {}
+[38.094220] (-) TimerEvent: {}
+[38.194414] (-) TimerEvent: {}
+[38.294592] (-) TimerEvent: {}
+[38.394770] (-) TimerEvent: {}
+[38.494953] (-) TimerEvent: {}
+[38.595134] (-) TimerEvent: {}
+[38.695312] (-) TimerEvent: {}
+[38.795934] (-) TimerEvent: {}
+[38.896117] (-) TimerEvent: {}
+[38.996297] (-) TimerEvent: {}
+[39.096481] (-) TimerEvent: {}
+[39.196674] (-) TimerEvent: {}
+[39.296870] (-) TimerEvent: {}
+[39.397059] (-) TimerEvent: {}
+[39.497246] (-) TimerEvent: {}
+[39.597386] (-) TimerEvent: {}
+[39.697574] (-) TimerEvent: {}
+[39.797761] (-) TimerEvent: {}
+[39.897947] (-) TimerEvent: {}
+[39.998137] (-) TimerEvent: {}
+[40.098314] (-) TimerEvent: {}
+[40.198488] (-) TimerEvent: {}
+[40.298684] (-) TimerEvent: {}
+[40.398863] (-) TimerEvent: {}
+[40.499045] (-) TimerEvent: {}
+[40.599224] (-) TimerEvent: {}
+[40.699401] (-) TimerEvent: {}
+[40.799584] (-) TimerEvent: {}
+[40.899779] (-) TimerEvent: {}
+[40.999955] (-) TimerEvent: {}
+[41.100148] (-) TimerEvent: {}
+[41.200325] (-) TimerEvent: {}
+[41.300505] (-) TimerEvent: {}
+[41.400700] (-) TimerEvent: {}
+[41.500903] (-) TimerEvent: {}
+[41.601104] (-) TimerEvent: {}
+[41.701279] (-) TimerEvent: {}
+[41.801499] (-) TimerEvent: {}
+[41.901720] (-) TimerEvent: {}
+[42.001917] (-) TimerEvent: {}
+[42.102140] (-) TimerEvent: {}
+[42.173336] (go2_nav) StdoutLine: {'line': b'[100%] Linking CXX executable mot_nav\n'}
+[42.202236] (-) TimerEvent: {}
+[42.302406] (-) TimerEvent: {}
+[42.394826] (go2_nav) StdoutLine: {'line': b'[100%] Built target mot_nav\n'}
+[42.402501] (-) TimerEvent: {}
+[42.450620] (go2_nav) CommandEnded: {'returncode': 0}
+[42.451542] (go2_nav) JobProgress: {'identifier': 'go2_nav', 'progress': 'install'}
+[42.451830] (go2_nav) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_nav'], 'cwd': '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_nav', 'env': OrderedDict([('CODEX_TECTONIC_PATH', '/usr/lib/chatgpt/resources/tectonic/tectonic'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE', '1'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'an'), ('LC_TIME', 'en_US.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'Codex Desktop'), ('CODEX_SHELL', '1'), ('XDG_SESSION_TYPE', 'x11'), ('LOG_FORMAT', 'json'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/lib:/home/an/go2_v3/install/unitree_legged_msgs/lib:/home/an/go2_v3/install/livox_ros_driver2/lib:/home/an/go2_v3/install/go2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CODEX_CLI_PATH', '/usr/lib/chatgpt/resources/codex'), ('HOME', '/home/an'), ('CHROME_DESKTOP', 'chatgpt.desktop'), ('CONDA_SHLVL', '1'), ('DISABLE_AUTO_UPDATE', 'true'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/chatgpt.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'cat'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '975'), ('CODEX_APP_TOOLS_PIPE_PATH', '/tmp/codex-browser-use/ff11542a-0da9-4ee8-82d7-2c0dcad0bfbd.sock'), ('LC_CTYPE', 'C.UTF-8'), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '1286'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('_CE_M', ''), ('_CONDA_ROOT', '/home/an/miniconda3'), ('CODEX_MCP_NODE_PATH', '/usr/lib/chatgpt/resources/cua_node/bin/node'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8180'), ('COLCON_PREFIX_PATH', '/home/an/go2_v3/install'), ('CODEX_PERMISSION_PROFILE', ':danger-full-access'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('ZSH_TMUX_AUTOSTARTED', 'true'), ('LOGNAME', 'an'), ('JOURNAL_STREAM', '8:2670'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('USERNAME', 'an'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/bin:/usr/local/bin'), ('SESSION_MANAGER', 'local/u:@/tmp/.ICE-unix/1259,unix/u:/tmp/.ICE-unix/1259'), ('CODEX_VERSION', '0.162.0-alpha.17.2'), ('CODEX_SESSION_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('INVOCATION_ID', '235f03ebdc54426e88a2fc1189df900a'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('BROWSER_USE_ACCESS_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '77'), ('AMENT_PREFIX_PATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs:/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/an/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CODEX_THREAD_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_nav'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('ZSH_TMUX_AUTOSTART', 'false'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_bringup:/home/an/go2_v3/install/go2_bringup/lib/python3.10/site-packages:/home/an/go2_v3/install/unitree_legged_msgs/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_dev:/home/an/go2_v3/install/go2_dev/lib/python3.10/site-packages:/home/an/go2_v3/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_web:/home/an/go2_v3/install/go2_web/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_task:/home/an/go2_v3/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_safe:/home/an/go2_v3/install/go2_safe/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_mot:/home/an/go2_v3/install/go2_mot/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_loc:/home/an/go2_v3/install/go2_loc/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('CONDA_PREFIX', '/home/an/miniconda3'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/opt/ros/humble')]), 'shell': False}
+[42.461384] (go2_nav) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[42.461589] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/lib/go2_nav/mot_nav\n'}
+[42.463492] (go2_nav) StdoutLine: {'line': b'-- Set runtime path of "/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/lib/go2_nav/mot_nav" to ""\n'}
+[42.463630] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/ament_index/resource_index/package_run_dependencies/go2_nav\n'}
+[42.463801] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/ament_index/resource_index/parent_prefix_path/go2_nav\n'}
+[42.464015] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/environment/ament_prefix_path.sh\n'}
+[42.464138] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/environment/ament_prefix_path.dsv\n'}
+[42.464264] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/environment/path.sh\n'}
+[42.464394] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/environment/path.dsv\n'}
+[42.464517] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/local_setup.bash\n'}
+[42.464636] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/local_setup.sh\n'}
+[42.464795] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/local_setup.zsh\n'}
+[42.464918] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/local_setup.dsv\n'}
+[42.465134] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/package.dsv\n'}
+[42.465363] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/ament_index/resource_index/packages/go2_nav\n'}
+[42.465566] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/cmake/go2_navConfig.cmake\n'}
+[42.465706] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/cmake/go2_navConfig-version.cmake\n'}
+[42.465854] (go2_nav) StdoutLine: {'line': b'-- Installing: /home/an/go2_v3/runs/_analysis/realtime_port/install/go2_nav/share/go2_nav/package.xml\n'}
+[42.467877] (go2_nav) CommandEnded: {'returncode': 0}
+[42.476597] (go2_nav) JobEnded: {'identifier': 'go2_nav', 'rc': 0}
+[42.477191] (-) EventReactorShutdown: {}

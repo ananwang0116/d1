@@ -1,0 +1,6 @@
+[INFO] [1794561382.398864526] [mot_nav]: [mot] START goal_in=/mot_nav_goal out=/mot_nav_cmd_vel hard_m=0.3 soft_end_m=0.5 vf_mps=0.5
+[INFO] [1794561382.970323614] [mot_nav]: [mot] MAP width=600 height=600 resolution_m=0.05
+[INFO] [1794561384.072065603] [mot_nav]: [mot] GOAL id=g1 x_m=1.0 y_m=0.0 radius_m=0.4 path_pts=0 use_yaw=false
+[INFO] [1794561384.211480784] [mot_nav]: [mot] PLAN id=g1 kind=astar length_m=1.0 expanded=11 relay=false smooth=false smooth_skip=short ms=1.567
+[INFO] [1794561386.269403328] [mot_nav]: [mot] GOAL_CANCEL id=g1
+[INFO] [1794561386.278219814] [rclcpp]: signal_handler(SIGINT/SIGTERM)

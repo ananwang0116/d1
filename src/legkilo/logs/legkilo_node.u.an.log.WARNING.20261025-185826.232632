@@ -1,0 +1,5 @@
+Log file created at: 2026/10/25 18:58:26
+Running on machine: u
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+W1025 18:58:26.496928 232671 backend.cc:148] Skip empty submap 1 during finalize
+W1025 18:58:26.565388 232632 slam_result_saver.cc:727] Skipped 79 frames because matching submap poses were not found

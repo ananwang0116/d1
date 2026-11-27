@@ -1,0 +1,59 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from go2_msgs/srv/NavCheck.srv
+// generated code does not contain a copyright notice
+
+
+module go2_msgs {
+  module srv {
+    @verbatim (language="comment", text=
+      "/mot_nav_check: \"can the dog do this?\" asked of the SAME costmap and planner that drive it (one judge, P2)." "\n"
+      "Waypoint k is an area (x[k], y[k], radius_m[k]). Optional taught path to waypoint k: path_x/path_y[path_off[k] : path_off[k+1]]" "\n"
+      "(path_off has n+1 entries, or is empty when there are no paths)." "\n"
+      "Checked per waypoint: inside the map; radius_m >= loc_sigma_m; the area is not mostly unknown; a usable position exists" "\n"
+      "(a free cell with the hard clearance); it is connected to the previous waypoint (A*), or to the dog when use_start;" "\n"
+      "a taught path keeps the hard clearance along its length.")
+    struct NavCheck_Request {
+      sequence<double> x;
+
+      sequence<double> y;
+
+      sequence<double> radius_m;
+
+      sequence<uint32> path_off;
+
+      sequence<double> path_x;
+
+      sequence<double> path_y;
+
+      boolean use_start;
+
+      double start_x;
+
+      double start_y;
+    };
+    struct NavCheck_Response {
+      @verbatim (language="comment", text=
+        "false when no costmap has arrived yet (reason[] is then empty)")
+      boolean available;
+
+      sequence<boolean> ok;
+
+      @verbatim (language="comment", text=
+        "\"\" when ok, else a short problem text")
+      sequence<string> reason;
+
+      @verbatim (language="comment", text=
+        "length of the A* leg to this waypoint (0 for the first one without use_start)")
+      sequence<double> leg_m;
+
+      @verbatim (language="comment", text=
+        "Geometry of those A* legs, for display only (the web console draws the later legs of a route): leg k is" "\n"
+        "leg_path_x/y[leg_path_off[k] : leg_path_off[k+1]] (leg_path_off has n+1 entries; an empty range = no leg for that waypoint).")
+      sequence<uint32> leg_path_off;
+
+      sequence<double> leg_path_x;
+
+      sequence<double> leg_path_y;
+    };
+  };
+};

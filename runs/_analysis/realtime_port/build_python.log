@@ -1,0 +1,50 @@
+Starting >>> go2_per
+[0.341s] WARNING:colcon.colcon_core.shell:The following packages are in the workspace but haven't been built:
+- go2_common
+They are being used from the following locations instead:
+- /home/an/go2_v3/install/go2_common
+To suppress this warning ignore these packages in the workspace:
+--packages-ignore go2_common
+Finished <<< go2_per [1.45s]
+Starting >>> go2_task
+[1.792s] WARNING:colcon.colcon_core.shell:The following packages are in the workspace but haven't been built:
+- go2_common
+They are being used from the following locations instead:
+- /home/an/go2_v3/install/go2_common
+To suppress this warning ignore these packages in the workspace:
+--packages-ignore go2_common
+Finished <<< go2_task [1.13s]
+Starting >>> go2_web
+[2.922s] WARNING:colcon.colcon_core.shell:The following packages are in the workspace but haven't been built:
+- go2_common
+They are being used from the following locations instead:
+- /home/an/go2_v3/install/go2_common
+To suppress this warning ignore these packages in the workspace:
+--packages-ignore go2_common
+Finished <<< go2_web [1.16s]
+Starting >>> go2_bringup
+[4.084s] WARNING:colcon.colcon_core.shell:The following packages are in the workspace but haven't been built:
+- go2_description
+- livox_ros_driver2
+- unitree_legged_msgs
+- go2_common
+- legkilo
+- go2_dev
+- go2_loc
+- go2_mot
+- go2_safe
+They are being used from the following locations instead:
+- /home/an/go2_v3/install/go2_description
+- /home/an/go2_v3/install/livox_ros_driver2
+- /home/an/go2_v3/install/unitree_legged_msgs
+- /home/an/go2_v3/install/go2_common
+- /home/an/go2_v3/install/legkilo
+- /home/an/go2_v3/install/go2_dev
+- /home/an/go2_v3/install/go2_loc
+- /home/an/go2_v3/install/go2_mot
+- /home/an/go2_v3/install/go2_safe
+To suppress this warning ignore these packages in the workspace:
+--packages-ignore go2_description livox_ros_driver2 unitree_legged_msgs go2_common legkilo go2_dev go2_loc go2_mot go2_safe
+Finished <<< go2_bringup [1.17s]
+
+Summary: 4 packages finished [5.18s]

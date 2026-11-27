@@ -1,0 +1,78 @@
+2026-11-13 17:03:51.668 t=1794560631.669 [per] START source=scans_only out=/map frame=map
+2026-11-13 17:03:51.669 t=1794560631.669 [per] ONLINE_MAP_START source=scans_only width=600 height=600 resolution=0.05
+2026-11-13 17:03:51.675 t=1794560631.676 [per] START out=/per_nav_map prior_wall_cost=60 dynamic_ttl_s=5.0 static_ttl_s=90.0 static_min_s=3.0
+2026-11-13 17:03:51.684 t=1794560631.684 [run] START enable_motion=false goal_out=/goal_pose planner=/mot_nav_check
+2026-11-13 17:03:51.684 t=1794560631.685 [run] REALTIME_START mapping=observed_only localisation=legkilo unknown=blocked lease_s=3.0
+2026-11-13 17:03:51.695 t=1794560631.695 [per] MAP width=600 height=600 resolution_m=0.05
+2026-11-13 17:03:52.312 t=1794560632.312 [run] REALTIME_REJECT reason=motion_not_enabled
+2026-11-13 17:03:52.500 t=1794560632.500 [per] REALTIME_MAP_SAVED path=/home/an/go2_v3/runs/_analysis/realtime_port/core_fixture_run/maps/1794560632493855224/map.yaml
+2026-11-13 17:10:02.925 t=1794561002.925 [per] START source=scans_only out=/map frame=map
+2026-11-13 17:10:02.925 t=1794561002.925 [per] ONLINE_MAP_START source=scans_only width=600 height=600 resolution=0.05
+2026-11-13 17:10:02.932 t=1794561002.932 [per] START out=/per_nav_map prior_wall_cost=60 dynamic_ttl_s=5.0 static_ttl_s=90.0 static_min_s=3.0
+2026-11-13 17:10:02.939 t=1794561002.940 [run] START enable_motion=false goal_out=/goal_pose planner=/mot_nav_check
+2026-11-13 17:10:02.939 t=1794561002.940 [run] REALTIME_START mapping=observed_only localisation=legkilo unknown=blocked lease_s=3.0
+2026-11-13 17:10:02.974 t=1794561002.974 [run] WEB_START host=127.0.0.1 port=18088 mode=realtime map=-
+2026-11-13 17:10:02.981 t=1794561002.981 [run] REALTIME_STOP reason=new_map_epoch mode=paused
+2026-11-13 17:10:02.984 t=1794561002.985 [per] EVIDENCE_RESET reason=new_map_epoch
+2026-11-13 17:10:02.986 t=1794561002.986 [per] MAP width=600 height=600 resolution_m=0.05
+2026-11-13 17:10:03.568 t=1794561003.569 [run] REALTIME_REJECT reason=motion_not_enabled
+2026-11-13 17:10:03.754 t=1794561003.755 [per] REALTIME_MAP_SAVED path=/home/an/go2_v3/runs/_analysis/realtime_port/core_fixture_run/maps/1794561003749701302/map.yaml
+2026-11-13 17:12:23.841 t=1794561143.842 [mot] START goal_in=/mot_nav_goal out=/mot_nav_cmd_vel hard_m=0.3 soft_end_m=0.5 vf_mps=0.5
+2026-11-13 17:12:23.881 t=1794561143.881 [per] START source=scans_only out=/map frame=map
+2026-11-13 17:12:23.881 t=1794561143.882 [per] ONLINE_MAP_START source=scans_only width=600 height=600 resolution=0.05
+2026-11-13 17:12:23.889 t=1794561143.890 [per] START out=/per_nav_map prior_wall_cost=60 dynamic_ttl_s=5.0 static_ttl_s=90.0 static_min_s=3.0
+2026-11-13 17:12:23.898 t=1794561143.899 [run] START enable_motion=true goal_out=/goal_pose planner=/mot_nav_check
+2026-11-13 17:12:23.899 t=1794561143.899 [run] REALTIME_START mapping=observed_only localisation=legkilo unknown=blocked lease_s=3.0
+2026-11-13 17:12:23.918 t=1794561143.918 [task] START goal_in=/goal_pose cmd_in=/task_cmd arrive_radius_m=0.4 budget_s=90.0
+2026-11-13 17:12:23.925 t=1794561143.925 [per] EVIDENCE_RESET reason=new_map_epoch
+2026-11-13 17:12:23.926 t=1794561143.926 [task] CMD command=cancel arg=-
+2026-11-13 17:12:23.926 t=1794561143.927 [run] REALTIME_STOP reason=new_map_epoch mode=paused
+2026-11-13 17:12:23.931 t=1794561143.932 [per] MAP width=600 height=600 resolution_m=0.05
+2026-11-13 17:12:24.407 t=1794561144.408 [mot] MAP width=600 height=600 resolution_m=0.05
+2026-11-13 17:12:24.547 t=1794561144.547 [run] REALTIME_REJECT reason=target_not_known_free_or_too_close_to_boundary
+2026-11-13 17:13:07.504 t=1794561187.505 [mot] START goal_in=/mot_nav_goal out=/mot_nav_cmd_vel hard_m=0.3 soft_end_m=0.5 vf_mps=0.5
+2026-11-13 17:13:07.545 t=1794561187.545 [per] START source=scans_only out=/map frame=map
+2026-11-13 17:13:07.545 t=1794561187.546 [per] ONLINE_MAP_START source=scans_only width=600 height=600 resolution=0.05
+2026-11-13 17:13:07.553 t=1794561187.554 [per] START out=/per_nav_map prior_wall_cost=60 dynamic_ttl_s=5.0 static_ttl_s=90.0 static_min_s=3.0
+2026-11-13 17:13:07.563 t=1794561187.563 [run] START enable_motion=true goal_out=/goal_pose planner=/mot_nav_check
+2026-11-13 17:13:07.563 t=1794561187.564 [run] REALTIME_START mapping=observed_only localisation=legkilo unknown=blocked lease_s=3.0
+2026-11-13 17:13:07.583 t=1794561187.584 [task] START goal_in=/goal_pose cmd_in=/task_cmd arrive_radius_m=0.4 budget_s=90.0
+2026-11-13 17:13:07.590 t=1794561187.591 [run] REALTIME_STOP reason=new_map_epoch mode=paused
+2026-11-13 17:13:07.591 t=1794561187.591 [per] EVIDENCE_RESET reason=new_map_epoch
+2026-11-13 17:13:07.591 t=1794561187.592 [task] CMD command=cancel arg=-
+2026-11-13 17:13:07.596 t=1794561187.596 [per] MAP width=600 height=600 resolution_m=0.05
+2026-11-13 17:13:08.072 t=1794561188.072 [mot] MAP width=600 height=600 resolution_m=0.05
+2026-11-13 17:13:08.213 t=1794561188.213 [run] REALTIME_STOP reason=switch_to_point mode=point
+2026-11-13 17:13:08.212 t=1794561188.213 [task] CMD command=cancel arg=-
+2026-11-13 17:13:09.169 t=1794561189.170 [task] TASK_START mode=once mission=- waypoints=1 bad=0
+2026-11-13 17:13:09.169 t=1794561189.170 [run] REALTIME_GOAL mode=point x=1.0 y=0.0
+2026-11-13 17:13:09.170 t=1794561189.170 [mot] GOAL id=g1 x_m=1.0 y_m=0.0 radius_m=0.4 path_pts=0 use_yaw=true
+2026-11-13 17:13:09.176 t=1794561189.176 [task] APPROACH wp=1 name=goal x_m=1.0 y_m=0.0 path_pts=0 yaw=0.0
+2026-11-13 17:13:09.312 t=1794561189.313 [mot] PLAN id=g1 kind=astar length_m=1.0 expanded=11 relay=false smooth=false smooth_skip=short ms=1.125
+2026-11-13 17:13:11.368 t=1794561191.368 [run] REALTIME_STOP reason=web_lease_expired mode=paused
+2026-11-13 17:13:11.368 t=1794561191.369 [task] CMD command=cancel arg=-
+2026-11-13 17:13:11.369 t=1794561191.369 [task] TASK_CANCEL reason=cancel wp=1
+2026-11-13 17:13:11.369 t=1794561191.370 [mot] GOAL_CANCEL id=g1
+2026-11-13 17:16:22.398 t=1794561382.399 [mot] START goal_in=/mot_nav_goal out=/mot_nav_cmd_vel hard_m=0.3 soft_end_m=0.5 vf_mps=0.5
+2026-11-13 17:16:22.444 t=1794561382.445 [per] START source=scans_only out=/map frame=map
+2026-11-13 17:16:22.445 t=1794561382.445 [per] ONLINE_MAP_START source=scans_only width=600 height=600 resolution=0.05
+2026-11-13 17:16:22.453 t=1794561382.453 [per] START out=/per_nav_map prior_wall_cost=60 dynamic_ttl_s=5.0 static_ttl_s=90.0 static_min_s=3.0
+2026-11-13 17:16:22.462 t=1794561382.463 [run] START enable_motion=true goal_out=/goal_pose planner=/mot_nav_check
+2026-11-13 17:16:22.463 t=1794561382.463 [run] REALTIME_START mapping=observed_only localisation=legkilo unknown=blocked lease_s=3.0
+2026-11-13 17:16:22.482 t=1794561382.483 [task] START goal_in=/goal_pose cmd_in=/task_cmd arrive_radius_m=0.4 budget_s=90.0
+2026-11-13 17:16:22.489 t=1794561382.490 [per] EVIDENCE_RESET reason=new_map_epoch
+2026-11-13 17:16:22.490 t=1794561382.491 [run] REALTIME_STOP reason=new_map_epoch mode=paused
+2026-11-13 17:16:22.491 t=1794561382.491 [task] CMD command=cancel arg=-
+2026-11-13 17:16:22.495 t=1794561382.495 [per] MAP width=600 height=600 resolution_m=0.05
+2026-11-13 17:16:22.970 t=1794561382.970 [mot] MAP width=600 height=600 resolution_m=0.05
+2026-11-13 17:16:23.105 t=1794561383.106 [task] CMD command=cancel arg=-
+2026-11-13 17:16:23.106 t=1794561383.107 [run] REALTIME_STOP reason=switch_to_point mode=point
+2026-11-13 17:16:24.069 t=1794561384.070 [task] TASK_START mode=once mission=- waypoints=1 bad=0
+2026-11-13 17:16:24.070 t=1794561384.071 [run] REALTIME_GOAL mode=point x=1.0 y=0.0
+2026-11-13 17:16:24.072 t=1794561384.072 [mot] GOAL id=g1 x_m=1.0 y_m=0.0 radius_m=0.4 path_pts=0 use_yaw=false
+2026-11-13 17:16:24.075 t=1794561384.075 [task] APPROACH wp=1 name=goal x_m=1.0 y_m=0.0 path_pts=0 yaw=none
+2026-11-13 17:16:24.211 t=1794561384.212 [mot] PLAN id=g1 kind=astar length_m=1.0 expanded=11 relay=false smooth=false smooth_skip=short ms=1.567
+2026-11-13 17:16:26.268 t=1794561386.268 [run] REALTIME_STOP reason=web_lease_expired mode=paused
+2026-11-13 17:16:26.268 t=1794561386.269 [task] CMD command=cancel arg=-
+2026-11-13 17:16:26.269 t=1794561386.269 [task] TASK_CANCEL reason=cancel wp=1
+2026-11-13 17:16:26.269 t=1794561386.270 [mot] GOAL_CANCEL id=g1

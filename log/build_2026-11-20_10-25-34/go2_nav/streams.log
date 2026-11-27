@@ -1,0 +1,34 @@
+[0.017s] Invoking command in '/home/an/go2_v5/build/go2_nav': AMENT_PREFIX_PATH=/home/an/go2_v3/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v3/install/go2_msgs:/home/an/go2_v5/install/go2_nav:/home/an/go2_v5/install/go2_msgs:/home/an/go2_v5/install/go2_description:/home/an/go2_v5/install/go2_web:/home/an/go2_v5/install/go2_task:/home/an/go2_v5/install/go2_safe:/home/an/go2_v5/install/go2_per:/home/an/go2_v5/install/go2_mot:/home/an/go2_v5/install/go2_loc:/home/an/go2_v5/install/go2_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v3/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/an/go2_v5/build/go2_nav -- -j16 -l16
+[0.034s] CMake Error: The current CMakeCache.txt directory /home/an/go2_v5/build/go2_nav/CMakeCache.txt is different than the directory /home/an/go2_v3/build/go2_nav where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt
+[0.093s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[0.093s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[0.094s] [35m[1mConsolidate compiler generated dependencies of target mot_nav[0m
+[0.104s] [ 50%] Built target gtest_main
+[0.104s] [ 50%] Built target gtest
+[0.106s] [ 62%] [32mBuilding CXX object CMakeFiles/mot_nav.dir/src/mot_nav.cpp.o[0m
+[0.114s] [35m[1mConsolidate compiler generated dependencies of target test_nav_logic[0m
+[0.125s] [ 75%] [32mBuilding CXX object CMakeFiles/test_nav_logic.dir/test/test_nav_logic.cpp.o[0m
+[2.809s] /home/an/go2_v3/src/go2_nav/src/mot_nav.cpp: In member function ‘void MotNav::on_check(std::shared_ptr<go2_msgs::srv::NavCheck_Request_<std::allocator<void> > >, std::shared_ptr<go2_msgs::srv::NavCheck_Response_<std::allocator<void> > >)’:
+[2.809s] /home/an/go2_v3/src/go2_nav/src/mot_nav.cpp:683:10: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_off’
+[2.809s]   683 |     res->leg_path_off.push_back(0);
+[2.810s]       |          ^~~~~~~~~~~~
+[2.810s] /home/an/go2_v3/src/go2_nav/src/mot_nav.cpp:689:14: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_x’
+[2.810s]   689 |         res->leg_path_x.push_back(q.x);
+[2.810s]       |              ^~~~~~~~~~
+[2.810s] /home/an/go2_v3/src/go2_nav/src/mot_nav.cpp:690:14: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_y’
+[2.810s]   690 |         res->leg_path_y.push_back(q.y);
+[2.810s]       |              ^~~~~~~~~~
+[2.810s] /home/an/go2_v3/src/go2_nav/src/mot_nav.cpp:692:12: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_off’
+[2.810s]   692 |       res->leg_path_off.push_back(static_cast<uint32_t>(res->leg_path_x.size()));
+[2.811s]       |            ^~~~~~~~~~~~
+[2.811s] /home/an/go2_v3/src/go2_nav/src/mot_nav.cpp:692:62: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_x’
+[2.811s]   692 |      res->leg_path_off.push_back(static_cast<uint32_t>(res->leg_path_x.size()));
+[2.811s]       |                                                             ^~~~~~~~~~
+[2.811s] 
+[7.837s] gmake[2]: *** [CMakeFiles/mot_nav.dir/build.make:76: CMakeFiles/mot_nav.dir/src/mot_nav.cpp.o] Error 1
+[7.838s] gmake[1]: *** [CMakeFiles/Makefile2:157: CMakeFiles/mot_nav.dir/all] Error 2
+[7.838s] gmake[1]: *** Waiting for unfinished jobs....
+[8.005s] [ 87%] [32m[1mLinking CXX executable test_nav_logic[0m
+[8.104s] [ 87%] Built target test_nav_logic
+[8.105s] gmake: *** [Makefile:146: all] Error 2
+[8.108s] Invoked command in '/home/an/go2_v5/build/go2_nav' returned '2': AMENT_PREFIX_PATH=/home/an/go2_v3/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v3/install/go2_msgs:/home/an/go2_v5/install/go2_nav:/home/an/go2_v5/install/go2_msgs:/home/an/go2_v5/install/go2_description:/home/an/go2_v5/install/go2_web:/home/an/go2_v5/install/go2_task:/home/an/go2_v5/install/go2_safe:/home/an/go2_v5/install/go2_per:/home/an/go2_v5/install/go2_mot:/home/an/go2_v5/install/go2_loc:/home/an/go2_v5/install/go2_common:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v3/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/an/go2_v5/build/go2_nav -- -j16 -l16

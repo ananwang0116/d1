@@ -1,0 +1,54 @@
+[0.454s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'go2_msgs' is in: /home/an/go2_v3/install/go2_msgs
+	'go2_nav' is in: /home/an/go2_v3/install/go2_nav
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding go2_msgs go2_nav
+
+This may be promoted to an error in a future release of colcon-override-check.
+Starting >>> go2_msgs
+--- stderr: go2_msgs
+CMake Error at /opt/ros/humble/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:59 (message):
+  execute_process(/home/an/miniconda3/bin/python3 -m rosidl_adapter
+  --package-name go2_msgs --arguments-file
+  /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs/rosidl_adapter__arguments__go2_msgs.json
+  --output-dir
+  /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs/rosidl_adapter/go2_msgs
+  --output-file
+  /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs/rosidl_adapter/go2_msgs.idls)
+  returned error code 1:
+
+  Traceback (most recent call last):
+
+    File "<frozen runpy>", line 198, in _run_module_as_main
+    File "<frozen runpy>", line 88, in _run_code
+    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__main__.py", line 19, in <module>
+      sys.exit(main())
+               ~~~~^^
+    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/main.py", line 53, in main
+      abs_idl_file = convert_to_idl(
+          pathlib.Path(basepath), args.package_name,
+          pathlib.Path(relative_path), output_dir)
+    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__init__.py", line 18, in convert_to_idl
+      from rosidl_adapter.msg import convert_msg_to_idl
+    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/msg/__init__.py", line 16, in <module>
+      from rosidl_adapter.resource import expand_template
+    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 19, in <module>
+      import em
+
+  ModuleNotFoundError: No module named 'em'
+
+Call Stack (most recent call first):
+  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:130 (rosidl_adapt_interfaces)
+  CMakeLists.txt:9 (rosidl_generate_interfaces)
+
+
+---
+Failed   <<< go2_msgs [0.95s, exited with code 1]
+
+Summary: 0 packages finished [1.27s]
+  1 package failed: go2_msgs
+  1 package had stderr output: go2_msgs
+  1 package not processed

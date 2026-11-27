@@ -1,0 +1,22 @@
+{
+  "target": "/home/cat/ros2_ws/gonavi",
+  "board_serial": "c44b83a8ca3c5f4a",
+  "files_matched": 79,
+  "built_packages": [
+    "go2_per",
+    "go2_task",
+    "go2_web",
+    "go2_bringup"
+  ],
+  "build_seconds": 9.66,
+  "board_pytest": {
+    "passed": 176,
+    "skipped": 2
+  },
+  "followup_startup_tests": 7,
+  "realtime_entries_installed": true,
+  "web_url": "http://127.0.0.1:10086/",
+  "web_state": "idle",
+  "motion_enabled": false,
+  "real_realtime_or_motion_tested": false
+}

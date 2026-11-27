@@ -1,0 +1,33 @@
+[0.496s] Invoking command in '/home/an/go2_v5/src/go2_task': AMENT_PREFIX_PATH=/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_common:/home/an/go2_v5/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v5/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/build/go2_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/an/go2_v5/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v5/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/go2_task build --build-base /home/an/go2_v5/build/go2_task/build install --record /home/an/go2_v5/build/go2_task/install.log --install-scripts $base/lib/go2_task --single-version-externally-managed install_data
+[0.683s] running egg_info
+[0.684s] writing ../../build/go2_task/go2_task.egg-info/PKG-INFO
+[0.684s] writing dependency_links to ../../build/go2_task/go2_task.egg-info/dependency_links.txt
+[0.684s] writing entry points to ../../build/go2_task/go2_task.egg-info/entry_points.txt
+[0.684s] writing requirements to ../../build/go2_task/go2_task.egg-info/requires.txt
+[0.684s] writing top-level names to ../../build/go2_task/go2_task.egg-info/top_level.txt
+[0.685s] reading manifest file '../../build/go2_task/go2_task.egg-info/SOURCES.txt'
+[0.686s] writing manifest file '../../build/go2_task/go2_task.egg-info/SOURCES.txt'
+[0.686s] running build
+[0.686s] running build_py
+[0.686s] copying go2_task/task_logic.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[0.687s] copying go2_task/local_recovery.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[0.687s] copying go2_task/task_executor.py -> /home/an/go2_v5/build/go2_task/build/lib/go2_task
+[0.687s] running install
+[0.687s] running install_lib
+[0.688s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/task_logic.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[0.688s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/local_recovery.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[0.688s] copying /home/an/go2_v5/build/go2_task/build/lib/go2_task/task_executor.py -> /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task
+[0.689s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/task_logic.py to task_logic.cpython-310.pyc
+[0.690s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/local_recovery.py to local_recovery.cpython-310.pyc
+[0.693s] byte-compiling /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task/task_executor.py to task_executor.cpython-310.pyc
+[0.697s] running install_data
+[0.697s] running install_egg_info
+[0.700s] removing '/home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task-0.1.0-py3.10.egg-info' (and everything under it)
+[0.700s] Copying ../../build/go2_task/go2_task.egg-info to /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task-0.1.0-py3.10.egg-info
+[0.701s] running install_scripts
+[0.716s] Installing task_cli script to /home/an/go2_v5/install/go2_task/lib/go2_task
+[0.716s] Installing task_executor script to /home/an/go2_v5/install/go2_task/lib/go2_task
+[0.717s] Installing task_preflight script to /home/an/go2_v5/install/go2_task/lib/go2_task
+[0.717s] Installing task_realtime script to /home/an/go2_v5/install/go2_task/lib/go2_task
+[0.717s] writing list of installed files to '/home/an/go2_v5/build/go2_task/install.log'
+[0.741s] Invoked command in '/home/an/go2_v5/src/go2_task' returned '0': AMENT_PREFIX_PATH=/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_common:/home/an/go2_v5/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v5/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/build/go2_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/an/go2_v5/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v5/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/go2_task build --build-base /home/an/go2_v5/build/go2_task/build install --record /home/an/go2_v5/build/go2_task/install.log --install-scripts $base/lib/go2_task --single-version-externally-managed install_data

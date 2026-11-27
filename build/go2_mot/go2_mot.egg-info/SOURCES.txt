@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+config/README.md
+go2_mot/__init__.py
+go2_mot/mot_cmd_mux.py
+go2_mot/mot_recover.py
+go2_mot.egg-info/PKG-INFO
+go2_mot.egg-info/SOURCES.txt
+go2_mot.egg-info/dependency_links.txt
+go2_mot.egg-info/entry_points.txt
+go2_mot.egg-info/requires.txt
+go2_mot.egg-info/top_level.txt
+go2_mot.egg-info/zip-safe
+resource/go2_mot

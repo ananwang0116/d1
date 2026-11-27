@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+config/README.md
+go2_safe/__init__.py
+go2_safe/safe_gate.py
+go2_safe/safe_logic.py
+go2_safe.egg-info/PKG-INFO
+go2_safe.egg-info/SOURCES.txt
+go2_safe.egg-info/dependency_links.txt
+go2_safe.egg-info/entry_points.txt
+go2_safe.egg-info/requires.txt
+go2_safe.egg-info/top_level.txt
+go2_safe.egg-info/zip-safe
+resource/go2_safe

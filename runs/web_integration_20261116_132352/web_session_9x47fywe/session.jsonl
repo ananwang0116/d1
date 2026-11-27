@@ -1,0 +1,6 @@
+{"event": "PREPARE_BEGIN", "monotonic": 17123.369496759, "run": "/home/robot/wganavi/runs/web_session_9x47fywe"}
+{"event": "VENDOR_STOPPED", "monotonic": 17124.746137461, "components": ["orchestrator", "tracker", "bridge:177464", "motion_service"]}
+{"event": "WEB_START", "monotonic": 17124.754013819, "pid": 1148021}
+{"event": "SESSION_ERROR", "monotonic": 17134.876288636, "reason": "工作进程提前退出：1"}
+{"event": "WEB_EXIT", "monotonic": 17134.876857548, "pid": 1148021, "code": 1}
+{"event": "SESSION_END", "monotonic": 17134.958973251, "failed": true, "vendor_components_stopped": ["orchestrator", "tracker", "bridge:177464", "motion_service"], "vendor_auto_restart": false}

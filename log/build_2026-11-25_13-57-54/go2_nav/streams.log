@@ -1,0 +1,30 @@
+[0.010s] Invoking command in '/home/an/go2_v5/build/go2_nav': AMENT_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v5/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/an/go2_v5/build/go2_nav -- -j16 -l16
+[0.046s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[0.047s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[0.047s] [35m[1mConsolidate compiler generated dependencies of target mot_nav[0m
+[0.059s] [ 50%] Built target gtest_main
+[0.059s] [ 50%] Built target gtest
+[0.063s] [ 62%] [32mBuilding CXX object CMakeFiles/mot_nav.dir/src/mot_nav.cpp.o[0m
+[0.068s] [35m[1mConsolidate compiler generated dependencies of target test_nav_logic[0m
+[0.080s] [ 87%] Built target test_nav_logic
+[2.757s] /home/an/go2_v5/src/go2_nav/src/mot_nav.cpp: In member function ‘void MotNav::on_check(std::shared_ptr<go2_msgs::srv::NavCheck_Request_<std::allocator<void> > >, std::shared_ptr<go2_msgs::srv::NavCheck_Response_<std::allocator<void> > >)’:
+[2.757s] /home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:814:10: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_off’
+[2.757s]   814 |     res->leg_path_off.push_back(0);
+[2.757s]       |          ^~~~~~~~~~~~
+[2.757s] /home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:820:14: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_x’
+[2.757s]   820 |         res->leg_path_x.push_back(q.x);
+[2.757s]       |              ^~~~~~~~~~
+[2.757s] /home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:821:14: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_y’
+[2.758s]   821 |         res->leg_path_y.push_back(q.y);
+[2.758s]       |              ^~~~~~~~~~
+[2.758s] /home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:823:12: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_off’
+[2.758s]   823 |       res->leg_path_off.push_back(static_cast<uint32_t>(res->leg_path_x.size()));
+[2.758s]       |            ^~~~~~~~~~~~
+[2.758s] /home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:823:62: error: ‘using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’ {aka ‘struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >’} has no member named ‘leg_path_x’
+[2.758s]   823 |      res->leg_path_off.push_back(static_cast<uint32_t>(res->leg_path_x.size()));
+[2.758s]       |                                                             ^~~~~~~~~~
+[2.758s] 
+[7.930s] gmake[2]: *** [CMakeFiles/mot_nav.dir/build.make:76: CMakeFiles/mot_nav.dir/src/mot_nav.cpp.o] Error 1
+[7.930s] gmake[1]: *** [CMakeFiles/Makefile2:157: CMakeFiles/mot_nav.dir/all] Error 2
+[7.930s] gmake: *** [Makefile:146: all] Error 2
+[7.932s] Invoked command in '/home/an/go2_v5/build/go2_nav' returned '2': AMENT_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/an/go2_v5/install/go2_msgs:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/an/go2_v5/install/go2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/an/go2_v5/install/go2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/an/go2_v5/build/go2_nav -- -j16 -l16

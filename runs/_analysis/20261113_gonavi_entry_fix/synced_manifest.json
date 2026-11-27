@@ -1,0 +1,11 @@
+{
+  "tools/board_up.sh": "47a9e34e5eb2edb9418c1f1248d6ab433ccb674cecba597ee177cb83881c7891",
+  "tools/board_prepare.sh": "7b89532355d4cc68ebe571bb37863cc6ffa440650ac502ac14027c7ad66763ff",
+  "tools/board_lio_start.sh": "9a7d73537612d042e1b07d333f1d54b79c51c78ba0eaf3e13e0a2fc461276250",
+  "tools/board_lio_stop.sh": "9048b7e5cd6acf12ac28bd683f40c672f8b1cc86b36be86fcec12d3674fc53b0",
+  "tools/board_verify.sh": "a19bd48525e221d495d216e6a09b9dbbd011562a24de5cad73c238fe386accb4",
+  "tools/push_dog_dds.sh": "3acf6b3a1de1fe44d6ac66b68d6838f358d8a855743185f5a90a738368f6eb2f",
+  "go2_env_board.sh": "cf8988e7fa1db28dbdd8f58deee2371999ed065a74df5eaa5886c1af944e88c6",
+  "tools/tests/test_board_startup.py": "64b06cc1300b920c9ecc708feca866665ce83cc15ce6ae43adfcc8e3697c5d1c",
+  "tools/README.md": "7cb9f05f8cbc0c85a71d467e053d4546a8385cd7610f73fc5a7086fc745756f6"
+}

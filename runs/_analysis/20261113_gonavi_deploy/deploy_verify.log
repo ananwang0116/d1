@@ -1,0 +1,40 @@
+== 1 folders
+PASS  board_deps/wheels exists
+PASS  board_deps/debs exists
+PASS  board_deps/cdds_home exists
+PASS  board_deps/pylibs_arm64 exists
+PASS  board_deps/dog_dds exists
+PASS  dog_dds is mode 700 (credentials)
+PASS  dog_dds has the DDS config
+PASS  cdds_home links resolve
+== 2 environment
+PASS  GO2_DDS_CONFIG points into board_deps/dog_dds
+PASS  PYTHONPATH has board_deps/pylibs_arm64
+PASS  ROS_DOMAIN_ID=24, rmw_fastrtps_cpp
+== 3 python imports
+PASS  cyclonedds
+PASS  unitree_sdk2py
+PASS  numpy
+PASS  go2_dev (dev_bridge, lowstate_reader, lowstate_link, proc_stats)
+PASS  go2_web.web_server, go2_bringup.run_dir
+PASS  dds_config builds the dog's config for eth1
+== 4 launch start-up check (no node is started)
+CHECK OK   python: /usr/bin/python3
+CHECK OK   overlay: no old workspace sourced
+CHECK OK   ros_env: ROS_DOMAIN_ID=24 RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+CHECK OK   network: eth1 carrier=1, route to 192.168.123.161: 192.168.123.161 dev eth1 src 192.168.123.18 uid 1000
+CHECK OK   processes: no robot stack running (go2_v2 or old workspaces)
+CHECK OK   lock: /home/cat/ros2_ws/gonavi/runs/.go2.lock free
+CHECK OK   geometry: /home/cat/ros2_ws/gonavi/install/go2_bringup/share/go2_bringup/config/geometry.yaml: nesting holds
+CHECK FAIL map: /home/cat/ros2_ws/gonavi/maps/my_map_merged: missing /home/cat/ros2_ws/gonavi/maps/my_map_merged/map.yaml, /home/cat/ros2_ws/gonavi/maps/my_map_merged/map.pgm
+CHECK OK   disk: 17.6 GB free (need 5.0)
+CHECK OK   bag_budget: runs/ uses 0.0 GB of 10.0 GB (nothing is deleted automatically)
+CHECK FAIL failed=1 (mode:=check starts nothing)
+FAIL  start-up check reports 1 failure(s) (see above)
+== 5 unit tests
+........................................................................ [ 69%]
+..............s.................                                         [100%]
+103 passed, 1 skipped in 5.33s
+PASS  unit tests
+
+1 CHECK(S) FAILED

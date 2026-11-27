@@ -1,0 +1,89 @@
+[0.000000] (-) TimerEvent: {}
+[0.000596] (-) JobUnselected: {'identifier': 'go2_bringup'}
+[0.000625] (-) JobUnselected: {'identifier': 'go2_common'}
+[0.000640] (-) JobUnselected: {'identifier': 'go2_description'}
+[0.000655] (-) JobUnselected: {'identifier': 'go2_dev'}
+[0.000668] (-) JobUnselected: {'identifier': 'go2_loc'}
+[0.000682] (-) JobUnselected: {'identifier': 'go2_mot'}
+[0.000695] (-) JobUnselected: {'identifier': 'go2_per'}
+[0.000709] (-) JobUnselected: {'identifier': 'go2_safe'}
+[0.000722] (-) JobUnselected: {'identifier': 'go2_task'}
+[0.000734] (-) JobUnselected: {'identifier': 'go2_web'}
+[0.000747] (-) JobUnselected: {'identifier': 'legkilo'}
+[0.000761] (-) JobUnselected: {'identifier': 'livox_ros_driver2'}
+[0.000774] (-) JobUnselected: {'identifier': 'unitree_legged_msgs'}
+[0.000789] (go2_msgs) JobQueued: {'identifier': 'go2_msgs', 'dependencies': OrderedDict()}
+[0.000806] (go2_nav) JobQueued: {'identifier': 'go2_nav', 'dependencies': OrderedDict([('go2_msgs', '/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs')])}
+[0.000824] (go2_msgs) JobStarted: {'identifier': 'go2_msgs'}
+[0.008843] (go2_msgs) JobProgress: {'identifier': 'go2_msgs', 'progress': 'cmake'}
+[0.009224] (go2_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/an/go2_v3/src/go2_msgs', '-DCMAKE_INSTALL_PREFIX=/home/an/go2_v3/runs/_analysis/realtime_port/install/go2_msgs'], 'cwd': '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs', 'env': OrderedDict([('CODEX_TECTONIC_PATH', '/usr/lib/chatgpt/resources/tectonic/tectonic'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE', '1'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'an'), ('LC_TIME', 'en_US.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'Codex Desktop'), ('CODEX_SHELL', '1'), ('XDG_SESSION_TYPE', 'x11'), ('LOG_FORMAT', 'json'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/an/go2_v3/install/unitree_legged_msgs/lib:/home/an/go2_v3/install/livox_ros_driver2/lib:/home/an/go2_v3/install/go2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('CODEX_CLI_PATH', '/usr/lib/chatgpt/resources/codex'), ('HOME', '/home/an'), ('CHROME_DESKTOP', 'chatgpt.desktop'), ('CONDA_SHLVL', '1'), ('DISABLE_AUTO_UPDATE', 'true'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/chatgpt.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('PAGER', 'cat'), ('LC_MONETARY', 'en_US.UTF-8'), ('MANAGERPID', '975'), ('CODEX_APP_TOOLS_PIPE_PATH', '/tmp/codex-browser-use/ff11542a-0da9-4ee8-82d7-2c0dcad0bfbd.sock'), ('LC_CTYPE', 'C.UTF-8'), ('MAKEFLAGS', '-j2'), ('SYSTEMD_EXEC_PID', '1286'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('_CE_M', ''), ('_CONDA_ROOT', '/home/an/miniconda3'), ('CODEX_MCP_NODE_PATH', '/usr/lib/chatgpt/resources/cua_node/bin/node'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8180'), ('COLCON_PREFIX_PATH', '/home/an/go2_v3/install'), ('CODEX_PERMISSION_PROFILE', ':danger-full-access'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('ZSH_TMUX_AUTOSTARTED', 'true'), ('LOGNAME', 'an'), ('JOURNAL_STREAM', '8:2670'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS', '1'), ('RUST_LOG', 'warn'), ('USERNAME', 'an'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/an/.local/bin:/home/an/.codex/tmp/arg0/codex-arg000DTjp:/home/an/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/home/an/.local/bin:/home/an/miniconda3/bin:/home/an/miniconda3/condabin:/opt/ros/humble/bin:/home/an/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/an/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/usr/lib/chatgpt/resources'), ('SESSION_MANAGER', 'local/u:@/tmp/.ICE-unix/1259,unix/u:/tmp/.ICE-unix/1259'), ('CODEX_VERSION', '0.162.0-alpha.17.2'), ('CODEX_SESSION_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('INVOCATION_ID', '235f03ebdc54426e88a2fc1189df900a'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('BROWSER_USE_ACCESS_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '77'), ('AMENT_PREFIX_PATH', '/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/an/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('CODEX_THREAD_ID', '01a1d3cd-5bbb-76c3-aa84-fd6953b93a33'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY', 'MCowBQYDK2VwAyEAxBva8MSEPk7tINBu0gM4kq0X+1rtEaNeZQkgeZq+ZS8='), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('ZSH_TMUX_AUTOSTART', 'false'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/an/go2_v3/build/go2_bringup:/home/an/go2_v3/install/go2_bringup/lib/python3.10/site-packages:/home/an/go2_v3/install/unitree_legged_msgs/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_dev:/home/an/go2_v3/install/go2_dev/lib/python3.10/site-packages:/home/an/go2_v3/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/an/go2_v3/build/go2_web:/home/an/go2_v3/install/go2_web/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_task:/home/an/go2_v3/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_safe:/home/an/go2_v3/install/go2_safe/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_mot:/home/an/go2_v3/install/go2_mot/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_loc:/home/an/go2_v3/install/go2_loc/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('CONDA_PREFIX', '/home/an/miniconda3'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/an/go2_v3/install/legkilo:/home/an/go2_v3/install/unitree_legged_msgs:/home/an/go2_v3/install/livox_ros_driver2:/home/an/go2_v3/install/go2_nav:/home/an/go2_v3/install/go2_msgs:/home/an/go2_v3/install/go2_description:/home/an/go2_v3/install/go2_bringup:/home/an/go2_v3/install/go2_dev:/home/an/go2_v3/install/go2_web:/home/an/go2_v3/install/go2_task:/home/an/go2_v3/install/go2_safe:/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_mot:/home/an/go2_v3/install/go2_loc:/home/an/go2_v3/install/go2_common:/opt/ros/humble')]), 'shell': False}
+[0.057229] (go2_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 12.3.0\n'}
+[0.099795] (-) TimerEvent: {}
+[0.103399] (go2_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 12.3.0\n'}
+[0.109520] (go2_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.170155] (go2_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.175313] (go2_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.175493] (go2_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.175733] (go2_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.177859] (go2_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199898] (-) TimerEvent: {}
+[0.248714] (go2_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.253820] (go2_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.254010] (go2_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.254325] (go2_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.258338] (go2_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300010] (-) TimerEvent: {}
+[0.400189] (-) TimerEvent: {}
+[0.500392] (-) TimerEvent: {}
+[0.574195] (go2_msgs) StdoutLine: {'line': b'-- Found Python3: /home/an/miniconda3/bin/python3 (found version "3.13.12") found components: Interpreter \n'}
+[0.600496] (-) TimerEvent: {}
+[0.689540] (go2_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.694604] (go2_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.700584] (-) TimerEvent: {}
+[0.704820] (go2_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.752514] (go2_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.795522] (go2_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[0.800687] (-) TimerEvent: {}
+[0.820878] (go2_msgs) StdoutLine: {'line': b'-- Found diagnostic_msgs: 4.9.2 (/opt/ros/humble/share/diagnostic_msgs/cmake)\n'}
+[0.900807] (-) TimerEvent: {}
+[0.923142] (go2_msgs) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:59 (message):\n'}
+[0.923434] (go2_msgs) StderrLine: {'line': b'  execute_process(/home/an/miniconda3/bin/python3 -m rosidl_adapter\n'}
+[0.923510] (go2_msgs) StderrLine: {'line': b'  --package-name go2_msgs --arguments-file\n'}
+[0.923561] (go2_msgs) StderrLine: {'line': b'  /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs/rosidl_adapter__arguments__go2_msgs.json\n'}
+[0.923609] (go2_msgs) StderrLine: {'line': b'  --output-dir\n'}
+[0.923654] (go2_msgs) StderrLine: {'line': b'  /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs/rosidl_adapter/go2_msgs\n'}
+[0.923699] (go2_msgs) StderrLine: {'line': b'  --output-file\n'}
+[0.923741] (go2_msgs) StderrLine: {'line': b'  /home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs/rosidl_adapter/go2_msgs.idls)\n'}
+[0.923783] (go2_msgs) StderrLine: {'line': b'  returned error code 1:\n'}
+[0.923825] (go2_msgs) StderrLine: {'line': b'\n'}
+[0.923868] (go2_msgs) StderrLine: {'line': b'  Traceback (most recent call last):\n'}
+[0.923910] (go2_msgs) StderrLine: {'line': b'\n'}
+[0.923955] (go2_msgs) StderrLine: {'line': b'    File "<frozen runpy>", line 198, in _run_module_as_main\n'}
+[0.923999] (go2_msgs) StderrLine: {'line': b'    File "<frozen runpy>", line 88, in _run_code\n'}
+[0.924048] (go2_msgs) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__main__.py", line 19, in <module>\n'}
+[0.924092] (go2_msgs) StderrLine: {'line': b'      sys.exit(main())\n'}
+[0.924134] (go2_msgs) StderrLine: {'line': b'               ~~~~^^\n'}
+[0.924175] (go2_msgs) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/main.py", line 53, in main\n'}
+[0.924217] (go2_msgs) StderrLine: {'line': b'      abs_idl_file = convert_to_idl(\n'}
+[0.924258] (go2_msgs) StderrLine: {'line': b'          pathlib.Path(basepath), args.package_name,\n'}
+[0.924299] (go2_msgs) StderrLine: {'line': b'          pathlib.Path(relative_path), output_dir)\n'}
+[0.924340] (go2_msgs) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/__init__.py", line 18, in convert_to_idl\n'}
+[0.924407] (go2_msgs) StderrLine: {'line': b'      from rosidl_adapter.msg import convert_msg_to_idl\n'}
+[0.924452] (go2_msgs) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/msg/__init__.py", line 16, in <module>\n'}
+[0.924495] (go2_msgs) StderrLine: {'line': b'      from rosidl_adapter.resource import expand_template\n'}
+[0.924538] (go2_msgs) StderrLine: {'line': b'    File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_adapter/resource/__init__.py", line 19, in <module>\n'}
+[0.924580] (go2_msgs) StderrLine: {'line': b'      import em\n'}
+[0.924621] (go2_msgs) StderrLine: {'line': b'\n'}
+[0.924661] (go2_msgs) StderrLine: {'line': b"  ModuleNotFoundError: No module named 'em'\n"}
+[0.924706] (go2_msgs) StderrLine: {'line': b'\n'}
+[0.924746] (go2_msgs) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.924785] (go2_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:130 (rosidl_adapt_interfaces)\n'}
+[0.924837] (go2_msgs) StderrLine: {'line': b'  CMakeLists.txt:9 (rosidl_generate_interfaces)\n'}
+[0.924884] (go2_msgs) StderrLine: {'line': b'\n'}
+[0.924927] (go2_msgs) StderrLine: {'line': b'\n'}
+[0.924970] (go2_msgs) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.925026] (go2_msgs) StdoutLine: {'line': b'See also "/home/an/go2_v3/runs/_analysis/realtime_port/build/go2_msgs/CMakeFiles/CMakeOutput.log".\n'}
+[0.929672] (go2_msgs) CommandEnded: {'returncode': 1}
+[0.947144] (go2_msgs) JobEnded: {'identifier': 'go2_msgs', 'rc': 1}
+[0.957480] (go2_nav) JobSkipped: {'identifier': 'go2_nav'}
+[0.957518] (-) EventReactorShutdown: {}

@@ -1,0 +1,32 @@
+== 1 folders
+FAIL  board_deps/wheels exists
+FAIL  board_deps/debs exists
+FAIL  board_deps/cdds_home exists
+FAIL  board_deps/pylibs_arm64 exists
+FAIL  board_deps/dog_dds exists
+FAIL  dog_dds is mode 700 (credentials)
+FAIL  dog_dds has the DDS config
+PASS  old places are gone (ros2_ws/dog_dds, pylibs_arm64, wheels, debs, cdds_home)
+FAIL  cdds_home links resolve
+== 2 environment
+FAIL  GO2_DDS_CONFIG points into board_deps/dog_dds
+FAIL  PYTHONPATH has board_deps/pylibs_arm64
+FAIL  ROS_DOMAIN_ID=24, rmw_fastrtps_cpp
+== 3 python imports
+PASS  cyclonedds
+PASS  unitree_sdk2py
+PASS  numpy
+PASS  go2_dev (dev_bridge, lowstate_reader, lowstate_link, proc_stats)
+PASS  go2_web.web_server, go2_bringup.run_dir
+PASS  dds_config builds the dog's config for eth1
+== 4 launch start-up check (no node is started)
+FAIL  launch check exited with status 19
+
+PASS  start-up check has no real failure (map used: none)
+== 5 unit tests
+PYTEST_EXPECTED_FAILURE
+FAIL  unit tests (see pytest output above)
+
+13 CHECK(S) FAILED
+
+exit=13

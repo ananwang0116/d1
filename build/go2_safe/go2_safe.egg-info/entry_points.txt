@@ -1,0 +1,3 @@
+[console_scripts]
+safe_gate = go2_safe.safe_gate:main
+

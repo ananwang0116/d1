@@ -1,0 +1,10 @@
+{
+  "owned_remaining": [],
+  "preview_port_18088_closed": true,
+  "python": "230 passed, 2 skipped",
+  "cpp": "43 passed",
+  "hardware_connected": false,
+  "deployed_to_board": false,
+  "verification": "domain77 synthetic scans/pose/TF with real ROS core, web HTTP and original planner/task chain",
+  "source_files": 77
+}

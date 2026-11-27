@@ -1,0 +1,7 @@
+[2m2026-11-16T05:37:03.360567Z[0m [33m WARN[0m net-0 ThreadId(02) [2mzenoh::net::runtime::orchestrator[0m[2m:[0m Unable to connect to any locator of scouted peer fc4917a650f048378f178d134d7c773: [tcp/127.0.0.1:33085]
+[2m2026-11-16T05:37:03.361706Z[0m [33m WARN[0m net-0 ThreadId(02) [2mzenoh::net::runtime::orchestrator[0m[2m:[0m Unable to connect to any locator of scouted peer 41bb90bbf03e8e72571e74095805e4c7: [tcp/127.0.0.1:40093]
+[2m2026-11-16T05:37:03.843492Z[0m [33m WARN[0m ThreadId(12) [2mzenoh::net::runtime::orchestrator[0m[2m:[0m Scouting delay elapsed before start conditions are met.
+[INFO] [1794807424.723084305] [dev_bridge]: SDK initial state: source=2 hw_estop=1 sw_estop=1 sport=3 head=1 speed=1 motion=7
+[ERROR] [1794807428.752191304] [dev_bridge]: ownership/e-stop/general-mode/head direction not confirmed
+[ERROR] [1794807432.767044419] [dev_bridge]: Release ACK/state not confirmed; external ownership check required
+[ros2run]: Process exited with failure 1

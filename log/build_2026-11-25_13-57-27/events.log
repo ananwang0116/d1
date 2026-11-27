@@ -1,0 +1,262 @@
+[0.000000] (-) TimerEvent: {}
+[0.000211] (-) JobUnselected: {'identifier': 'go2_bringup'}
+[0.000236] (-) JobUnselected: {'identifier': 'go2_common'}
+[0.000254] (-) JobUnselected: {'identifier': 'go2_description'}
+[0.000269] (-) JobUnselected: {'identifier': 'go2_dev'}
+[0.000282] (-) JobUnselected: {'identifier': 'go2_loc'}
+[0.000298] (-) JobUnselected: {'identifier': 'go2_mot'}
+[0.000312] (-) JobUnselected: {'identifier': 'go2_msgs'}
+[0.000326] (-) JobUnselected: {'identifier': 'go2_per'}
+[0.000341] (-) JobUnselected: {'identifier': 'go2_safe'}
+[0.000354] (-) JobUnselected: {'identifier': 'go2_web'}
+[0.000367] (-) JobUnselected: {'identifier': 'legkilo'}
+[0.000383] (-) JobUnselected: {'identifier': 'wganavi_sdk'}
+[0.000400] (go2_nav) JobQueued: {'identifier': 'go2_nav', 'dependencies': OrderedDict([('go2_msgs', '/home/an/go2_v5/install/go2_msgs')])}
+[0.000420] (go2_task) JobQueued: {'identifier': 'go2_task', 'dependencies': OrderedDict([('go2_msgs', '/home/an/go2_v5/install/go2_msgs'), ('go2_common', '/home/an/go2_v5/install/go2_common'), ('go2_per', '/home/an/go2_v5/install/go2_per')])}
+[0.000438] (go2_nav) JobStarted: {'identifier': 'go2_nav'}
+[0.005909] (go2_task) JobStarted: {'identifier': 'go2_task'}
+[0.011298] (go2_nav) JobProgress: {'identifier': 'go2_nav', 'progress': 'cmake'}
+[0.011926] (go2_nav) Command: {'cmd': ['/usr/bin/cmake', '/home/an/go2_v5/src/go2_nav', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DCMAKE_INSTALL_PREFIX=/home/an/go2_v5/install/go2_nav'], 'cwd': '/home/an/go2_v5/build/go2_nav', 'env': OrderedDict([('JJ_PAGER', 'cat'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CHROME_DEVTOOLS_MCP_JS', '/home/an/antigravity/resources/app.asar.unpacked/node_modules/chrome-devtools-mcp/build/src/bin/chrome-devtools-mcp.js'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('LANGUAGE', 'en_US:en'), ('USER', 'an'), ('ANTIGRAVITY_SOURCE_METADATA', '{"tool":{"conversationId":"a246d590-050e-4f80-a4d4-f0cc53a278e8","stepIndex":148,"toolCall":{"id":"call_11296875949066288004","name":"run_command","argumentsJson":"{\\"CommandLine\\":\\"export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\\\\nsource /opt/ros/humble/setup.bash \\\\u0026\\\\u0026 colcon build --packages-select go2_nav go2_task --cmake-args -DPython3_EXECUTABLE=/usr/bin/python3 \\\\u0026\\\\u0026 /home/an/go2_v5/build/go2_nav/test_nav_logic \\\\u0026\\\\u0026 source /home/an/go2_v5/install/setup.bash \\\\u0026\\\\u0026 PYTHONPATH=/home/an/go2_v5/src/go2_task:/home/an/go2_v5/src/go2_task/test:$PYTHONPATH /usr/bin/python3 -m pytest -q /home/an/go2_v5/src/go2_task/test\\",\\"NotificationTimeoutSeconds\\":60,\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Build go2_nav and go2_task with system Python and run all tests\\"}"}}}'), ('LC_TIME', 'en_US.UTF-8'), ('GIT_EDITOR', 'false'), ('XDG_SESSION_TYPE', 'x11'), ('ANTIGRAVITY_AGENTAPI_EXE', '/home/an/antigravity/resources/bin/language_server'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/an/go2_v3/install/go2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/an'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('CONDA_SHLVL', '1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/an/.local/share/applications/antigravity.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'en_US.UTF-8'), ('JJ_EDITOR', 'false'), ('MANAGERPID', '974'), ('SYSTEMD_EXEC_PID', '1287'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/an/miniconda3'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6158'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'an'), ('CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS', '1'), ('JOURNAL_STREAM', '8:14760'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'an'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('ANTIGRAVITY_APP_DATA_DIR', '/home/an/.gemini/antigravity'), ('WINDOWPATH', '2'), ('ANTIGRAVITY_LS_VERSION', 'hub-2.35.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('SESSION_MANAGER', 'local/u:@/tmp/.ICE-unix/1260,unix/u:/tmp/.ICE-unix/1260'), ('CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS', '1'), ('INVOCATION_ID', '48316d5c39f2412294f549e1770f7e22'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('ANTIGRAVITY_CONVERSATION_ID', 'a246d590-050e-4f80-a4d4-f0cc53a278e8'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/an/go2_v3/install/go2_msgs:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/an/miniconda3/bin/python'), ('ANTIGRAVITY_PROJECT_ID', 'd2f2260c-06e8-4908-954d-d36c28398a2d'), ('SHELL', '/bin/bash'), ('ANTIGRAVITY_LS_ADDRESS', 'localhost:46541'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP', '1'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('ANTIGRAVITY_TRAJECTORY_ID', '892c1565-b593-41ff-a4bd-1f07ebd1bc53'), ('PWD', '/home/an/go2_v5/build/go2_nav'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('HGEDITOR', 'false'), ('PYTHONPATH', '/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('CONDA_PREFIX', '/home/an/miniconda3'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('ANTIGRAVITY_CSRF_TOKEN', '0ddc0843-301d-4458-83e8-e36f14b108b4'), ('CHROME_DEVTOOLS_MCP_NO_CONFIG_DISCOVERY', '1'), ('CMAKE_PREFIX_PATH', '/home/an/go2_v3/install/go2_msgs:/opt/ros/humble')]), 'shell': False}
+[0.024666] (go2_nav) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099301] (-) TimerEvent: {}
+[0.142050] (go2_nav) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.199424] (-) TimerEvent: {}
+[0.205559] (go2_nav) StdoutLine: {'line': b'-- Found rclcpp: 16.0.23 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.234041] (go2_nav) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.235923] (go2_nav) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.240737] (go2_nav) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.248450] (go2_nav) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.257661] (go2_nav) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.282036] (go2_nav) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.283099] (go2_nav) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.11 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.299535] (-) TimerEvent: {}
+[0.375724] (go2_nav) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.399655] (-) TimerEvent: {}
+[0.415637] (go2_nav) StdoutLine: {'line': b'-- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)\n'}
+[0.427558] (go2_nav) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[0.487676] (go2_nav) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.499767] (-) TimerEvent: {}
+[0.500333] (go2_nav) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.512746] (go2_nav) StdoutLine: {'line': b'-- Found diagnostic_msgs: 4.9.2 (/opt/ros/humble/share/diagnostic_msgs/cmake)\n'}
+[0.518118] (go2_task) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/go2_task', 'build', '--build-base', '/home/an/go2_v5/build/go2_task/build', 'install', '--record', '/home/an/go2_v5/build/go2_task/install.log', '--install-scripts', '$base/lib/go2_task', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/an/go2_v5/src/go2_task', 'env': OrderedDict([('JJ_PAGER', 'cat'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CHROME_DEVTOOLS_MCP_JS', '/home/an/antigravity/resources/app.asar.unpacked/node_modules/chrome-devtools-mcp/build/src/bin/chrome-devtools-mcp.js'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('LANGUAGE', 'en_US:en'), ('USER', 'an'), ('ANTIGRAVITY_SOURCE_METADATA', '{"tool":{"conversationId":"a246d590-050e-4f80-a4d4-f0cc53a278e8","stepIndex":148,"toolCall":{"id":"call_11296875949066288004","name":"run_command","argumentsJson":"{\\"CommandLine\\":\\"export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\\\\nsource /opt/ros/humble/setup.bash \\\\u0026\\\\u0026 colcon build --packages-select go2_nav go2_task --cmake-args -DPython3_EXECUTABLE=/usr/bin/python3 \\\\u0026\\\\u0026 /home/an/go2_v5/build/go2_nav/test_nav_logic \\\\u0026\\\\u0026 source /home/an/go2_v5/install/setup.bash \\\\u0026\\\\u0026 PYTHONPATH=/home/an/go2_v5/src/go2_task:/home/an/go2_v5/src/go2_task/test:$PYTHONPATH /usr/bin/python3 -m pytest -q /home/an/go2_v5/src/go2_task/test\\",\\"NotificationTimeoutSeconds\\":60,\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Build go2_nav and go2_task with system Python and run all tests\\"}"}}}'), ('LC_TIME', 'en_US.UTF-8'), ('GIT_EDITOR', 'false'), ('XDG_SESSION_TYPE', 'x11'), ('ANTIGRAVITY_AGENTAPI_EXE', '/home/an/antigravity/resources/bin/language_server'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/an/go2_v3/install/go2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/an'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('CONDA_SHLVL', '1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/an/.local/share/applications/antigravity.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'en_US.UTF-8'), ('JJ_EDITOR', 'false'), ('MANAGERPID', '974'), ('SYSTEMD_EXEC_PID', '1287'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/an/miniconda3'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6158'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'an'), ('CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS', '1'), ('JOURNAL_STREAM', '8:14760'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'an'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('ANTIGRAVITY_APP_DATA_DIR', '/home/an/.gemini/antigravity'), ('WINDOWPATH', '2'), ('ANTIGRAVITY_LS_VERSION', 'hub-2.35.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('SESSION_MANAGER', 'local/u:@/tmp/.ICE-unix/1260,unix/u:/tmp/.ICE-unix/1260'), ('CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS', '1'), ('INVOCATION_ID', '48316d5c39f2412294f549e1770f7e22'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('ANTIGRAVITY_CONVERSATION_ID', 'a246d590-050e-4f80-a4d4-f0cc53a278e8'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/an/go2_v3/install/go2_per:/home/an/go2_v3/install/go2_common:/home/an/go2_v3/install/go2_msgs:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/an/miniconda3/bin/python'), ('ANTIGRAVITY_PROJECT_ID', 'd2f2260c-06e8-4908-954d-d36c28398a2d'), ('SHELL', '/bin/bash'), ('ANTIGRAVITY_LS_ADDRESS', 'localhost:46541'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP', '1'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('ANTIGRAVITY_TRAJECTORY_ID', '892c1565-b593-41ff-a4bd-1f07ebd1bc53'), ('PWD', '/home/an/go2_v5/build/go2_task'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('HGEDITOR', 'false'), ('PYTHONPATH', '/home/an/go2_v5/build/go2_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/an/go2_v5/install/go2_task/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_per:/home/an/go2_v3/install/go2_per/lib/python3.10/site-packages:/home/an/go2_v3/build/go2_common:/home/an/go2_v3/install/go2_common/lib/python3.10/site-packages:/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('CONDA_PREFIX', '/home/an/miniconda3'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('ANTIGRAVITY_CSRF_TOKEN', '0ddc0843-301d-4458-83e8-e36f14b108b4'), ('CHROME_DEVTOOLS_MCP_NO_CONFIG_DISCOVERY', '1'), ('CMAKE_PREFIX_PATH', '/home/an/go2_v3/install/go2_msgs')]), 'shell': False}
+[0.523167] (go2_nav) StdoutLine: {'line': b'-- Found go2_msgs: 0.1.0 (/home/an/go2_v3/install/go2_msgs/share/go2_msgs/cmake)\n'}
+[0.536949] (go2_nav) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.15 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[0.537413] (go2_nav) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[0.595359] (go2_nav) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.599873] (-) TimerEvent: {}
+[0.611632] (go2_nav) StdoutLine: {'line': b'-- Generating done\n'}
+[0.616290] (go2_nav) StdoutLine: {'line': b'-- Build files have been written to: /home/an/go2_v5/build/go2_nav\n'}
+[0.624029] (go2_nav) CommandEnded: {'returncode': 0}
+[0.624611] (go2_nav) JobProgress: {'identifier': 'go2_nav', 'progress': 'build'}
+[0.625916] (go2_nav) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/an/go2_v5/build/go2_nav', '--', '-j16', '-l16'], 'cwd': '/home/an/go2_v5/build/go2_nav', 'env': OrderedDict([('JJ_PAGER', 'cat'), ('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CHROME_DEVTOOLS_MCP_JS', '/home/an/antigravity/resources/app.asar.unpacked/node_modules/chrome-devtools-mcp/build/src/bin/chrome-devtools-mcp.js'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('LANGUAGE', 'en_US:en'), ('USER', 'an'), ('ANTIGRAVITY_SOURCE_METADATA', '{"tool":{"conversationId":"a246d590-050e-4f80-a4d4-f0cc53a278e8","stepIndex":148,"toolCall":{"id":"call_11296875949066288004","name":"run_command","argumentsJson":"{\\"CommandLine\\":\\"export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\\\\nsource /opt/ros/humble/setup.bash \\\\u0026\\\\u0026 colcon build --packages-select go2_nav go2_task --cmake-args -DPython3_EXECUTABLE=/usr/bin/python3 \\\\u0026\\\\u0026 /home/an/go2_v5/build/go2_nav/test_nav_logic \\\\u0026\\\\u0026 source /home/an/go2_v5/install/setup.bash \\\\u0026\\\\u0026 PYTHONPATH=/home/an/go2_v5/src/go2_task:/home/an/go2_v5/src/go2_task/test:$PYTHONPATH /usr/bin/python3 -m pytest -q /home/an/go2_v5/src/go2_task/test\\",\\"NotificationTimeoutSeconds\\":60,\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Build go2_nav and go2_task with system Python and run all tests\\"}"}}}'), ('LC_TIME', 'en_US.UTF-8'), ('GIT_EDITOR', 'false'), ('XDG_SESSION_TYPE', 'x11'), ('ANTIGRAVITY_AGENTAPI_EXE', '/home/an/antigravity/resources/bin/language_server'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/an/go2_v3/install/go2_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/an'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('CONDA_SHLVL', '1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/home/an/.local/share/applications/antigravity.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'en_US.UTF-8'), ('JJ_EDITOR', 'false'), ('MANAGERPID', '974'), ('SYSTEMD_EXEC_PID', '1287'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/an/miniconda3'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6158'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'an'), ('CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS', '1'), ('JOURNAL_STREAM', '8:14760'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'an'), ('TERM', 'dumb'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('ANTIGRAVITY_APP_DATA_DIR', '/home/an/.gemini/antigravity'), ('WINDOWPATH', '2'), ('ANTIGRAVITY_LS_VERSION', 'hub-2.35.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('SESSION_MANAGER', 'local/u:@/tmp/.ICE-unix/1260,unix/u:/tmp/.ICE-unix/1260'), ('CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS', '1'), ('INVOCATION_ID', '48316d5c39f2412294f549e1770f7e22'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('ANTIGRAVITY_CONVERSATION_ID', 'a246d590-050e-4f80-a4d4-f0cc53a278e8'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', ''), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/an/go2_v3/install/go2_msgs:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/an/miniconda3/bin/python'), ('ANTIGRAVITY_PROJECT_ID', 'd2f2260c-06e8-4908-954d-d36c28398a2d'), ('SHELL', '/bin/bash'), ('ANTIGRAVITY_LS_ADDRESS', 'localhost:46541'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP', '1'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('ANTIGRAVITY_TRAJECTORY_ID', '892c1565-b593-41ff-a4bd-1f07ebd1bc53'), ('PWD', '/home/an/go2_v5/build/go2_nav'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/an/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('HGEDITOR', 'false'), ('PYTHONPATH', '/home/an/go2_v3/install/go2_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('CONDA_PREFIX', '/home/an/miniconda3'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('ANTIGRAVITY_CSRF_TOKEN', '0ddc0843-301d-4458-83e8-e36f14b108b4'), ('CHROME_DEVTOOLS_MCP_NO_CONFIG_DISCOVERY', '1'), ('CMAKE_PREFIX_PATH', '/home/an/go2_v3/install/go2_msgs:/opt/ros/humble')]), 'shell': False}
+[0.671551] (go2_nav) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[0.671730] (go2_nav) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[0.671801] (go2_nav) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/mot_nav.dir/src/mot_nav.cpp.o\x1b[0m\n'}
+[0.699977] (-) TimerEvent: {}
+[0.701858] (go2_task) StdoutLine: {'line': b'running egg_info\n'}
+[0.702338] (go2_task) StdoutLine: {'line': b'writing ../../build/go2_task/go2_task.egg-info/PKG-INFO\n'}
+[0.702518] (go2_task) StdoutLine: {'line': b'writing dependency_links to ../../build/go2_task/go2_task.egg-info/dependency_links.txt\n'}
+[0.702648] (go2_task) StdoutLine: {'line': b'writing entry points to ../../build/go2_task/go2_task.egg-info/entry_points.txt\n'}
+[0.702747] (go2_task) StdoutLine: {'line': b'writing requirements to ../../build/go2_task/go2_task.egg-info/requires.txt\n'}
+[0.702878] (go2_task) StdoutLine: {'line': b'writing top-level names to ../../build/go2_task/go2_task.egg-info/top_level.txt\n'}
+[0.704194] (go2_task) StdoutLine: {'line': b"reading manifest file '../../build/go2_task/go2_task.egg-info/SOURCES.txt'\n"}
+[0.704856] (go2_task) StdoutLine: {'line': b"writing manifest file '../../build/go2_task/go2_task.egg-info/SOURCES.txt'\n"}
+[0.704963] (go2_task) StdoutLine: {'line': b'running build\n'}
+[0.705018] (go2_task) StdoutLine: {'line': b'running build_py\n'}
+[0.705432] (go2_task) StdoutLine: {'line': b'running install\n'}
+[0.705634] (go2_task) StdoutLine: {'line': b'running install_lib\n'}
+[0.706712] (go2_task) StdoutLine: {'line': b'running install_data\n'}
+[0.706840] (go2_task) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.708148] (go2_task) StdoutLine: {'line': b"removing '/home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task-0.1.0-py3.10.egg-info' (and everything under it)\n"}
+[0.708427] (go2_task) StdoutLine: {'line': b'Copying ../../build/go2_task/go2_task.egg-info to /home/an/go2_v5/install/go2_task/lib/python3.10/site-packages/go2_task-0.1.0-py3.10.egg-info\n'}
+[0.709146] (go2_task) StdoutLine: {'line': b'running install_scripts\n'}
+[0.725586] (go2_task) StdoutLine: {'line': b'Installing task_cli script to /home/an/go2_v5/install/go2_task/lib/go2_task\n'}
+[0.725745] (go2_task) StdoutLine: {'line': b'Installing task_executor script to /home/an/go2_v5/install/go2_task/lib/go2_task\n'}
+[0.725852] (go2_task) StdoutLine: {'line': b'Installing task_preflight script to /home/an/go2_v5/install/go2_task/lib/go2_task\n'}
+[0.725956] (go2_task) StdoutLine: {'line': b'Installing task_realtime script to /home/an/go2_v5/install/go2_task/lib/go2_task\n'}
+[0.726225] (go2_task) StdoutLine: {'line': b"writing list of installed files to '/home/an/go2_v5/build/go2_task/install.log'\n"}
+[0.746998] (go2_task) CommandEnded: {'returncode': 0}
+[0.754892] (go2_task) JobEnded: {'identifier': 'go2_task', 'rc': 0}
+[0.800129] (-) TimerEvent: {}
+[0.900467] (-) TimerEvent: {}
+[1.000773] (-) TimerEvent: {}
+[1.101144] (-) TimerEvent: {}
+[1.201443] (-) TimerEvent: {}
+[1.301728] (-) TimerEvent: {}
+[1.402041] (-) TimerEvent: {}
+[1.502318] (-) TimerEvent: {}
+[1.602599] (-) TimerEvent: {}
+[1.702894] (-) TimerEvent: {}
+[1.803206] (-) TimerEvent: {}
+[1.835139] (go2_nav) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[1.871817] (go2_nav) StdoutLine: {'line': b'[ 50%] Built target gtest_main\n'}
+[1.903336] (-) TimerEvent: {}
+[2.003649] (-) TimerEvent: {}
+[2.104049] (-) TimerEvent: {}
+[2.204380] (-) TimerEvent: {}
+[2.304707] (-) TimerEvent: {}
+[2.405058] (-) TimerEvent: {}
+[2.505399] (-) TimerEvent: {}
+[2.605746] (-) TimerEvent: {}
+[2.706097] (-) TimerEvent: {}
+[2.806427] (-) TimerEvent: {}
+[2.906798] (-) TimerEvent: {}
+[3.008812] (-) TimerEvent: {}
+[3.109165] (-) TimerEvent: {}
+[3.209505] (-) TimerEvent: {}
+[3.309895] (-) TimerEvent: {}
+[3.410277] (-) TimerEvent: {}
+[3.510668] (-) TimerEvent: {}
+[3.611097] (-) TimerEvent: {}
+[3.645553] (go2_nav) StderrLine: {'line': b'/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp: In member function \xe2\x80\x98void MotNav::on_check(std::shared_ptr<go2_msgs::srv::NavCheck_Request_<std::allocator<void> > >, std::shared_ptr<go2_msgs::srv::NavCheck_Response_<std::allocator<void> > >)\xe2\x80\x99:\n'}
+[3.645819] (go2_nav) StderrLine: {'line': b'/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:814:10: error: \xe2\x80\x98using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >\xe2\x80\x99 {aka \xe2\x80\x98struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >\xe2\x80\x99} has no member named \xe2\x80\x98leg_path_off\xe2\x80\x99\n'}
+[3.645969] (go2_nav) StderrLine: {'line': b'  814 |     res->leg_path_off.push_back(0);\n'}
+[3.646096] (go2_nav) StderrLine: {'line': b'      |          ^~~~~~~~~~~~\n'}
+[3.646261] (go2_nav) StderrLine: {'line': b'/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:820:14: error: \xe2\x80\x98using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >\xe2\x80\x99 {aka \xe2\x80\x98struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >\xe2\x80\x99} has no member named \xe2\x80\x98leg_path_x\xe2\x80\x99\n'}
+[3.646426] (go2_nav) StderrLine: {'line': b'  820 |         res->leg_path_x.push_back(q.x);\n'}
+[3.646519] (go2_nav) StderrLine: {'line': b'      |              ^~~~~~~~~~\n'}
+[3.646608] (go2_nav) StderrLine: {'line': b'/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:821:14: error: \xe2\x80\x98using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >\xe2\x80\x99 {aka \xe2\x80\x98struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >\xe2\x80\x99} has no member named \xe2\x80\x98leg_path_y\xe2\x80\x99\n'}
+[3.646698] (go2_nav) StderrLine: {'line': b'  821 |         res->leg_path_y.push_back(q.y);\n'}
+[3.646793] (go2_nav) StderrLine: {'line': b'      |              ^~~~~~~~~~\n'}
+[3.646909] (go2_nav) StderrLine: {'line': b'/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:823:12: error: \xe2\x80\x98using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >\xe2\x80\x99 {aka \xe2\x80\x98struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >\xe2\x80\x99} has no member named \xe2\x80\x98leg_path_off\xe2\x80\x99\n'}
+[3.647002] (go2_nav) StderrLine: {'line': b'  823 |       res->leg_path_off.push_back(static_cast<uint32_t>(res->leg_path_x.size()));\n'}
+[3.647096] (go2_nav) StderrLine: {'line': b'      |            ^~~~~~~~~~~~\n'}
+[3.647185] (go2_nav) StderrLine: {'line': b'/home/an/go2_v5/src/go2_nav/src/mot_nav.cpp:823:62: error: \xe2\x80\x98using element_type = struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >\xe2\x80\x99 {aka \xe2\x80\x98struct go2_msgs::srv::NavCheck_Response_<std::allocator<void> >\xe2\x80\x99} has no member named \xe2\x80\x98leg_path_x\xe2\x80\x99\n'}
+[3.647268] (go2_nav) StderrLine: {'line': b'  823 |      res->leg_path_off.push_back(static_cast<uint32_t>(res->leg_path_x.size()));\n'}
+[3.647347] (go2_nav) StderrLine: {'line': b'      |                                                             ^~~~~~~~~~\n'}
+[3.647428] (go2_nav) StderrLine: {'line': b'\n'}
+[3.711252] (-) TimerEvent: {}
+[3.811638] (-) TimerEvent: {}
+[3.912037] (-) TimerEvent: {}
+[4.012422] (-) TimerEvent: {}
+[4.112822] (-) TimerEvent: {}
+[4.213206] (-) TimerEvent: {}
+[4.313566] (-) TimerEvent: {}
+[4.413879] (-) TimerEvent: {}
+[4.514194] (-) TimerEvent: {}
+[4.614509] (-) TimerEvent: {}
+[4.714913] (-) TimerEvent: {}
+[4.815386] (-) TimerEvent: {}
+[4.915722] (-) TimerEvent: {}
+[5.016105] (-) TimerEvent: {}
+[5.116451] (-) TimerEvent: {}
+[5.216801] (-) TimerEvent: {}
+[5.317173] (-) TimerEvent: {}
+[5.417522] (-) TimerEvent: {}
+[5.517884] (-) TimerEvent: {}
+[5.618229] (-) TimerEvent: {}
+[5.718566] (-) TimerEvent: {}
+[5.818925] (-) TimerEvent: {}
+[5.919299] (-) TimerEvent: {}
+[6.019669] (-) TimerEvent: {}
+[6.120066] (-) TimerEvent: {}
+[6.220402] (-) TimerEvent: {}
+[6.320724] (-) TimerEvent: {}
+[6.421085] (-) TimerEvent: {}
+[6.521424] (-) TimerEvent: {}
+[6.621743] (-) TimerEvent: {}
+[6.722107] (-) TimerEvent: {}
+[6.822448] (-) TimerEvent: {}
+[6.922766] (-) TimerEvent: {}
+[7.023103] (-) TimerEvent: {}
+[7.123423] (-) TimerEvent: {}
+[7.223749] (-) TimerEvent: {}
+[7.310895] (go2_nav) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[7.323870] (-) TimerEvent: {}
+[7.346021] (go2_nav) StdoutLine: {'line': b'[ 62%] Built target gtest\n'}
+[7.364330] (go2_nav) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/test_nav_logic.dir/test/test_nav_logic.cpp.o\x1b[0m\n'}
+[7.423983] (-) TimerEvent: {}
+[7.524265] (-) TimerEvent: {}
+[7.624591] (-) TimerEvent: {}
+[7.724929] (-) TimerEvent: {}
+[7.825254] (-) TimerEvent: {}
+[7.925601] (-) TimerEvent: {}
+[8.026012] (-) TimerEvent: {}
+[8.126439] (-) TimerEvent: {}
+[8.226895] (-) TimerEvent: {}
+[8.327263] (-) TimerEvent: {}
+[8.427641] (-) TimerEvent: {}
+[8.528003] (-) TimerEvent: {}
+[8.628338] (-) TimerEvent: {}
+[8.728679] (-) TimerEvent: {}
+[8.829047] (-) TimerEvent: {}
+[8.929366] (-) TimerEvent: {}
+[8.948641] (go2_nav) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/mot_nav.dir/build.make:76: CMakeFiles/mot_nav.dir/src/mot_nav.cpp.o] Error 1\n'}
+[8.948884] (go2_nav) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:157: CMakeFiles/mot_nav.dir/all] Error 2\n'}
+[8.948972] (go2_nav) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[9.029488] (-) TimerEvent: {}
+[9.129770] (-) TimerEvent: {}
+[9.230058] (-) TimerEvent: {}
+[9.330348] (-) TimerEvent: {}
+[9.430653] (-) TimerEvent: {}
+[9.530939] (-) TimerEvent: {}
+[9.631230] (-) TimerEvent: {}
+[9.731557] (-) TimerEvent: {}
+[9.831848] (-) TimerEvent: {}
+[9.932141] (-) TimerEvent: {}
+[10.032412] (-) TimerEvent: {}
+[10.132714] (-) TimerEvent: {}
+[10.233017] (-) TimerEvent: {}
+[10.333303] (-) TimerEvent: {}
+[10.433591] (-) TimerEvent: {}
+[10.533887] (-) TimerEvent: {}
+[10.634175] (-) TimerEvent: {}
+[10.734461] (-) TimerEvent: {}
+[10.834761] (-) TimerEvent: {}
+[10.935070] (-) TimerEvent: {}
+[11.035371] (-) TimerEvent: {}
+[11.135667] (-) TimerEvent: {}
+[11.236038] (-) TimerEvent: {}
+[11.336455] (-) TimerEvent: {}
+[11.436837] (-) TimerEvent: {}
+[11.537146] (-) TimerEvent: {}
+[11.637466] (-) TimerEvent: {}
+[11.737765] (-) TimerEvent: {}
+[11.838085] (-) TimerEvent: {}
+[11.938388] (-) TimerEvent: {}
+[12.038686] (-) TimerEvent: {}
+[12.138990] (-) TimerEvent: {}
+[12.239271] (-) TimerEvent: {}
+[12.339555] (-) TimerEvent: {}
+[12.439852] (-) TimerEvent: {}
+[12.540155] (-) TimerEvent: {}
+[12.640684] (-) TimerEvent: {}
+[12.741017] (-) TimerEvent: {}
+[12.841313] (-) TimerEvent: {}
+[12.941611] (-) TimerEvent: {}
+[13.041889] (-) TimerEvent: {}
+[13.142208] (-) TimerEvent: {}
+[13.242535] (-) TimerEvent: {}
+[13.342902] (-) TimerEvent: {}
+[13.443225] (-) TimerEvent: {}
+[13.543581] (-) TimerEvent: {}
+[13.643958] (-) TimerEvent: {}
+[13.744280] (-) TimerEvent: {}
+[13.844598] (-) TimerEvent: {}
+[13.944919] (-) TimerEvent: {}
+[14.045249] (-) TimerEvent: {}
+[14.145579] (-) TimerEvent: {}
+[14.245902] (-) TimerEvent: {}
+[14.346230] (-) TimerEvent: {}
+[14.446552] (-) TimerEvent: {}
+[14.546913] (-) TimerEvent: {}
+[14.647209] (-) TimerEvent: {}
+[14.747499] (-) TimerEvent: {}
+[14.847784] (-) TimerEvent: {}
+[14.948444] (-) TimerEvent: {}
+[15.050901] (-) TimerEvent: {}
+[15.151478] (-) TimerEvent: {}
+[15.251779] (-) TimerEvent: {}
+[15.352098] (-) TimerEvent: {}
+[15.452380] (-) TimerEvent: {}
+[15.552683] (-) TimerEvent: {}
+[15.652982] (-) TimerEvent: {}
+[15.753277] (-) TimerEvent: {}
+[15.853562] (-) TimerEvent: {}
+[15.860626] (go2_nav) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX executable test_nav_logic\x1b[0m\n'}
+[15.953694] (-) TimerEvent: {}
+[15.968037] (go2_nav) StdoutLine: {'line': b'[ 87%] Built target test_nav_logic\n'}
+[15.969508] (go2_nav) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[15.971975] (go2_nav) CommandEnded: {'returncode': 2}
+[15.978131] (go2_nav) JobEnded: {'identifier': 'go2_nav', 'rc': 2}
+[15.988592] (-) EventReactorShutdown: {}

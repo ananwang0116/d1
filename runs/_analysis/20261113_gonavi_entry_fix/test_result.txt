@@ -1,0 +1,5 @@
+python3 tools/tests/test_board_startup.py
+Ran 14 tests in 13.520s
+OK
+Real SSH through root@192.168.12.1 verified board serial c44b83a8ca3c5f4a.
+9 synced file hashes match. Full robot/web startup not executed.

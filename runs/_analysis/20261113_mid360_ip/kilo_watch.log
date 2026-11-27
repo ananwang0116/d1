@@ -1,0 +1,18 @@
+watch web launch pid=6411 motion=false
+t=0.0s run= loc=None cloud=0 missing=['dev_bridge', 'dev_mid360', 'loc_pose', 'per_scan', 'mot_cmd_mux', 'safe_gate', '3 links', 'loc OK', 'web pose/cloud']
+t=5.1s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.005696296691894531, 'map_score': None} cloud=9711 missing=[]
+READY after 5.1s
+t=10.2s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.10400509834289551, 'map_score': None} cloud=33536 missing=[]
+t=15.3s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.05613899230957031, 'map_score': None} cloud=39791 missing=[]
+t=20.4s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.07261323928833008, 'map_score': None} cloud=43413 missing=[]
+t=25.5s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.012605667114257812, 'map_score': None} cloud=45874 missing=[]
+t=30.6s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.033490657806396484, 'map_score': None} cloud=48155 missing=[]
+t=35.7s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.004788875579833984, 'map_score': None} cloud=49498 missing=[]
+t=40.8s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.03246498107910156, 'map_score': None} cloud=50531 missing=[]
+t=45.9s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.044893741607666016, 'map_score': None} cloud=51663 missing=[]
+t=51.0s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.026526927947998047, 'map_score': None} cloud=52482 missing=[]
+t=56.1s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.01206660270690918, 'map_score': None} cloud=53665 missing=[]
+t=61.2s run=20261113_082615_map loc={'state': 'OK', 'reason': '', 'kilo_age_s': 0.10194516181945801, 'map_score': None} cloud=55607 missing=[]
+HOLD_OK 60.0s run=20261113_082615_map degraded_episodes=0 longest_degraded_s=0.0
+OWNED_STACK_STOPPED
+RUN 20261113_082615_map
